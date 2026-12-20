@@ -21,3 +21,36 @@ def oxford_aztec(img):
     d = outdoor(img, 0, 0, "day", (88, 176, 64)); college(d, 105, 180); pyramid(d, 285, 180)
     put(img, P(dict(coat=(30, 30, 40), pants=(30, 30, 40), hat="bowler", hatc=(20, 20, 26), item="paper")), "idle", 0, 190, 196, s=1)
     d = ImageDraw.Draw(img); tag(d, 105, 20, "OXFORD - TEACHING BY 1096", "done", 1); tag(d, 285, 20, "TENOCHTITLAN - 1325", "plain", 1)
+
+def banana_bunch(d, x, y):
+    R(d, x - 4, y - 92, x + 4, y - 60, (110, 90, 50))  # stem
+    for i, a in enumerate((-2, -1, 0, 1, 2)):
+        bx = x + a * 15
+        for k in range(9):  # curved banana made of stacked blocks
+            cx = bx + int(a * k * 1.4) + (k * k) // 10 * (1 if a >= 0 else -1)
+            cy = y - 62 + k * 7
+            R(d, cx - 7, cy, cx + 7, cy + 8, (250, 212, 60) if (k + i) % 3 else (236, 196, 50), o=(k == 0))
+        tx = bx + int(a * 8 * 1.4) + (64 // 10) * (1 if a >= 0 else -1)
+        d.rectangle([tx - 3, y + 2, tx + 3, y + 6], fill=(70, 50, 30))
+    d.line([x - 40, y - 56, x + 40, y - 56], fill=K, width=2)
+
+def big_strawberry(d, x, y):
+    d.polygon([(x - 44, y - 70), (x + 44, y - 70), (x + 34, y - 30), (x, y + 8), (x - 34, y - 30)], fill=K)
+    d.polygon([(x - 41, y - 68), (x + 41, y - 68), (x + 31, y - 31), (x, y + 3), (x - 31, y - 31)], fill=(220, 40, 50))
+    d.polygon([(x - 41, y - 68), (x - 10, y - 68), (x - 20, y - 40)], fill=(240, 80, 80))
+    for r in range(5):
+        for c in range(-4, 5):
+            sx, sy = x + c * 9 + (r % 2) * 4, y - 60 + r * 11
+            if abs(sx - x) < 38 - r * 6: d.rectangle([sx - 1, sy - 2, sx + 1, sy + 2], fill=(255, 220, 90))
+    for lx in (-30, -15, 0, 15, 30):
+        d.polygon([(x + lx - 9, y - 70), (x + lx, y - 84), (x + lx + 9, y - 70)], fill=(60, 150, 60))
+    R(d, x - 3, y - 96, x + 3, y - 80, (60, 120, 50))
+
+def banana_strawberry(img):
+    d = outdoor(img, 0, 0, "day", (88, 176, 64))
+    R(d, 30, 160, 354, 172, (150, 100, 60))  # table top
+    for lx in (44, 340): R(d, lx - 5, 172, lx + 5, 206, (120, 80, 46))
+    banana_bunch(d, 95, 150); big_strawberry(d, 290, 156)
+    put(img, P(dict(coat=(240, 240, 240), pants=(50, 60, 90), hair=(90, 70, 50), item="paper")), "idle", 0, 192, 160, s=1)
+    d = ImageDraw.Draw(img); tag(d, 95, 22, "BANANA - BERRY?", "plain", 1); tag(d, 290, 22, "STRAWBERRY - BERRY?", "plain", 1)
+    tag(d, 192, 92, "BOTANY TEST", "lock", 1)
