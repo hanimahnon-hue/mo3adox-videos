@@ -4,7 +4,7 @@
 - p001 Oxford University is older than the Aztec Empire (DID YOU KNOW)
 - p003 Which country has the most pyramids? A Egypt / B Sudan / C Mexico (QUIZ A/B/C) - FB 2026-12-21 12:00
 
-## Ideas (fact-check before using; reword if a source says it's shaky)
+## Ideas (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
 - Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
 - Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built

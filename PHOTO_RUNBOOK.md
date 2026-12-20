@@ -1,8 +1,10 @@
 # Daily run: one photo post for the Facebook page Mo3adox
 
-Goal: one English image a day that people comment on: a weird-but-true fact (history, science, animals, geography, inventions).
-Format: 1080x1350 (4:5) JPEG, pixel-art scene from the kit + big fact text + an engagement line in the footer.
-Tool: `cd tools && python3 photo/card.py ../photos/pNNN_slug.json /tmp/x.png` (spec format in photo/card.py; scenes in photo/scenes.py).
+Goal: one English A/B/C QUIZ image a day that people comment on (owner's choice since p003; the old fact cards did not work).
+Topics: weird-but-true facts (history, science, animals, geography, inventions) turned into a multiple-choice question.
+Format: 1080x1350 (4:5) JPEG: red "QUICK QUIZ" header, big question, pixel scene strip, 3 answer boxes A/B/C, footer "Comment A, B or C".
+Tool: `cd tools && python3 photo/quiz.py ../photos/pNNN_slug.json /tmp/x.png` (spec format in photo/quiz.py; scenes in photo/scenes.py).
+(photo/card.py is the old fact card; do not use it unless the owner asks.)
 
 1. `bash setup.sh` (only Pillow is needed for photos).
 2. Pick ONE fact from photo_facts.md "Ideas" (or a new one); never a "Done" one. Light, true, surprising; no death/violence jokes,
@@ -20,7 +22,9 @@ Tool: `cd tools && python3 photo/card.py ../photos/pNNN_slug.json /tmp/x.png` (s
 6. Commit + push. Upload: vidiq_upload_image image=https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/photos/pNNN_slug.jpg
 7. Draft + publish to FACEBOOK_PAGES account 104006921766043 at 12:00 Africa/Casablanca (UTC+00:00) on the FIRST date from today
    with no photo post already scheduled at 12:00 (check vidiq_social_post_list). If today 12:00 has passed, use tomorrow.
-   Caption (English): line 1 = the hook (the fact as a question or a shock line, under 125 chars, no emoji first), 1–2 short lines of context,
-   ONE ask ending in 👇 (YES/NO, TRUE/FALSE, A/B), 3–5 hashtags incl. #didyouknow #funfacts + 1–2 topic tags. No links.
+   Caption (English), like p003: line 1 = the question + "Most people get this wrong" (under 125 chars, no emoji first),
+   blank line, "A) ..." "B) ..." "C) ..." on 3 lines, blank line, "No Googling! Comment A, B or C 👇",
+   then ".", ".", "." on 3 lines, then "Answer: X) ... " + one source-backed sentence, then 3–5 hashtags incl.
+   #didyouknow #funfacts #quiz + 1–2 topic tags. No links.
    The page owner has given standing permission to publish without previewing.
-8. Move the fact to "Done" in photo_facts.md (with pNNN, format), delete photos older than 30 days from photos/, commit, push.
+8. Move the fact to "Done" in photo_facts.md (with pNNN, options, which letter was right), delete photos older than 30 days from photos/, commit, push.
