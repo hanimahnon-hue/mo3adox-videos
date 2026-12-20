@@ -10,13 +10,12 @@ Tool: `cd tools && python3 photo/quiz.py ../photos/pNNN_slug.json /tmp/x.png` (s
 2. Pick ONE fact from photo_facts.md "Ideas" (or a new one); never a "Done" one. Light, true, surprising; no death/violence jokes,
    nothing about living people or religions, no politics.
 3. Fact-check with web search (at least one solid source: encyclopedia, museum, university, major outlet). If it's disputed or a myth, skip it or
-   make it a "TRUE OR FALSE?" with the correct answer. Every number on the card must be in the source.
-4. Rotate formats (look at the last Done entries):
-   - kicker "DID YOU KNOW?"  footer "Did you know this? YES or NO"
-   - kicker "TRUE OR FALSE?" footer "TRUE or FALSE? Answer below"  (answer goes in the caption after a blank line: "Answer: ...")
-   - kicker "WHICH IS OLDER?" / "GUESS!" footer "Comment A or B"  (answer in the caption)
-   Fact text: max ~14 words, key words in *stars* (yellow). Sub line: one short source-backed detail (max ~10 words).
-5. Add a scene function to tools/photo/scenes.py (384x216 kit canvas; keep things inside x 12..372; no colons in kit tags, use " - ").
+   pick another fact. Every number in the caption's answer must be in the source.
+4. Quiz: question max ~12 words, key words in *stars* (yellow); exactly 3 short options (1-3 words each), ONE correct.
+   The right answer should be surprising, with a tempting "obvious" wrong option (e.g. Egypt vs Sudan for pyramids).
+   Vary which letter is right (not always B; check the last Done entries). Kicker "QUICK QUIZ" (or "ONLY 1% GET THIS").
+5. Add a scene function to tools/photo/scenes.py (384x216 kit canvas; only y 64..192 shows on the quiz card; keep things inside
+   x 12..372; never give the answer away in the scene; no colons in kit tags, use " - ").
    Write photos/pNNN_slug.json, render, convert to JPEG (quality 92) at photos/pNNN_slug.jpg, and LOOK at it (Read the image):
    nothing cut off, text readable, scene matches the fact.
 6. Commit + push. Upload: vidiq_upload_image image=https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/photos/pNNN_slug.jpg
