@@ -1,0 +1,26 @@
+# Photo posts: weird-but-true facts
+
+## Done (do not repeat)
+- p001 Oxford University is older than the Aztec Empire (DID YOU KNOW)
+
+## Ideas (fact-check before using; reword if a source says it's shaky)
+- Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
+- Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
+- Nintendo was founded in 1889, as a playing-card company
+- Sharks are older than trees
+- Bananas are berries; strawberries are not (TRUE OR FALSE)
+- Octopuses have three hearts and blue blood
+- A day on Venus is longer than its year
+- Scotland's national animal is the unicorn
+- Napoleon was not short (average height for his time) (TRUE OR FALSE)
+- Vikings did not wear horned helmets (TRUE OR FALSE)
+- The Eiffel Tower gets taller in summer (metal expands)
+- The lighter was invented before the match
+- The fax machine was invented before the telephone (Alexander Bain, 1843)
+- Ketchup was sold as medicine in the 1830s
+- Wombat poop is cube-shaped
+- Saudi Arabia imports camels from Australia
+- Honey found in ancient Egyptian tombs was still edible (check sources; phrase carefully)
+- The shortest commercial flight is under 2 minutes (Westray to Papa Westray, Scotland)
+- Hot water can freeze faster than cold water (Mpemba effect; disputed: TRUE OR FALSE with nuance)
+- WHICH IS OLDER: the Great Pyramid or the woolly mammoth's extinction / Harvard or calculus / the fax or the telephone
