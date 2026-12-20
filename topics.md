@@ -8,6 +8,7 @@
 - ep05 The Great Moon Hoax, The Sun (1835)
 - ep06 The 1904 Olympic marathon, St. Louis
 - ep07 Tulip Mania (1630s)
+- ep08 The 1973 US toilet paper shortage started by a TV joke (Carson / Froehlich)
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
@@ -20,6 +21,5 @@
 - Operation Mincemeat (a dead man fools the Nazis) — tone careful
 - Upside-down map / Null Island
 - The pigeon that won a medal (Cher Ami / Dickin Medal pigeons)
-- The 1973 US toilet paper shortage started by a TV joke
 - The Great Kentucky Meat Shower (1876)
 - The Battle of the Pastry War (France vs Mexico, 1838) — check casualty framing
