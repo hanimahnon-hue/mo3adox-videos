@@ -1,0 +1,438 @@
+{
+ "vo": "vo.wav",
+ "shots": [
+  {
+   "start": 0,
+   "end": 2.85,
+   "cam": {
+    "from": {
+     "lon": -40,
+     "lat": 25,
+     "span": 150
+    },
+    "to": {
+     "lon": 0,
+     "lat": 15,
+     "span": 110
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "@africa"
+     ],
+     "color": "orange",
+     "style": "tint",
+     "t0": 0
+    },
+    {
+     "type": "region",
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue",
+     "label": "USA",
+     "t0": 0.2,
+     "moveTo": [
+      6,
+      21
+     ],
+     "moveAt": 0.8,
+     "moveDur": 1.6
+    },
+    {
+     "type": "caption",
+     "text": "the *USA* fits inside Africa",
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "start": 2.85,
+   "end": 4.07,
+   "cam": {
+    "from": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    },
+    "to": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "@africa"
+     ],
+     "color": "orange",
+     "style": "tint",
+     "t0": 0
+    },
+    {
+     "type": "region",
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue",
+     "label": "USA",
+     "t0": 0,
+     "moveTo": [
+      6,
+      21
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "region",
+     "names": [
+      "China"
+     ],
+     "color": "red",
+     "label": "CHINA",
+     "t0": 0,
+     "moveTo": [
+      27,
+      -4
+     ],
+     "moveAt": 0.1,
+     "moveDur": 0.8
+    },
+    {
+     "type": "caption",
+     "text": "and *China*",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "start": 4.07,
+   "end": 5.28,
+   "cam": {
+    "from": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    },
+    "to": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "@africa"
+     ],
+     "color": "orange",
+     "style": "tint",
+     "t0": 0
+    },
+    {
+     "type": "region",
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue",
+     "label": "USA",
+     "t0": 0,
+     "moveTo": [
+      6,
+      21
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "region",
+     "names": [
+      "China"
+     ],
+     "color": "red",
+     "label": "CHINA",
+     "t0": 0,
+     "moveTo": [
+      27,
+      -4
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "region",
+     "names": [
+      "India"
+     ],
+     "color": "green",
+     "label": "INDIA",
+     "t0": 0,
+     "moveTo": [
+      24,
+      -25
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "caption",
+     "text": "and *India*",
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "start": 5.28,
+   "end": 7.7,
+   "cam": {
+    "from": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    },
+    "to": {
+     "lon": 18,
+     "lat": 5,
+     "span": 68
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "@africa"
+     ],
+     "color": "orange",
+     "style": "tint",
+     "t0": 0
+    },
+    {
+     "type": "region",
+     "names": [
+      "United States of America"
+     ],
+     "color": "blue",
+     "label": "USA",
+     "t0": 0,
+     "moveTo": [
+      6,
+      21
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "region",
+     "names": [
+      "China"
+     ],
+     "color": "red",
+     "label": "CHINA",
+     "t0": 0,
+     "moveTo": [
+      27,
+      -4
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "region",
+     "names": [
+      "India"
+     ],
+     "color": "green",
+     "label": "INDIA",
+     "t0": 0,
+     "moveTo": [
+      24,
+      -25
+     ],
+     "moveAt": -5,
+     "moveDur": 0.1
+    },
+    {
+     "type": "caption",
+     "text": "with *room left over*",
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 7.7,
+   "end": 15.37,
+   "bg": "dark",
+   "elements": [
+    {
+     "type": "card",
+     "lines": [
+      "AFRICA",
+      "*30 MILLION KM\u00b2*",
+      "",
+      "USA + CHINA + INDIA",
+      "*\u2248 23 MILLION KM\u00b2*"
+     ],
+     "y": 560,
+     "gap": 150,
+     "size": 100,
+     "stagger": 0.9,
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 15.37,
+   "end": 18.6,
+   "cam": {
+    "from": {
+     "lon": 0,
+     "lat": 30,
+     "span": 200
+    },
+    "to": {
+     "lon": 0,
+     "lat": 30,
+     "span": 190
+    }
+   },
+   "elements": [
+    {
+     "type": "title",
+     "text": "SO WHY DOES IT LOOK SMALL?",
+     "y": 330,
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "start": 18.6,
+   "end": 24.27,
+   "cam": {
+    "from": {
+     "lon": -20,
+     "lat": 60,
+     "span": 120
+    },
+    "to": {
+     "lon": -30,
+     "lat": 65,
+     "span": 100
+    }
+   },
+   "elements": [
+    {
+     "type": "title",
+     "text": "MERCATOR PROJECTION",
+     "y": 330,
+     "t0": 0.4
+    },
+    {
+     "type": "line",
+     "lat": 66.5,
+     "label": "POLES = STRETCHED",
+     "t0": 2.0
+    },
+    {
+     "type": "caption",
+     "text": "it *stretches* the poles",
+     "t0": 1.0
+    }
+   ]
+  },
+  {
+   "start": 24.27,
+   "end": 28.35,
+   "cam": {
+    "from": {
+     "lon": -10,
+     "lat": 40,
+     "span": 140
+    },
+    "to": {
+     "lon": -10,
+     "lat": 40,
+     "span": 130
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "Greenland"
+     ],
+     "color": "teal",
+     "label": "GREENLAND",
+     "style": "glow",
+     "t0": 0.3
+    },
+    {
+     "type": "region",
+     "names": [
+      "France",
+      "Germany",
+      "Spain",
+      "Italy",
+      "Poland",
+      "United Kingdom"
+     ],
+     "color": "purple",
+     "label": "EUROPE",
+     "labelAt": [
+      10,
+      50
+     ],
+     "t0": 1.0
+    },
+    {
+     "type": "caption",
+     "text": "Greenland & Europe look *huge*",
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "start": 28.35,
+   "end": 32.6,
+   "cam": {
+    "from": {
+     "lon": 18,
+     "lat": 5,
+     "span": 72
+    },
+    "to": {
+     "lon": 18,
+     "lat": 5,
+     "span": 66
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "names": [
+      "@africa"
+     ],
+     "color": "orange",
+     "style": "glow",
+     "t0": 0
+    },
+    {
+     "type": "title",
+     "text": "FOLLOW FOR MORE MAPS",
+     "y": 330,
+     "t0": 0.8
+    },
+    {
+     "type": "caption",
+     "text": "did you know *Africa* was this big?",
+     "t0": 0.2
+    }
+   ]
+  }
+ ]
+}
