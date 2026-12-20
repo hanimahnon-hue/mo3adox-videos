@@ -54,3 +54,16 @@ def banana_strawberry(img):
     put(img, P(dict(coat=(240, 240, 240), pants=(50, 60, 90), hair=(90, 70, 50), item="paper")), "idle", 0, 192, 160, s=1)
     d = ImageDraw.Draw(img); tag(d, 95, 22, "BANANA - BERRY?", "plain", 1); tag(d, 290, 22, "STRAWBERRY - BERRY?", "plain", 1)
     tag(d, 192, 92, "BOTANY TEST", "lock", 1)
+
+def sand_pyramid(d, x, y, w, col=(222, 186, 120)):
+    d.polygon([(x - w - 2, y + 1), (x, y - w - 3), (x + w + 2, y + 1)], fill=K)
+    d.polygon([(x - w, y), (x, y - w), (x + w, y)], fill=col)
+    d.polygon([(x, y - w), (x + w, y), (x, y)], fill=dk(col, .8))
+
+def pyramid_quiz(img):
+    d = outdoor(img, 0, 0, "day", (232, 206, 140), hills=False)
+    d.ellipse([318, 72, 350, 104], fill=(255, 230, 120))
+    for x, w in ((40, 26), (92, 40), (150, 22), (196, 50), (252, 30), (300, 44), (350, 24)):
+        sand_pyramid(d, x, 178, w)
+    put(img, P(dict(coat=(200, 170, 120), pants=(120, 90, 60), hat="bowler", hatc=(150, 120, 80))), "idle", 0, 132, 190, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 86, "PYRAMID COUNT - ???", "lock", 1)
