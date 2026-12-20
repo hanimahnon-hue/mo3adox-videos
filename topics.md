@@ -13,15 +13,13 @@
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
 - Operation Acoustic Kitty (CIA cat spy)
 - The Great Stink of London (1858)
-- The man who sued God / odd lawsuits (verify)
-- The Cadbury... (avoid brands as subject)
-- Ronald Reagan's pet ... (avoid living/real-person mockery)
 - The Defenestrations of Prague (people survived by landing in dung, 1618)
-- Frank Abagnale claims (careful: disputed)
 - The London Beer Flood — AVOID (deaths)
 - Pope Gregory's calendar: people "lost" 11 days (1752, Britain)
 - The Great Hedge of India
 - Operation Mincemeat (a dead man fools the Nazis) — tone careful
 - Upside-down map / Null Island
 - The pigeon that won a medal (Cher Ami / Dickin Medal pigeons)
-- Toilet paper riot... verify; Johnny Carson toilet paper shortage 1973 (US)
+- The 1973 US toilet paper shortage started by a TV joke
+- The Great Kentucky Meat Shower (1876)
+- The Battle of the Pastry War (France vs Mexico, 1838) — check casualty framing
