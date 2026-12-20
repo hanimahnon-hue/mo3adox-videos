@@ -8,7 +8,7 @@ Scene format:
               "flash": false,
               "elements": [ ...see E_* below, each with "t0" seconds after shot start... ] } ] }
 Elements:
-  {"type":"region","set":"countries|states|provinces","names":[...],"color":"orange","label":"TEXT","labelAt":[lon,lat],"t0":0,"style":"solid|tint|glow"}
+  {"type":"region","set":"countries|states|provinces","names":[...] (or "poly":[[lon,lat],...] + "labelAt"),"color":"orange","label":"TEXT","labelAt":[lon,lat],"t0":0,"style":"solid|tint|glow"}
   {"type":"pin","lon":..,"lat":..,"label":"Juneau","color":"yellow","t0":..}
   {"type":"dot","lon":..,"lat":..,"label":"..","t0":..}          (pinging dot)
   {"type":"path","points":[[lon,lat],...],"color":"yellow","dur":1.5,"dashed":true,"t0":..}
@@ -107,11 +107,12 @@ GROUPS = {
 }
 def names_of(e):
     out = []
-    for n in e["names"]: out += GROUPS.get(n, [n])
+    for n in e.get("names", []): out += GROUPS.get(n, [n])
     if "Morocco" in out and "W. Sahara" not in out: out.append("W. Sahara")
     return out
 def shapes_of(e, t=None):
     """Polygons for a region element; with "moveTo" the shape slides to a new centre at TRUE size (equal-area-ish shift)."""
+    if "poly" in e: return [[e["poly"]]]          # custom outline [[lon,lat],...] (e.g. unclaimed land)
     G = geo(e.get("set", "countries")); polys = []
     for n in names_of(e):
         try: polys += find(e.get("set", "countries"), n)
