@@ -67,3 +67,32 @@ def pyramid_quiz(img):
         sand_pyramid(d, x, 178, w)
     put(img, P(dict(coat=(200, 170, 120), pants=(120, 90, 60), hat="bowler", hatc=(150, 120, 80))), "idle", 0, 132, 190, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 86, "PYRAMID COUNT - ???", "lock", 1)
+
+def castle(d, x, y, col=(150, 150, 160)):
+    R(d, x - 50, y - 50, x + 50, y, col)
+    for tx in (x - 50, x + 50):
+        R(d, tx - 12, y - 78, tx + 12, y, dk(col, .9))
+        for b in range(-12, 12, 8): R(d, tx + b, y - 86, tx + b + 4, y - 78, dk(col, .9))
+    for b in range(-38, 40, 10): R(d, x + b, y - 58, x + b + 5, y - 50, col)
+    d.rectangle([x - 10, y - 24, x + 10, y], fill=(70, 50, 36)); d.pieslice([x - 10, y - 34, x + 10, y - 14], 180, 360, fill=(70, 50, 36))
+    for wx in (x - 30, x + 30, x - 50, x + 50): d.rectangle([wx - 3, y - 40, wx + 3, y - 30], fill=(40, 40, 60))
+    d.line([x + 50, y - 86, x + 50, y - 106], fill=K, width=2)
+    d.rectangle([x + 51, y - 106, x + 71, y - 94], fill=(0, 94, 184))
+    d.line([x + 51, y - 106, x + 71, y - 94], fill=(255, 255, 255), width=2); d.line([x + 51, y - 94, x + 71, y - 106], fill=(255, 255, 255), width=2)
+
+def thistle(d, x, y):
+    d.line([x, y, x, y - 14], fill=(60, 120, 60), width=2)
+    d.polygon([(x - 4, y - 14), (x + 4, y - 14), (x, y - 8)], fill=(60, 130, 60))
+    d.ellipse([x - 4, y - 22, x + 4, y - 14], fill=(150, 80, 170))
+
+def scotland_animal(img):
+    d = outdoor(img, 0, 0, "day", (96, 150, 70), hills=False)
+    for mx, mw, mc in ((60, 90, (110, 120, 130)), (170, 110, (95, 105, 120)), (300, 100, (110, 120, 130))):
+        d.polygon([(mx - mw, 177), (mx, 177 - mw * .8), (mx + mw, 177)], fill=mc)
+        d.polygon([(mx - mw * .22, 177 - mw * .62), (mx, 177 - mw * .8), (mx + mw * .22, 177 - mw * .62)], fill=(240, 240, 245))
+    d.rectangle([0, 176, 384, 216], fill=(96, 150, 70))
+    castle(d, 285, 180)
+    for tx in (30, 52, 170, 360): thistle(d, tx, 192)
+    for sx in (90, 118): sheep(d, sx, 194)
+    put(img, P(dict(coat=(40, 90, 60), pants=(170, 40, 50), hair=(160, 80, 40), beard=(160, 80, 40))), "idle", 0, 200, 192, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 82, "NATIONAL ANIMAL - ???", "lock", 1)
