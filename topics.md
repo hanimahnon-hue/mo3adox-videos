@@ -9,6 +9,7 @@
 - ep06 The 1904 Olympic marathon, St. Louis
 - ep07 Tulip Mania (1630s)
 - ep08 The 1973 US toilet paper shortage started by a TV joke (Carson / Froehlich)
+- ep09 The Great Kentucky Meat Shower (1876) — FB scheduled 2026-12-25 23:30
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
@@ -21,5 +22,4 @@
 - Operation Mincemeat (a dead man fools the Nazis) — tone careful
 - Upside-down map / Null Island
 - The pigeon that won a medal (Cher Ami / Dickin Medal pigeons)
-- The Great Kentucky Meat Shower (1876)
 - The Battle of the Pastry War (France vs Mexico, 1838) — check casualty framing
