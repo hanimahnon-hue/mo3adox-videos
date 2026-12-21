@@ -138,6 +138,17 @@ def shapes_of(e, t=None):
 def draw_region(ctx, cam, e, a, t=None):
     c = col(e.get("color", "orange")); style = e.get("style", "solid")
     ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+    if "Morocco" in names_of(e) and len(names_of(e)) <= 3 and "poly" not in e:
+        # Morocco + W. Sahara as ONE shape: cover base-map edges, outline only the outer border (no line between them)
+        shp = shapes_of(e, t)
+        ctx.push_group()
+        draw_shape(ctx, cam, shp); ctx.set_source_rgba(1, 1, 1, 1); ctx.set_line_width(8); ctx.stroke_preserve()
+        ctx.set_operator(cairo.OPERATOR_CLEAR); ctx.fill(); ctx.set_operator(cairo.OPERATOR_OVER)
+        outline = ctx.pop_group()
+        draw_shape(ctx, cam, shp); ctx.set_source_rgba(*LAND, a); ctx.fill_preserve()
+        ctx.set_source_rgba(*c, {"tint": .42, "glow": .85}.get(style, .92) * a); ctx.fill()
+        ctx.set_source(outline); ctx.paint_with_alpha(a)
+        return
     draw_shape(ctx, cam, shapes_of(e, t))
     if style == "glow":
         ctx.set_source_rgba(*c, .35 * a); ctx.set_line_width(26); ctx.stroke_preserve(); ctx.set_line_width(14); ctx.stroke_preserve()
