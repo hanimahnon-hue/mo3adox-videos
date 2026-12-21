@@ -3,6 +3,7 @@
 ## Done (do not repeat)
 - p001 Oxford University is older than the Aztec Empire (DID YOU KNOW)
 - p003 Which country has the most pyramids? A Egypt / B Sudan / C Mexico (QUIZ A/B/C) - FB 2026-12-21 12:00
+- p004 What is Scotland's official national animal? A Red deer / B Golden eagle / C Unicorn - right: C (QUIZ A/B/C) - FB 2026-12-22 12:00
 
 ## Ideas (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
@@ -12,7 +13,6 @@
 - Sharks are older than trees
 - Octopuses have three hearts and blue blood
 - A day on Venus is longer than its year
-- Scotland's national animal is the unicorn
 - Napoleon was not short (average height for his time) (TRUE OR FALSE)
 - Vikings did not wear horned helmets (TRUE OR FALSE)
 - The Eiffel Tower gets taller in summer (metal expands)
