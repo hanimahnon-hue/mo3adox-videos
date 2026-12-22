@@ -9,12 +9,12 @@ France most time zones; Indonesia wider than USA; Canada longest coastline; Lake
 USA + China + India fit inside Africa (true size);
 Nile flows north; Kazakhstan biggest landlocked; Istanbul on two continents; Bir Tawil (land no country claims); Point Nemo;
 Spain–Morocco land border (Ceuta & Melilla); Russia & Japan almost touch (La Pérouse Strait); Tristan da Cunha remotest inhabited island;
-Atacama driest non-polar place; Equator crosses 13 countries
+Atacama driest non-polar place; Equator crosses 13 countries;
+Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; Canada 62% of world's lakes; Baarle-Nassau/Hertog border through houses
 
 ## Ideas (verify every number with a web search first)
-- Vatican smallest country - Monaco density
+- Monaco density
 - Amazon river no bridges - Mount Everest moves
 - Places in the US named after other countries' cities
-- Baarle-Nassau border through houses - Australia's dingo fence - Mongolia far from sea
-- Dead Sea lowest land point - Antarctica is a desert
-- Sudan has more pyramids than Egypt - Canada has more lakes than the rest of the world combined (verify wording)
+- Australia's dingo fence - Mongolia far from sea
+- Antarctica is a desert
