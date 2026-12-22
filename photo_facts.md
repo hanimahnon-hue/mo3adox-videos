@@ -4,12 +4,12 @@
 - p001 Oxford University is older than the Aztec Empire (DID YOU KNOW)
 - p003 Which country has the most pyramids? A Egypt / B Sudan / C Mexico (QUIZ A/B/C) - FB 2026-12-21 12:00
 - p004 What is Scotland's official national animal? A Red deer / B Golden eagle / C Unicorn - right: C (QUIZ A/B/C) - FB 2026-12-22 12:00
+- p005 In what year was Nintendo founded? A 1889 / B 1977 / C 1983 - right: A (QUIZ A/B/C) - FB 2026-12-23 12:00
 
 ## Ideas (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
 - Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
 - Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
-- Nintendo was founded in 1889, as a playing-card company
 - Sharks are older than trees
 - Octopuses have three hearts and blue blood
 - A day on Venus is longer than its year

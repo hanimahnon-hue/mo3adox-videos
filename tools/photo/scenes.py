@@ -96,3 +96,25 @@ def scotland_animal(img):
     for sx in (90, 118): sheep(d, sx, 194)
     put(img, P(dict(coat=(40, 90, 60), pants=(170, 40, 50), hair=(160, 80, 40), beard=(160, 80, 40))), "idle", 0, 200, 192, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 82, "NATIONAL ANIMAL - ???", "lock", 1)
+
+def crt_tv(d, x, y):
+    R(d, x - 46, y - 66, x + 46, y, (70, 66, 74))
+    R(d, x - 38, y - 60, x + 30, y - 8, (30, 40, 60))
+    for bx, by, c in ((-30, -20, (90, 200, 90)), (-22, -20, (90, 200, 90)), (-14, -20, (90, 200, 90)), (-6, -28, (240, 180, 60)),
+                      (2, -20, (90, 200, 90)), (10, -20, (90, 200, 90)), (18, -20, (90, 200, 90)), (-18, -40, (240, 90, 80)), (6, -46, (255, 230, 120))):
+        d.rectangle([x + bx, y + by - 8, x + bx + 7, y + by - 1], fill=c)
+    for ky in (-52, -40, -28): d.ellipse([x + 34, y + ky, x + 42, y + ky + 8], fill=(180, 180, 190))
+    R(d, x - 30, y, x - 24, y + 8, (50, 46, 54)); R(d, x + 24, y, x + 30, y + 8, (50, 46, 54))
+
+def calendar(d, x, y):
+    R(d, x - 26, y - 36, x + 26, y + 30, (245, 245, 240)); d.rectangle([x - 25, y - 35, x + 25, y - 22], fill=(200, 50, 60))
+    for r in range(4):
+        for c in range(5): d.rectangle([x - 21 + c * 9, y - 16 + r * 11, x - 15 + c * 9, y - 10 + r * 11], fill=(190, 190, 200))
+
+def nintendo_year(img):
+    d = room(img, wall=(70, 90, 130), floor=(120, 80, 50))
+    window(d, 40, 76, 60, 50); calendar(d, 330, 112)
+    desk(d, 200, 168, 150); crt_tv(d, 200, 148)
+    R(d, 254, 140, 276, 148, (60, 60, 70)); d.rectangle([258, 142, 262, 146], fill=(220, 60, 60)); d.rectangle([268, 142, 272, 146], fill=(220, 60, 60))
+    put(img, P(dict(coat=(200, 60, 60), pants=(40, 60, 120), hair=(40, 30, 24))), "idle", 0, 92, 190, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 70, "FOUNDED - ????", "lock", 1)
