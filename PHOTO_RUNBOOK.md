@@ -19,9 +19,9 @@ Tool: `cd tools && python3 photo/quiz.py ../photos/pNNN_slug.json /tmp/x.png` (s
    Write photos/pNNN_slug.json, render, convert to JPEG (quality 92) at photos/pNNN_slug.jpg, and LOOK at it (Read the image):
    nothing cut off, text readable, scene matches the fact.
 6. Commit + push. Upload: vidiq_upload_image image=https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/photos/pNNN_slug.jpg
-7. Draft + publish to FACEBOOK_PAGES account 104006921766043. Photo slots (Africa/Casablanca, UTC+00:00) = 14:30, 17:30 and 00:30
-   (US 9:30 am, 12:30 pm, 7:30 pm ET). Fill the FIRST free photo slots from now on (check vidiq_social_post_list; one post per slot,
-   never a slot in the past). Put the GUESS post in the 00:30 slot when it is free.
+7. Draft + publish to FACEBOOK_PAGES account 104006921766043. Photo slots (Africa/Casablanca, UTC+00:00) = 15:30, 18:30 and 02:00
+   (US 10:30 am, 1:30 pm, 9 pm ET; spaced between the video slots so vidIQ's pacing check does not flag them). Fill the FIRST free photo slots from now on (check vidiq_social_post_list; one post per slot,
+   never a slot in the past). Put the GUESS post in the 02:00 slot when it is free. If a draft comes back with pacing "too_close", use its suggestedPublishAt.
    Caption (English), like p003: line 1 = the question + "Most people get this wrong" (under 125 chars, no emoji first),
    blank line, "A) ..." "B) ..." "C) ..." on 3 lines, blank line, "No Googling! Comment A, B or C 👇",
    then ".", ".", "." on 3 lines, then "Answer: X) ... " + one source-backed sentence, then 3–5 hashtags incl.
