@@ -5,6 +5,7 @@
 - p003 Which country has the most pyramids? A Egypt / B Sudan / C Mexico (QUIZ A/B/C) - FB 2026-12-21 12:00
 - p004 What is Scotland's official national animal? A Red deer / B Golden eagle / C Unicorn - right: C (QUIZ A/B/C) - FB 2026-12-22 12:00
 - p005 In what year was Nintendo founded? A 1889 / B 1977 / C 1983 - right: A (QUIZ A/B/C) - FB 2026-12-23 12:00
+- p006 What shape is wombat poop? A Round pellets / B Cubes / C Long spirals - right: B (QUIZ A/B/C) - FB 2026-12-24 12:00
 
 ## Ideas (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
@@ -19,7 +20,6 @@
 - The lighter was invented before the match
 - The fax machine was invented before the telephone (Alexander Bain, 1843)
 - Ketchup was sold as medicine in the 1830s
-- Wombat poop is cube-shaped
 - Saudi Arabia imports camels from Australia
 - Honey found in ancient Egyptian tombs was still edible (check sources; phrase carefully)
 - The shortest commercial flight is under 2 minutes (Westray to Papa Westray, Scotland)
