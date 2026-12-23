@@ -7,7 +7,10 @@
 - p005 In what year was Nintendo founded? A 1889 / B 1977 / C 1983 - right: A (QUIZ A/B/C) - FB 2026-12-23 12:00
 - p006 What shape is wombat poop? A Round pellets / B Cubes / C Long spirals - right: B (QUIZ A/B/C) - FB 2026-12-24 12:00
 
-## Ideas (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
+- p007 GUESS Madagascar (hint: 4th largest island) - FB 2026-12-24 00:30
+
+## Ideas
+- GUESS ideas: Italy, Japan, Iceland, New Zealand, Cuba, Norway, Vietnam, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
 - Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
 - Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
