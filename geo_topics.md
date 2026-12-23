@@ -10,11 +10,14 @@ USA + China + India fit inside Africa (true size);
 Nile flows north; Kazakhstan biggest landlocked; Istanbul on two continents; Bir Tawil (land no country claims); Point Nemo;
 Spain–Morocco land border (Ceuta & Melilla); Russia & Japan almost touch (La Pérouse Strait); Tristan da Cunha remotest inhabited island;
 Atacama driest non-polar place; Equator crosses 13 countries;
-Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; Canada 62% of world's lakes; Baarle-Nassau/Hertog border through houses
+Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; Canada 62% of world's lakes; Baarle-Nassau/Hertog border through houses;
+Monaco most densely populated; Amazon no bridges; Australia's Dingo Fence; Antarctica largest desert; Ulaanbaatar coldest capital
 
 ## Ideas (verify every number with a web search first)
-- Monaco density
-- Amazon river no bridges - Mount Everest moves
+- Mount Everest moves
 - Places in the US named after other countries' cities
-- Australia's dingo fence - Mongolia far from sea
-- Antarctica is a desert
+- Mongolia far from sea
+- Mount Everest grows (isostatic rebound)
+- Mali's Timbuktu
+- Ecuador's Galápagos far from mainland
+- Lake Victoria shared by 3 countries
