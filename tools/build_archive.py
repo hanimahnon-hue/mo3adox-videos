@@ -65,7 +65,7 @@ def main():
     fv = cuts.get("film_volume", .12)
     fc.append(f"[filma]volume={fv}[fa];[1:a]aresample=48000,volume=1.4[vo];[vo][fa]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5[aout]")
     cmd = ["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{DUR:.2f}",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True); print("wrote", out)
 
 if __name__ == "__main__": main()

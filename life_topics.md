@@ -1,6 +1,6 @@
 # What Life Was Like — topics (real archive footage)
 
-Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" (1950), "Are You Popular?" (1947), "Habit Patterns", "Last Date", "Design for Dreaming" (1956), "The Story of Menstruation" NO, "Shake Hands with Danger", early Edison NYC street films (LoC, pre-1929), "Lunch Hour" etc. Topics below still guide what to look for.
+Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" (1950), "Are You Popular?" (1947), "Habit Patterns", "Last Date", "Design for Dreaming" (1956), "Shake Hands with Danger", early Edison NYC street films (LoC, pre-1929), "Lunch Hour" etc. Topics below still guide what to look for.
 
 ## Ideas (pick from the top, add new ones)
 - Before alarm clocks: the "knocker-uppers" who tapped windows with long poles (UK, 1800s–1900s)
