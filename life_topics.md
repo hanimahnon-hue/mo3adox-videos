@@ -1,4 +1,6 @@
-# What Life Was Like — topics
+# What Life Was Like — topics (real archive footage)
+
+Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" (1950), "Are You Popular?" (1947), "Habit Patterns", "Last Date", "Design for Dreaming" (1956), "The Story of Menstruation" NO, "Shake Hands with Danger", early Edison NYC street films (LoC, pre-1929), "Lunch Hour" etc. Topics below still guide what to look for.
 
 ## Ideas (pick from the top, add new ones)
 - Before alarm clocks: the "knocker-uppers" who tapped windows with long poles (UK, 1800s–1900s)
@@ -21,4 +23,4 @@
 - Ice harvesting kids, sock darning, hand-me-downs (frugal life in the Great Depression)
 
 ## Done
-- l01 Before fridges: the iceman and the Ice King (Frederic Tudor) - FB 2026-12-24 21:00
+- l01 School in 1951: Duck and Cover (archive.org DuckandC1951) - FB 2026-12-24 21:00
