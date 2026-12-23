@@ -118,3 +118,25 @@ def nintendo_year(img):
     R(d, 254, 140, 276, 148, (60, 60, 70)); d.rectangle([258, 142, 262, 146], fill=(220, 60, 60)); d.rectangle([268, 142, 272, 146], fill=(220, 60, 60))
     put(img, P(dict(coat=(200, 60, 60), pants=(40, 60, 120), hair=(40, 30, 24))), "idle", 0, 92, 190, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 70, "FOUNDED - ????", "lock", 1)
+
+def wombat(d, x, y, s=1, col=(128, 104, 84)):
+    """Chunky side-view wombat facing right, feet at y."""
+    dkc = dk(col, .8)
+    for a in (-14, -6, 8, 15): R(d, x + a * s - 3 * s, y - 7 * s, x + a * s + 3 * s, y, dkc)
+    d.ellipse([x - 22 * s, y - 26 * s, x + 18 * s, y - 4 * s], fill=K); d.ellipse([x - 21 * s, y - 25 * s, x + 17 * s, y - 5 * s], fill=col)
+    d.ellipse([x + 8 * s, y - 24 * s, x + 30 * s, y - 6 * s], fill=K); d.ellipse([x + 9 * s, y - 23 * s, x + 29 * s, y - 7 * s], fill=col)
+    d.ellipse([x + 22 * s, y - 18 * s, x + 32 * s, y - 9 * s], fill=(60, 50, 46))
+    d.polygon([(x + 10 * s, y - 22 * s), (x + 12 * s, y - 30 * s), (x + 16 * s, y - 23 * s)], fill=dkc)
+    d.rectangle([x + 19 * s, y - 19 * s, x + 21 * s, y - 17 * s], fill=K)
+
+def wombat_poop(img):
+    d = outdoor(img, 0, 0, "day", (200, 120, 70), hills=False)
+    d.ellipse([320, 70, 352, 102], fill=(255, 230, 120))
+    for mx, mw in ((70, 70), (300, 90)): d.ellipse([mx - mw, 150, mx + mw, 206], fill=(176, 100, 60))
+    d.rectangle([0, 176, 384, 216], fill=(200, 120, 70)); d.rectangle([0, 176, 384, 178], fill=(220, 150, 96))
+    for tx in (40, 345): tree(d, tx, 180)
+    d.ellipse([250, 160, 300, 186], fill=(120, 70, 40)); d.ellipse([262, 168, 288, 184], fill=(40, 26, 20))
+    for bx in (120, 230, 310): d.ellipse([bx - 6, 172, bx + 6, 180], fill=(110, 140, 70))
+    wombat(d, 190, 188, 1)
+    put(img, P(dict(coat=(190, 170, 120), pants=(110, 90, 60), hat="bowler", hatc=(140, 110, 70))), "idle", 0, 100, 190, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 82, "WOMBAT POOP SHAPE - ???", "lock", 1)
