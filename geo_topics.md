@@ -11,13 +11,9 @@ Nile flows north; Kazakhstan biggest landlocked; Istanbul on two continents; Bir
 Spain–Morocco land border (Ceuta & Melilla); Russia & Japan almost touch (La Pérouse Strait); Tristan da Cunha remotest inhabited island;
 Atacama driest non-polar place; Equator crosses 13 countries;
 Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; Canada 62% of world's lakes; Baarle-Nassau/Hertog border through houses;
-Monaco most densely populated; Amazon no bridges; Australia's Dingo Fence; Antarctica largest desert; Ulaanbaatar coldest capital
+Monaco most densely populated; Amazon no bridges; Australia's Dingo Fence; Antarctica largest desert; Ulaanbaatar coldest capital;
+Lake Victoria shared by 3 countries (Nile source); Galápagos 600 mi from Ecuador; Everest still growing (Arun river capture); Timbuktu is real (Mali); Mongolia only 2 neighbours / emptiest country
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
 - Places in the US named after other countries' cities
-- Mongolia far from sea
-- Mount Everest grows (isostatic rebound)
-- Mali's Timbuktu
-- Ecuador's Galápagos far from mainland
-- Lake Victoria shared by 3 countries
