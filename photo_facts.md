@@ -8,15 +8,16 @@
 - p006 What shape is wombat poop? A Round pellets / B Cubes / C Long spirals - right: B (QUIZ A/B/C) - FB 2026-12-24 12:00
 
 - p007 GUESS Madagascar (hint: 4th largest island) - FB 2026-12-24 02:00
+- p008 How many hearts does an octopus have? A One / B Two / C Three - right: C (QUIZ A/B/C) - FB 2026-12-24 15:30
+- p009 On which planet is one day longer than a year? A Venus / B Mars / C Jupiter - right: A (QUIZ A/B/C) - FB 2026-12-24 18:30
+- p010 GUESS Iceland (hint: on the Mid-Atlantic Ridge) - FB 2026-12-25 02:00
 
 ## Ideas
-- GUESS ideas: Italy, Japan, Iceland, New Zealand, Cuba, Norway, Vietnam, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
+- GUESS ideas: Italy, Japan, New Zealand, Cuba, Norway, Vietnam, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
 - Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
 - Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
 - Sharks are older than trees
-- Octopuses have three hearts and blue blood
-- A day on Venus is longer than its year
 - Napoleon was not short (average height for his time) (TRUE OR FALSE)
 - Vikings did not wear horned helmets (TRUE OR FALSE)
 - The Eiffel Tower gets taller in summer (metal expands)
