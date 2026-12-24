@@ -140,3 +140,47 @@ def wombat_poop(img):
     wombat(d, 190, 188, 1)
     put(img, P(dict(coat=(190, 170, 120), pants=(110, 90, 60), hat="bowler", hatc=(140, 110, 70))), "idle", 0, 100, 190, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 82, "WOMBAT POOP SHAPE - ???", "lock", 1)
+
+def octopus(d, x, y, col=(220, 100, 120)):
+    """Pixel octopus, mantle top at y, centre x."""
+    dkc = dk(col, .8)
+    for i in range(8):
+        a = -70 + i * 20; ox = x + a // 2
+        for s in range(6):
+            sx = ox + int(math.sin((s + i) * .9) * 4) + (a * s) // 18; sy = y + 40 + s * 6
+            d.ellipse([sx - 5 + s // 2, sy - 4, sx + 5 - s // 2, sy + 4], fill=K)
+            d.ellipse([sx - 4 + s // 2, sy - 3, sx + 4 - s // 2, sy + 3], fill=col if s % 2 else dkc)
+    d.ellipse([x - 31, y - 1, x + 31, y + 51], fill=K); d.ellipse([x - 30, y, x + 30, y + 50], fill=col)
+    d.ellipse([x - 14, y + 8, x - 2, y + 18], fill=lt(col, 30))
+    for ex in (-12, 12):
+        d.ellipse([x + ex - 7, y + 26, x + ex + 7, y + 40], fill=(250, 250, 245)); d.rectangle([x + ex - 2, y + 30, x + ex + 3, y + 37], fill=K)
+
+def octopus_hearts(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(20, 60 + yy // 4, 120 + yy // 4))
+    d.rectangle([0, 178, 384, 216], fill=(196, 176, 120))
+    for rx in (40, 330):
+        d.ellipse([rx - 30, 160, rx + 30, 196], fill=(110, 100, 96))
+        for k in range(4): R(d, rx - 20 + k * 12, 140 - k * 6, rx - 16 + k * 12, 180, (60, 150, 90))
+    for bx, by, br in ((150, 90, 4), (158, 76, 3), (246, 100, 5), (254, 84, 3), (300, 70, 4)): d.ellipse([bx - br, by - br, bx + br, by + br], outline=(200, 230, 255))
+    octopus(d, 192, 92)
+    put(img, P(dict(coat=(40, 40, 50), pants=(40, 40, 50), hat="bowler", hatc=(255, 200, 40))), "idle", 0, 92, 190, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 72, "OCTOPUS HEARTS - ???", "lock", 1)
+
+def planet(d, x, y, r, col, bands=None):
+    d.ellipse([x - r - 1, y - r - 1, x + r + 1, y + r + 1], fill=K); d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+    if bands:
+        for k, by in enumerate(range(y - r + 6, y + r - 4, 8)):
+            hw = int((r * r - (by - y) ** 2) ** .5) - 1
+            if hw > 2: d.rectangle([x - hw, by, x + hw, by + 3], fill=bands if k % 2 else dk(col, .85))
+    d.ellipse([x - r // 2, y - r // 2 - 2, x - r // 4, y - r // 4 - 2], fill=lt(col, 40))
+
+def venus_day(img):
+    d = ImageDraw.Draw(img); d.rectangle([0, 0, 384, 216], fill=(14, 12, 34))
+    rr = random.Random(7)
+    for _ in range(90): d.point((rr.randrange(384), rr.randrange(216)), fill=(255, 255, 220))
+    planet(d, 80, 132, 30, (236, 210, 140))
+    planet(d, 192, 134, 22, (210, 90, 60))
+    planet(d, 306, 128, 40, (210, 170, 120), bands=(180, 120, 80))
+    for px in (80, 192, 306): d.text((px - 3, 180), "?", fill=(255, 214, 70))
+    d = ImageDraw.Draw(img); tag(d, 192, 78, "DAY LONGER THAN A YEAR - ???", "lock", 1)
