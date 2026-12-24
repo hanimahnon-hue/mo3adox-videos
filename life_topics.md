@@ -24,3 +24,4 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 
 ## Done
 - l01 School in 1951: Duck and Cover (archive.org DuckandC1951) - FB 2026-12-24 21:00
+- l02 Dinner in 1950: A Date with Your Family (archive.org DateWith1950) - FB 2026-12-25 21:00
