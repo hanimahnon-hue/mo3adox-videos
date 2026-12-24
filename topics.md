@@ -12,10 +12,10 @@
 - ep09 The Great Kentucky Meat Shower (1876) — FB scheduled 2026-12-25 23:30
 - ep10 Britain's lost 11 days, calendar change (1752) — FB scheduled 2026-12-26 23:30
 - ep11 The Great Stink of London (1858) — FB scheduled 2026-12-27 23:30
+- ep12 Operation Acoustic Kitty, CIA spy cat (1960s) — FB scheduled 2026-12-28 23:30
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
-- Operation Acoustic Kitty (CIA cat spy)
 - The Defenestrations of Prague (people survived by landing in dung, 1618)
 - The London Beer Flood — AVOID (deaths)
 - The Great Hedge of India
