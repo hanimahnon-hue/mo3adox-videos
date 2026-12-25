@@ -11,9 +11,12 @@
 - p008 How many hearts does an octopus have? A One / B Two / C Three - right: C (QUIZ A/B/C) - FB 2026-12-24 15:30
 - p009 On which planet is one day longer than a year? A Venus / B Mars / C Jupiter - right: A (QUIZ A/B/C) - FB 2026-12-24 18:30
 - p010 GUESS Iceland (hint: on the Mid-Atlantic Ridge) - FB 2026-12-25 02:00
+- p011 How long is the world's shortest scheduled flight? A 15 minutes / B Under 2 minutes / C 30 minutes - right: B (QUIZ A/B/C) - FB 2026-12-25 15:30
+- p012 Which was invented first? A Telephone / B Radio / C Fax machine - right: C (QUIZ A/B/C) - FB 2026-12-25 18:30
+- p013 GUESS Vietnam (hint: world's No. 2 coffee producer) - FB 2026-12-26 02:00
 
 ## Ideas
-- GUESS ideas: Italy, Japan, New Zealand, Cuba, Norway, Vietnam, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
+- GUESS ideas: Italy, Japan, New Zealand, Cuba, Norway, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
 - Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid
 - Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
@@ -22,10 +25,8 @@
 - Vikings did not wear horned helmets (TRUE OR FALSE)
 - The Eiffel Tower gets taller in summer (metal expands)
 - The lighter was invented before the match
-- The fax machine was invented before the telephone (Alexander Bain, 1843)
 - Ketchup was sold as medicine in the 1830s
 - Saudi Arabia imports camels from Australia
 - Honey found in ancient Egyptian tombs was still edible (check sources; phrase carefully)
-- The shortest commercial flight is under 2 minutes (Westray to Papa Westray, Scotland)
 - Hot water can freeze faster than cold water (Mpemba effect; disputed: TRUE OR FALSE with nuance)
 - WHICH IS OLDER: the Great Pyramid or the woolly mammoth's extinction / Harvard or calculus / the fax or the telephone
