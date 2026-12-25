@@ -16,7 +16,7 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - Pioneer wagon trail life: 2,000 miles walking beside the wagon
 - Lamplighters who lit the street lamps every evening
 - Before supermarkets: the general store, clerk got everything for you (Piggly Wiggly 1916 = first self-service)
-- Laundry day before washing machines: washboards, boiling, a whole day of work
+- Laundry day before washing machines: washboards, boiling, a whole day of work  (partly covered by l03)
 - Child newsies selling papers on the street (1899 newsboys strike)
 - Before TV: families listening to the radio together (1930s)
 - Victorian mourning rules, hair jewelry (keep it light)
@@ -25,3 +25,4 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 ## Done
 - l01 School in 1951: Duck and Cover (archive.org DuckandC1951) - FB 2026-12-24 21:00
 - l02 Dinner in 1950: A Date with Your Family (archive.org DateWith1950) - FB 2026-12-25 21:00
+- l03 Housework in 1940: Easy Does It (archive.org EasyDoes1940, Jam Handy for Chevrolet) - FB 2026-12-26 21:00
