@@ -12,7 +12,9 @@ Spain–Morocco land border (Ceuta & Melilla); Russia & Japan almost touch (La P
 Atacama driest non-polar place; Equator crosses 13 countries;
 Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; Canada 62% of world's lakes; Baarle-Nassau/Hertog border through houses;
 Monaco most densely populated; Amazon no bridges; Australia's Dingo Fence; Antarctica largest desert; Ulaanbaatar coldest capital;
-Lake Victoria shared by 3 countries (Nile source); Galápagos 600 mi from Ecuador; Everest still growing (Arun river capture); Timbuktu is real (Mali); Mongolia only 2 neighbours / emptiest country
+Lake Victoria shared by 3 countries (Nile source); Galápagos 600 mi from Ecuador; Everest still growing (Arun river capture); Timbuktu is real (Mali); Mongolia only 2 neighbours / emptiest country;
+Strait of Gibraltar 13 km (FB Dec 28 17:00); Bolivia navy without a coast (FB Dec 28 20:00); Four Corners only 4-state point (FB Dec 28 22:00);
+Texas bigger than France (FB Dec 29 01:00); Caspian Sea biggest lake (FB Dec 29 14:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
