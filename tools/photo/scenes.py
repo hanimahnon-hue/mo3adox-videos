@@ -184,3 +184,46 @@ def venus_day(img):
     planet(d, 306, 128, 40, (210, 170, 120), bands=(180, 120, 80))
     for px in (80, 192, 306): d.text((px - 3, 180), "?", fill=(255, 214, 70))
     d = ImageDraw.Draw(img); tag(d, 192, 78, "DAY LONGER THAN A YEAR - ???", "lock", 1)
+
+def island(d, x0, x1, y, col=(96, 160, 70)):
+    d.ellipse([x0 - 1, y - 21, x1 + 1, y + 13], fill=K); d.ellipse([x0, y - 20, x1, y + 12], fill=col)
+    d.ellipse([x0 + 8, y - 10, x1 - 8, y + 12], fill=(210, 190, 130))
+    d.rectangle([x0 - 4, y, x1 + 4, y + 16], fill=(40, 110, 170))
+
+def small_plane(d, x, y, col=(240, 240, 235)):
+    R(d, x - 30, y - 6, x + 26, y + 6, col); d.polygon([(x + 26, y - 6), (x + 36, y), (x + 26, y + 6)], fill=col)
+    R(d, x - 34, y - 18, x - 24, y - 2, (200, 50, 60)); R(d, x - 8, y - 2, x + 6, y + 2, (200, 50, 60))
+    R(d, x - 14, y - 22, x + 4, y - 16, col); R(d, x - 14, y + 16, x + 4, y + 22, col)
+    d.rectangle([x - 12, y - 16, x + 2, y + 16], fill=dk(col, .8))
+    for wx in range(x - 20, x + 20, 8): d.rectangle([wx, y - 3, wx + 4, y], fill=(70, 90, 130))
+    d.rectangle([x + 36, y - 10, x + 38, y + 10], fill=(120, 120, 130))
+
+def short_flight(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(120 + yy // 4, 180 + yy // 6, 230))
+    d.rectangle([0, 160, 384, 216], fill=(40, 110, 170))
+    for wx in range(0, 384, 24): d.rectangle([wx, 168 + (wx // 24) % 3 * 8, wx + 10, 170 + (wx // 24) % 3 * 8], fill=(150, 200, 235))
+    island(d, 14, 110, 166); island(d, 280, 370, 166, (110, 170, 80))
+    for cx, cy in ((90, 96), (300, 90)):
+        d.ellipse([cx - 22, cy - 8, cx + 22, cy + 8], fill=(250, 250, 250)); d.ellipse([cx - 10, cy - 14, cx + 14, cy + 4], fill=(250, 250, 250))
+    for k in range(0, 60, 10): d.rectangle([126 + k, 128, 130 + k, 129], fill=(250, 250, 250))
+    small_plane(d, 210, 124)
+    d = ImageDraw.Draw(img); tag(d, 192, 74, "FLIGHT TIME - ???", "lock", 1)
+
+def gear(d, x, y, r, col):
+    for a in range(0, 360, 45):
+        ax = x + int(math.cos(math.radians(a)) * r); ay = y + int(math.sin(math.radians(a)) * r)
+        d.rectangle([ax - 4, ay - 4, ax + 4, ay + 4], fill=col)
+    d.ellipse([x - r + 2, y - r + 2, x + r - 2, y + r - 2], fill=col); d.ellipse([x - 5, y - 5, x + 5, y + 5], fill=(60, 44, 34))
+
+def invented_first(img):
+    d = ImageDraw.Draw(img); d.rectangle([0, 0, 384, 216], fill=(92, 66, 50))
+    for px in range(0, 384, 32): d.rectangle([px, 0, px + 2, 216], fill=(80, 56, 42))
+    R(d, 150, 92, 234, 144, (230, 220, 190)); d.rectangle([156, 98, 228, 138], fill=(70, 110, 150))
+    for k in range(3): d.rectangle([162, 104 + k * 11, 222, 108 + k * 11], fill=(200, 210, 230))
+    gear(d, 60, 100, 18, (190, 150, 70)); gear(d, 86, 124, 12, (170, 130, 60)); gear(d, 320, 104, 16, (190, 150, 70))
+    R(d, 0, 170, 384, 216, (120, 80, 50)); d.rectangle([0, 170, 384, 174], fill=(150, 100, 64))
+    for bx, h in ((110, 26), (124, 34), (138, 22)): R(d, bx, 170 - h, bx + 12, 170, (150, 60, 50) if h > 24 else (60, 90, 120))
+    R(d, 262, 150, 290, 170, (150, 150, 160)); d.ellipse([268, 138, 284, 152], fill=(255, 220, 120))
+    put(img, P(dict(coat=(40, 40, 50), pants=(40, 40, 50), hat="top", hatc=(20, 20, 26))), "idle", 0, 200, 192, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "INVENTED FIRST - ???", "lock", 1)
