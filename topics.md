@@ -14,6 +14,7 @@
 - ep11 The Great Stink of London (1858) — FB scheduled 2026-12-27 23:30
 - ep12 Operation Acoustic Kitty, CIA spy cat (1960s) — FB scheduled 2026-12-28 23:30
 - ep13 The Defenestration of Prague (1618) — FB scheduled 2026-12-29 23:30
+- ep14 Mars Climate Orbiter lost to a units mix-up (1999) — FB scheduled 2026-12-30 23:30
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
