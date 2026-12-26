@@ -227,3 +227,46 @@ def invented_first(img):
     R(d, 262, 150, 290, 170, (150, 150, 160)); d.ellipse([268, 138, 284, 152], fill=(255, 220, 120))
     put(img, P(dict(coat=(40, 40, 50), pants=(40, 40, 50), hat="top", hatc=(20, 20, 26))), "idle", 0, 200, 192, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 76, "INVENTED FIRST - ???", "lock", 1)
+
+def shark(d, x, y, col=(120, 140, 160)):
+    """Side-view shark facing right, centre x,y."""
+    d.ellipse([x - 45, y - 13, x + 45, y + 13], fill=K); d.ellipse([x - 44, y - 12, x + 44, y + 12], fill=col)
+    d.ellipse([x - 30, y, x + 40, y + 12], fill=(225, 230, 235))
+    d.polygon([(x - 4, y - 11), (x + 8, y - 30), (x + 14, y - 10)], fill=col)
+    d.polygon([(x - 42, y), (x - 64, y - 20), (x - 58, y), (x - 64, y + 16)], fill=col)
+    d.polygon([(x + 2, y + 8), (x - 8, y + 22), (x + 12, y + 10)], fill=dk(col, .85))
+    d.rectangle([x + 26, y - 5, x + 29, y - 2], fill=K)
+    for gx in (14, 18, 22): d.line([(x + gx, y - 3), (x + gx - 2, y + 5)], fill=dk(col, .7))
+
+def sharks_trees(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(150 + yy // 5, 200, 235) if yy < 110 else (20, 70 + yy // 5, 130 + yy // 5))
+    d.polygon([(230, 110), (260, 98), (384, 96), (384, 110)], fill=(110, 160, 80))
+    tree(d, 330, 100)
+    d.rectangle([0, 110, 384, 112], fill=(200, 230, 250))
+    for bx, by, br in ((250, 150, 4), (258, 136, 3), (270, 124, 3)): d.ellipse([bx - br, by - br, bx + br, by + br], outline=(200, 230, 255))
+    d.rectangle([0, 186, 384, 216], fill=(190, 170, 120))
+    for k in range(5): R(d, 40 + k * 70, 170 - (k % 2) * 8, 44 + k * 70, 188, (60, 150, 90))
+    shark(d, 170, 150)
+    for px in (90, 300): d.text((px, 150), "?", fill=(255, 214, 70))
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "WHO CAME FIRST - ???", "lock", 1)
+
+def camel(d, x, y, col=(196, 150, 96)):
+    """Side-view one-hump camel facing right, feet at y."""
+    dkc = dk(col, .8)
+    for a in (-18, -10, 12, 20): R(d, x + a - 2, y - 26, x + a + 2, y, dkc)
+    d.ellipse([x - 27, y - 45, x + 27, y - 21], fill=K); d.ellipse([x - 26, y - 44, x + 26, y - 22], fill=col)
+    d.ellipse([x - 13, y - 58, x + 13, y - 34], fill=K); d.ellipse([x - 12, y - 57, x + 12, y - 35], fill=col)
+    d.polygon([(x + 20, y - 38), (x + 34, y - 64), (x + 40, y - 62), (x + 28, y - 34)], fill=col)
+    d.ellipse([x + 30, y - 70, x + 50, y - 58], fill=K); d.ellipse([x + 31, y - 69, x + 49, y - 59], fill=col)
+    d.rectangle([x + 38, y - 67, x + 40, y - 65], fill=K)
+    d.line([(x - 26, y - 34), (x - 32, y - 20)], fill=dkc, width=2)
+
+def camels_wild(img):
+    d = outdoor(img, 0, 0, "day", (220, 160, 90), hills=False)
+    d.ellipse([310, 66, 346, 102], fill=(255, 230, 120))
+    for mx, mw in ((60, 90), (250, 120)): d.ellipse([mx - mw, 146, mx + mw, 210], fill=(214, 150, 84))
+    d.rectangle([0, 178, 384, 216], fill=(226, 170, 100)); d.rectangle([0, 178, 384, 180], fill=(236, 190, 120))
+    for bx in (30, 356): d.ellipse([bx - 10, 170, bx + 10, 182], fill=(120, 140, 70))
+    camel(d, 110, 190); camel(d, 230, 188, (180, 136, 86)); camel(d, 320, 192, (206, 160, 104))
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "MOST WILD CAMELS - ???", "lock", 1)
