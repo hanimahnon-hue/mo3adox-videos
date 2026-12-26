@@ -14,7 +14,11 @@ Vatican smallest country; Sudan more pyramids than Egypt; Dead Sea lowest land; 
 Monaco most densely populated; Amazon no bridges; Australia's Dingo Fence; Antarctica largest desert; Ulaanbaatar coldest capital;
 Lake Victoria shared by 3 countries (Nile source); Galápagos 600 mi from Ecuador; Everest still growing (Arun river capture); Timbuktu is real (Mali); Mongolia only 2 neighbours / emptiest country;
 Strait of Gibraltar 13 km (FB Dec 28 17:00); Bolivia navy without a coast (FB Dec 28 20:00); Four Corners only 4-state point (FB Dec 28 22:00);
-Texas bigger than France (FB Dec 29 01:00); Caspian Sea biggest lake (FB Dec 29 14:00)
+Texas bigger than France (FB Dec 29 01:00); Caspian Sea biggest lake (FB Dec 29 14:00);
+Maine closest US state to Africa (FB Dec 26 12:00); Africa in all 4 hemispheres / Null Island (FB Dec 26 13:00); Rome north of New York (FB Dec 27 03:00);
+Bolivia & Paraguay only landlocked in S. America (FB Dec 27 04:00); Canberra compromise capital (FB Dec 27 05:00); Egypt 95% along the Nile (FB Dec 27 12:00);
+Lake Titicaca highest navigable lake (FB Dec 27 13:00); Morocco only African country on Atlantic + Mediterranean (FB Dec 27 16:00);
+Greenland 50x Denmark (FB Dec 27 19:00); Canada–US longest border (FB Dec 28 02:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
