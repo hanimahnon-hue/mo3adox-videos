@@ -8,7 +8,7 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - School in 1900: slates, dunce caps, walking miles, one-room schoolhouses
 - Before refrigerated milk: the milkman, glass bottles on the doorstep
 - Bath night: the whole family shared one tub of water, oldest first
-- Before phones: telephone operators ("Number, please?") and party lines
+- Before phones: telephone operators ("Number, please?") and party lines (dial-phone side covered by l04)
 - Before cars: horse manure crisis in big cities around 1900
 - Medieval peasants' day: bread, pottage, weak ale, sleeping with animals
 - Ancient Rome: public toilets with a shared sponge on a stick
@@ -26,3 +26,4 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - l01 School in 1951: Duck and Cover (archive.org DuckandC1951) - FB 2026-12-24 21:00
 - l02 Dinner in 1950: A Date with Your Family (archive.org DateWith1950) - FB 2026-12-25 21:00
 - l03 Housework in 1940: Easy Does It (archive.org EasyDoes1940, Jam Handy for Chevrolet) - FB 2026-12-26 21:00
+- l04 Dialing in 1927: How to Use the Dial Phone (archive.org HowtoUse1927, Bell System / AT&T) - FB 2026-12-27 21:00
