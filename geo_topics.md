@@ -18,8 +18,11 @@ Texas bigger than France (FB Dec 29 01:00); Caspian Sea biggest lake (FB Dec 29 
 Maine closest US state to Africa (FB Dec 26 12:00); Africa in all 4 hemispheres / Null Island (FB Dec 26 13:00); Rome north of New York (FB Dec 27 03:00);
 Bolivia & Paraguay only landlocked in S. America (FB Dec 27 04:00); Canberra compromise capital (FB Dec 27 05:00); Egypt 95% along the Nile (FB Dec 27 12:00);
 Lake Titicaca highest navigable lake (FB Dec 27 13:00); Morocco only African country on Atlantic + Mediterranean (FB Dec 27 16:00);
-Greenland 50x Denmark (FB Dec 27 19:00); Canada–US longest border (FB Dec 28 02:00)
+Greenland 50x Denmark (FB Dec 27 19:00); Canada–US longest border (FB Dec 28 02:00);
+Kiribati first New Year / 4 hemispheres (FB Dec 28 04:00); Algeria biggest in Africa (FB Dec 28 12:00); Juneau no road access (FB Dec 28 13:00);
+Saudi Arabia no permanent rivers (FB Dec 28 18:00); Lake Superior biggest freshwater lake (FB Dec 28 19:00); Darién Gap (FB Dec 29 02:00);
+Japan 14,125 islands (FB Dec 29 12:00); Nunavut bigger than Mexico (FB Dec 29 13:00); Mississippi basin 31 states (FB Dec 29 16:00);
+US towns named after foreign cities (Paris TX etc.) (FB Dec 29 17:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
-- Places in the US named after other countries' cities
