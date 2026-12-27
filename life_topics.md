@@ -15,7 +15,7 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - Before dentists: tooth-pullers at fairs, wooden/hippo-ivory dentures (George Washington)
 - Pioneer wagon trail life: 2,000 miles walking beside the wagon
 - Lamplighters who lit the street lamps every evening
-- Before supermarkets: the general store, clerk got everything for you (Piggly Wiggly 1916 = first self-service)
+- Before supermarkets: the general store (covered by l05; a 1950s supermarket film like Shopping1957 could still work)
 - Laundry day before washing machines: washboards, boiling, a whole day of work  (partly covered by l03)
 - Child newsies selling papers on the street (1899 newsboys strike)
 - Before TV: families listening to the radio together (1930s)
@@ -27,3 +27,4 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - l02 Dinner in 1950: A Date with Your Family (archive.org DateWith1950) - FB 2026-12-25 21:00
 - l03 Housework in 1940: Easy Does It (archive.org EasyDoes1940, Jam Handy for Chevrolet) - FB 2026-12-26 21:00
 - l04 Dialing in 1927: How to Use the Dial Phone (archive.org HowtoUse1927, Bell System / AT&T) - FB 2026-12-27 21:00
+- l05 Shopping in 1917: The Troubles of a Merchant and How to Stop Them (archive.org Troubles1925, Essanay for NCR) - FB 2026-12-28 21:00
