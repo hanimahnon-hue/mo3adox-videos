@@ -15,6 +15,7 @@
 - ep12 Operation Acoustic Kitty, CIA spy cat (1960s) — FB scheduled 2026-12-28 23:30
 - ep13 The Defenestration of Prague (1618) — FB scheduled 2026-12-29 23:30
 - ep14 Mars Climate Orbiter lost to a units mix-up (1999) — FB scheduled 2026-12-30 23:30
+- ep15 The Pastry War, France vs Mexico + Santa Anna's leg (1838) — FB scheduled 2026-12-31 23:30
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
@@ -23,4 +24,3 @@
 - Operation Mincemeat (a dead man fools the Nazis) — tone careful
 - Upside-down map / Null Island
 - The pigeon that won a medal (Cher Ami / Dickin Medal pigeons)
-- The Battle of the Pastry War (France vs Mexico, 1838) — check casualty framing
