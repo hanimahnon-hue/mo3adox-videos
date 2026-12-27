@@ -1,0 +1,19 @@
+[
+{"s": 0, "dt": 0, "src": "pole_dodge.jpg", "a": [330, 520, 1000], "b": [290, 480, 620], "label": "Barber pole, Dodge City, Kansas \u00b7 1979"},
+{"s": 1, "dt": 0, "src": "e1893.mp4", "a": [395, 215, 430], "b": [430, 205, 370], "label": "Edison film \"The Barbershop\" \u00b7 1893", "film_start": 2.5},
+{"s": 1, "dt": 1.75, "src": "mma_the_barber_le_barbier_350817.jpg", "a": [1850, 1420, 1900], "b": [1830, 1230, 1250], "label": "\"The Barber\", Abraham Bosse \u00b7 1630s"},
+{"s": 2, "dt": 0, "src": "mma_the_toothpuller_348415.jpg", "a": [1660, 740, 1250], "b": [1690, 745, 620], "label": "\"The Tooth-Puller\", old Flemish print"},
+{"s": 3, "dt": 0, "src": "shop1730.jpg", "a": [180, 600, 700], "b": [140, 570, 470], "label": "\"A Barber's Shop\" \u00b7 about 1730"},
+{"s": 4, "dt": 0, "src": "shop1730.jpg", "a": [650, 600, 640], "b": [640, 625, 420], "label": "\"A Barber's Shop\" \u00b7 about 1730"},
+{"s": 5, "dt": 0, "src": "chart1517.jpg", "a": [610, 420, 830], "b": [600, 400, 640], "label": "Bloodletting chart \u00b7 1517"},
+{"s": 5, "dt": 2.7, "src": "chart1619.jpg", "a": [285, 330, 600], "b": [330, 210, 400], "label": "Veins to bleed, medical book \u00b7 1619"},
+{"s": 6, "dt": 0, "src": "drop1856.jpg", "a": [300, 235, 440], "b": [265, 190, 280], "label": "Bloodletting in a political cartoon \u00b7 1856"},
+{"s": 7, "dt": 0, "src": "fsa3.jpg", "a": [385, 470, 900], "b": [385, 420, 640], "label": "Barber pole, Muskogee, Oklahoma \u00b7 1939"},
+{"s": 8, "dt": 0, "src": "pole_dodge.jpg", "a": [290, 440, 460], "b": [290, 520, 330], "label": "Barber pole, Dodge City, Kansas \u00b7 1979"},
+{"s": 9, "dt": 0, "src": "pole_hardin.jpg", "a": [330, 470, 900], "b": [330, 430, 560], "label": "Barber pole, Hardin, Kentucky \u00b7 1979"},
+{"s": 9, "dt": 2.0, "src": "pole_marvy.jpg", "a": [380, 440, 860], "b": [375, 400, 560], "label": "Barber pole, Minneapolis \u00b7 1984"},
+{"s": 10, "dt": 0, "src": "battle1797.jpg", "a": [430, 320, 480], "b": [570, 320, 480], "label": "\"The Battle of the Barbers and Surgeons\" \u00b7 1797"},
+{"s": 10, "dt": 2.9, "src": "petition1797.jpg", "a": [330, 340, 440], "b": [620, 340, 440], "label": "\"The Surgeons' Petition\" \u00b7 1797"},
+{"s": 11, "dt": 0, "src": "mma_the_toothpuller_348415.jpg", "a": [1690, 735, 560], "b": [1700, 715, 430], "label": "\"The Tooth-Puller\", old Flemish print"},
+{"s": 12, "dt": 0, "src": "e1893.mp4", "a": [330, 240, 470], "b": [400, 215, 400], "label": "Edison film \"The Barbershop\" \u00b7 1893", "film_start": 21.5}
+]

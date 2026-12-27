@@ -1,0 +1,46 @@
+# Barber Stories - topics (every one still needs a fact-check)
+
+## Ideas
+- Peter the Great's beard tax and beard tokens (1698/1705)
+- The great pigtail order: Qing queue, "lose your hair or lose your head"
+- England's hair powder tax (1795) and the "guinea pigs"
+- Why judges still wear wigs
+- Louis XIII / Louis XIV and the wig craze
+- King C. Gillette and the disposable razor
+- WWI: gas masks and why soldiers had to shave
+- Ancient Egyptians shaved everything and wore wigs and fake beards (Hatshepsut)
+- Alexander the Great told his soldiers to shave (the story goes)
+- Roman barbers: iron razors, spider webs on cuts (Pliny)
+- Roman women's blond wigs; dyes made with odd things
+- Lincoln grew his beard after an 11-year-old girl's letter (Grace Bedell, 1860)
+- Ambrose Burnside and the word "sideburns"
+- The 1920s bob: haircuts that caused scandals, women queuing at barbershops
+- The first electric clipper: Leo Wahl; Jacob Schick's electric razor
+- Marjorie Joyner and the permanent wave machine
+- Madam C. J. Walker
+- A. B. Moler's first barber college, Chicago 1893
+- Edmond Roffler / men's hair in the 1960s; the Beatles' cut and barbers' protests
+- The mohawk: where the name really comes from; WWII paratroopers
+- The military buzz cut: why "induction cuts"
+- Elvis's army haircut (1958)
+- The flattop and the "duck's tail" ban in schools
+- 1700s towering hairdos: ships in the hair (Marie Antoinette's era)
+- Hair jewelry of the Victorians
+- Shaving with sharks' teeth, flint and shells in prehistory
+- Samurai topknots and the 1871 haircut edict
+- Sikh, Viking or Celtic hair care: Viking combs and Saturday baths
+- Samson, and why hair meant power for Frankish "long-haired kings"
+- Sweeney Todd: fiction, not fact
+- "Shave and a haircut, two bits": where it comes from
+- Barbershop quartets: their African American roots
+- Black barbers of the 1800s who became wealthy (Alonzo Herndon, John Merrick)
+- William Johnson, the barber of Natchez, and his diary
+- Longest beard at the Smithsonian (Hans Langseth)
+- The man who died tripping on his beard (Hans Steininger, legend)
+- Beards banned/taxed elsewhere; Joseph Palmer, jailed after defending his beard (1830)
+- Wig snatchers of London
+- Macassar oil and the "antimacassar"
+- Baldness cures through history (Egyptian fats, Julius Caesar's laurel wreath)
+
+## Done
+- b001 The barber pole and bloodletting - real FB 2026-12-27 20:00, toon FB 2026-12-27 23:00

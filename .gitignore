@@ -1,3 +1,9 @@
 models/
 work/
 __pycache__/
+barber/episodes/*/img/
+barber/episodes/*/frames_*/
+barber/episodes/*/*.wav
+barber/episodes/*/vo.json
+barber/episodes/*/stills.jpg
+barber/episodes/*/out.mp4
