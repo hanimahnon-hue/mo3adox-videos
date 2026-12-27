@@ -270,3 +270,41 @@ def camels_wild(img):
     for bx in (30, 356): d.ellipse([bx - 10, 170, bx + 10, 182], fill=(120, 140, 70))
     camel(d, 110, 190); camel(d, 230, 188, (180, 136, 86)); camel(d, 320, 192, (206, 160, 104))
     d = ImageDraw.Draw(img); tag(d, 192, 76, "MOST WILD CAMELS - ???", "lock", 1)
+
+def rocket(d, x, y, col=(235, 235, 240)):
+    """Small upright rocket, base at y."""
+    d.polygon([(x - 9, y - 40), (x, y - 56), (x + 9, y - 40)], fill=(210, 60, 60))
+    R(d, x - 8, y - 40, x + 8, y - 6, col)
+    d.ellipse([x - 4, y - 32, x + 4, y - 24], fill=(70, 130, 200))
+    d.polygon([(x - 8, y - 16), (x - 15, y), (x - 8, y - 6)], fill=(210, 60, 60))
+    d.polygon([(x + 8, y - 16), (x + 15, y), (x + 8, y - 6)], fill=(210, 60, 60))
+    d.polygon([(x - 5, y - 6), (x, y + 6), (x + 5, y - 6)], fill=(255, 190, 60))
+
+def cleopatra_time(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(30 + yy // 6, 30 + yy // 6, 70 + yy // 4))
+    for sx, sy in ((40, 74), (120, 70), (200, 80), (260, 68), (330, 90), (360, 72), (90, 96)): d.point((sx, sy), fill=(255, 255, 255))
+    d.rectangle([0, 176, 384, 216], fill=(120, 100, 80))
+    sand_pyramid(d, 60, 176, 40)
+    d.ellipse([300, 74, 340, 114], fill=(220, 220, 210)); d.ellipse([310, 84, 318, 92], fill=(180, 180, 170))
+    rocket(d, 320, 174)
+    # timeline arrow
+    d.rectangle([20, 186, 364, 189], fill=(255, 214, 70)); d.polygon([(364, 181), (374, 187), (364, 194)], fill=(255, 214, 70))
+    for tx in (60, 192, 320): R(d, tx - 2, 182, tx + 2, 194, (255, 214, 70))
+    put(img, P(dict(coat=(240, 230, 200), pants=(240, 230, 200), hat="bonnet", hatc=(230, 180, 40))), "idle", 0, 192, 182, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "CLOSER IN TIME - ???", "lock", 1)
+
+def bottle(d, x, y, col, h=26):
+    R(d, x - 7, y - h, x + 7, y, col); R(d, x - 3, y - h - 8, x + 3, y - h, col); R(d, x - 4, y - h - 11, x + 4, y - h - 7, (120, 80, 50))
+    R(d, x - 6, y - h + 8, x + 6, y - 6, (245, 240, 220)); d.text((x - 3, y - h + 9), "?", fill=K)
+
+def tomato_pills(img):
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, 384, 216], fill=(110, 80, 60))
+    for yy in range(0, 216, 12): d.line([(0, yy), (384, yy)], fill=(100, 72, 54))
+    for sy in (112, 150):
+        R(d, 16, sy, 368, sy + 5, (70, 46, 30))
+        for i, bx in enumerate(range(36, 360, 30)): bottle(d, bx, sy, ((60, 120, 90), (70, 100, 170), (150, 70, 60), (170, 130, 60))[i % 4], 22 if i % 2 else 28)
+    R(d, 0, 176, 384, 216, (150, 100, 60)); R(d, 0, 176, 384, 180, (180, 130, 80))
+    put(img, P(dict(coat=(240, 240, 235), pants=(50, 50, 60), hat="bowler", hatc=(30, 30, 36))), "idle", 0, 192, 190, s=1)
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "1830s PHARMACY - ???", "lock", 1)
