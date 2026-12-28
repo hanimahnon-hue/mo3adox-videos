@@ -71,7 +71,7 @@ def face(c,x,y,s,sk=SK,hair=(.25,.15,.1),mood='ok',hat=None,must=False,look=0,t=
         elif bl:c.new_path();c.move_to(ex-16,0);c.line_to(ex+16,0);c.set_source_rgb(*K);c.set_line_width(8);c.stroke()
         else:
             r=28 if mood=='shock' else 21;el(c,ex,0,r,r*1.15);fs(c,(1,1,1),6);el(c,ex+look*9,2,9,11);c.set_source_rgb(*K);c.fill()
-        b={'evil':q*-14,'pain':q*12,'shock':0,'ok':0,'sad':q*10}[mood];up=-52 if mood=='shock' else -38
+        b=q*{'evil':q*14,'pain':q*10,'shock':0,'ok':0,'sad':q*-12}[mood];up=-52 if mood=='shock' else -38
         c.new_path();c.move_to(ex-24,up+(b if q>0 else -b)*1.0*(1));c.line_to(ex+24,up-(b if q>0 else -b));c.set_source_rgb(*dk(hair,.7));c.set_line_width(12);c.stroke()
     c.new_path();c.move_to(0,6);c.curve_to(16,26,16,34,-2,36);c.set_source_rgb(*dk(sk,.6));c.set_line_width(7);c.stroke()
     if mood in('pain','shock'):el(c,0,76,32,28+5*sin(t*20));fs(c,(.45,.08,.1),8);c.rectangle(-20,51,40,11);c.set_source_rgb(1,1,1);c.fill()
