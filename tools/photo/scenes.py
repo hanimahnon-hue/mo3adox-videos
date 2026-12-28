@@ -308,3 +308,32 @@ def tomato_pills(img):
     R(d, 0, 176, 384, 216, (150, 100, 60)); R(d, 0, 176, 384, 180, (180, 130, 80))
     put(img, P(dict(coat=(240, 240, 235), pants=(50, 50, 60), hat="bowler", hatc=(30, 30, 36))), "idle", 0, 192, 190, s=1)
     d = ImageDraw.Draw(img); tag(d, 192, 76, "1830s PHARMACY - ???", "lock", 1)
+
+def mammoth(d, x, y, col=(120, 78, 50)):
+    """Woolly mammoth facing left, feet at y."""
+    d.ellipse([x - 40, y - 62, x + 38, y - 14], fill=col)
+    d.ellipse([x - 56, y - 70, x - 20, y - 34], fill=col); d.ellipse([x - 40, y - 80, x - 10, y - 56], fill=col)
+    for lx in (x - 30, x - 12, x + 10, x + 26): R(d, lx - 6, y - 22, lx + 6, y, dk(col, .85))
+    R(d, x - 56, y - 44, x - 48, y - 16, col); R(d, x - 62, y - 22, x - 54, y - 14, col)
+    d.arc([x - 74, y - 46, x - 40, y - 10], 90, 250, fill=(245, 240, 225), width=4)
+    d.rectangle([x - 44, y - 60, x - 40, y - 56], fill=K)
+    for hx in range(x - 34, x + 34, 8): d.line([(hx, y - 20), (hx + 2, y - 12)], fill=dk(col, .7))
+
+def mammoth_alive(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(150 + yy // 4, 180 + yy // 6, 215))
+    d.polygon([(0, 150), (60, 110), (110, 140), (170, 100), (240, 142), (300, 112), (384, 146), (384, 216), (0, 216)], fill=(210, 220, 235))
+    R(d, 0, 168, 384, 216, (236, 240, 246))
+    for sx, sy in ((30, 70), (90, 90), (150, 76), (220, 96), (280, 72), (340, 88), (60, 124), (250, 130)): R(d, sx, sy, sx + 2, sy + 2, (255, 255, 255))
+    mammoth(d, 140, 184); mammoth(d, 270, 182, (104, 66, 44))
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "STILL ALIVE WHEN - ???", "lock", 1)
+
+def candle_dark(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(30 + yy // 10, 24 + yy // 12, 40 + yy // 10))
+    d.ellipse([132, 70, 252, 190], fill=(70, 56, 50)); d.ellipse([160, 98, 224, 162], fill=(110, 84, 60))
+    R(d, 0, 170, 384, 216, (110, 72, 44)); R(d, 0, 170, 384, 174, (140, 96, 60))
+    R(d, 180, 128, 204, 170, (240, 232, 210)); R(d, 191, 120, 193, 128, K)
+    d.polygon([(192, 100), (184, 116), (192, 122), (200, 116)], fill=(255, 190, 60)); d.polygon([(192, 108), (188, 116), (192, 120), (196, 116)], fill=(255, 240, 160))
+    R(d, 172, 168, 212, 172, (200, 190, 170))
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "WHICH CAME FIRST - ???", "lock", 1)
