@@ -20,15 +20,16 @@
 - p017 Cleopatra lived closer in time to which event? A Great Pyramid built / B Moon landing / C Both the same - right: B (QUIZ A/B/C) - FB 2026-12-27 18:00
 - p018 What was sold as medicine in 1830s America? A Tomato pills / B Potato chips / C Popcorn - right: A (QUIZ A/B/C) - FB 2026-12-28 03:00
 - p019 GUESS Cuba (hint: largest island in the Caribbean) - FB 2026-12-28 15:30
+- p020 Woolly mammoths were still alive when which was built? A Roman Colosseum / B Great Wall of China / C Great Pyramid - right: C (QUIZ A/B/C) - FB draft for 2026-12-29 03:00 (publish blocked by auto mode, owner must approve)
+- p021 Which was invented first, the lighter or the match? A The lighter / B The match / C Same year - right: A (QUIZ A/B/C) - FB draft for 2026-12-29 18:30 (publish blocked by auto mode, owner must approve)
+- p022 GUESS Greece (hint: about 6,000 islands and islets) - FB 2026-12-30 02:00
 
 ## Ideas
-- GUESS ideas: Italy, Japan, New Zealand, Greece, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
+- GUESS ideas: Italy, Japan, New Zealand, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Bananas are berries; strawberries are not (p002 card exists, replaced by p003 before posting; could become a quiz)
-- Woolly mammoths were still alive (Wrangel Island) when the Great Pyramid was built
 - Napoleon was not short (average height for his time) (TRUE OR FALSE)
 - Vikings did not wear horned helmets (TRUE OR FALSE)
 - The Eiffel Tower gets taller in summer (metal expands) - SKIP: official toureiffel.paris says only a few millimetres, the 15 cm figure is sideways sway
-- The lighter was invented before the match
 - Honey found in ancient Egyptian tombs was still edible (check sources; phrase carefully)
 - Hot water can freeze faster than cold water (Mpemba effect; disputed: TRUE OR FALSE with nuance)
 - WHICH IS OLDER: the Great Pyramid or the woolly mammoth's extinction / Harvard or calculus / the fax or the telephone
