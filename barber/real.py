@@ -1,7 +1,7 @@
 """Real-archive style. python3 real.py <episode folder> s (stills.jpg) | r (out.mp4)
 shots.json: list of {s: sentence index, dt: seconds after it starts, src: file in img/ (picture or .mp4 film), film_start, a/b: [cx,cy,height] of the 9:16 crop at start/end in SOURCE pixels, label: honest title + date}"""
 from common import *
-def st(i,d=0):return S[i]['start']-.09+d if i else 0.
+def st(i,d=0):return S[i]['start']-.09+d if i else d
 I={}
 def img(f):
     if f not in I:

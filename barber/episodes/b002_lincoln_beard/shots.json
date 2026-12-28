@@ -1,0 +1,306 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "19200.jpg",
+"a": [
+425,
+480,
+940
+],
+"b": [
+415,
+370,
+660
+],
+"label": "Abraham Lincoln · June 1860"
+},
+{
+"s": 0,
+"dt": 1.9,
+"src": "19301.jpg",
+"a": [
+435,
+480,
+900
+],
+"b": [
+435,
+370,
+640
+],
+"label": "Lincoln, three years later · 1863"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "31540.jpg",
+"a": [
+512,
+560,
+1018
+],
+"b": [
+523,
+520,
+660
+],
+"label": "Lincoln campaign button · 1860"
+},
+{
+"s": 1,
+"dt": 2.9,
+"src": "3a24149.jpg",
+"a": [
+225,
+300,
+600
+],
+"b": [
+234,
+185,
+360
+],
+"label": "Candidate Lincoln · May 1860"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "07990.jpg",
+"a": [
+260,
+330,
+560
+],
+"b": [
+270,
+310,
+400
+],
+"label": "Lincoln campaign poster · 1860"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "3a05989.jpg",
+"a": [
+185,
+260,
+500
+],
+"b": [
+182,
+205,
+290
+],
+"label": "Candidate Lincoln · May 1860"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "03934.jpg",
+"a": [
+230,
+500,
+430
+],
+"b": [
+430,
+500,
+430
+],
+"label": "Ladies' fashions, Frank Leslie's · 1861"
+},
+{
+"s": 4,
+"dt": 2.0,
+"src": "71615.jpg",
+"a": [
+430,
+480,
+820
+],
+"b": [
+424,
+390,
+580
+],
+"label": "Lincoln campaign marcher · 1860"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "03934.jpg",
+"a": [
+450,
+800,
+430
+],
+"b": [
+280,
+800,
+430
+],
+"label": "Ladies' fashions, Frank Leslie's · 1861"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "23724.jpg",
+"a": [
+420,
+330,
+440
+],
+"b": [
+620,
+330,
+440
+],
+"label": "Lincoln's home, Springfield · 1860"
+},
+{
+"s": 6,
+"dt": 2.1,
+"src": "07673.jpg",
+"a": [
+330,
+470,
+760
+],
+"b": [
+322,
+460,
+480
+],
+"label": "\"President Elect Abraham Lincoln\" · 1861"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "3b10583.jpg",
+"a": [
+243,
+310,
+600
+],
+"b": [
+243,
+255,
+400
+],
+"label": "First photo with a beard · November 25, 1860"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "3b09842.jpg",
+"a": [
+380,
+300,
+450
+],
+"b": [
+640,
+300,
+450
+],
+"label": "Lincoln's journey to Washington · 1861"
+},
+{
+"s": 8,
+"dt": 2.6,
+"src": "97244.jpg",
+"a": [
+400,
+520,
+860
+],
+"b": [
+382,
+430,
+540
+],
+"label": "Abraham Lincoln · February 1861"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "3a09558.jpg",
+"a": [
+235,
+310,
+620
+],
+"b": [
+225,
+175,
+340
+],
+"label": "Lincoln greets a crowd, New York · February 1861"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "3a32145.jpg",
+"a": [
+415,
+440,
+820
+],
+"b": [
+415,
+330,
+520
+],
+"label": "Early portrait with full beard · 1861"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "19200.jpg",
+"a": [
+425,
+420,
+800
+],
+"b": [
+415,
+360,
+640
+],
+"label": "Abraham Lincoln · June 1860"
+},
+{
+"s": 11,
+"dt": 1.4,
+"src": "3a17449.jpg",
+"a": [
+190,
+310,
+560
+],
+"b": [
+188,
+280,
+400
+],
+"label": "President Lincoln · 1861"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "19301.jpg",
+"a": [
+435,
+480,
+900
+],
+"b": [
+435,
+370,
+600
+],
+"label": "Abraham Lincoln · 1863"
+}
+]
