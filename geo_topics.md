@@ -22,7 +22,11 @@ Greenland 50x Denmark (FB Dec 27 19:00); Canada–US longest border (FB Dec 28 0
 Kiribati first New Year / 4 hemispheres (FB Dec 28 04:00); Algeria biggest in Africa (FB Dec 28 12:00); Juneau no road access (FB Dec 28 13:00);
 Saudi Arabia no permanent rivers (FB Dec 28 18:00); Lake Superior biggest freshwater lake (FB Dec 28 19:00); Darién Gap (FB Dec 29 02:00);
 Japan 14,125 islands (FB Dec 29 12:00); Nunavut bigger than Mexico (FB Dec 29 13:00); Mississippi basin 31 states (FB Dec 29 16:00);
-US towns named after foreign cities (Paris TX etc.) (FB Dec 29 17:00)
+US towns named after foreign cities (Paris TX etc.) (FB Dec 29 17:00);
+Cape Agulhas real tip of Africa (FB Dec 29 04:00); Alaska bigger than TX+CA+MT (FB Dec 29 05:00); Hawaii most isolated chain (FB Dec 29 19:30);
+Mauna Kea taller than Everest (FB Dec 29 22:00); Mariana Trench / Challenger Deep (FB Dec 30 00:30); Danube 10 countries (FB Dec 30 03:00);
+Netherlands quarter below sea level (FB Dec 30 12:00); Iceland on two plates / Silfra (FB Dec 30 13:00); Angel Falls tallest waterfall (FB Dec 30 14:00);
+Ushuaia southernmost city (FB Dec 30 16:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
