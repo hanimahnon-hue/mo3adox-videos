@@ -39,10 +39,9 @@
 - Macassar oil and the "antimacassar"
 - Baldness cures through history (Egyptian fats, Julius Caesar's laurel wreath)
 
-## In progress (claimed 2026-12-28 by the toon run, do not reuse)
-- b005 The man who died tripping on his beard (Hans Steininger)
-- b006 England's hair powder tax (1795) and the "guinea pigs"
-- b007 Roman barbers: iron razors, spider webs on cuts (Pliny)
-
 ## Done
 - b001 The barber pole and bloodletting - real FB 2026-12-27 20:00, toon FB 2026-12-27 23:00
+- b005 The man who died tripping on his beard (Hans Steininger) - toon FB 2026-12-28 16:30
+- b006 England's hair powder tax (1795) and the "guinea pigs" - toon FB 2026-12-28 21:30
+- b007 Roman barbers: iron razors, spider webs on cuts (Pliny), Martial, the ball-game case - toon FB 2026-12-29 03:00
+- (b002-b004 left free for the real run of 2026-12-28)
