@@ -1,0 +1,290 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "belle.jpg",
+"a": [
+422,
+760,
+1120
+],
+"b": [
+422,
+740,
+980
+],
+"label": "Hairstyle \"à la Belle Poule\", as drawn in 1891"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "belle.jpg",
+"a": [
+440,
+540,
+680
+],
+"b": [
+450,
+480,
+560
+],
+"label": "Hairstyle \"à la Belle Poule\", as drawn in 1891"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "gm-071.jpg",
+"a": [
+930,
+1150,
+1700
+],
+"b": [
+900,
+900,
+1050
+],
+"label": "Paris fashion plate · about 1778"
+},
+{
+"s": 2,
+"dt": 2.6,
+"src": "12969.jpg",
+"a": [
+325,
+475,
+440
+],
+"b": [
+345,
+480,
+360
+],
+"label": "Warships off St. Lucia, 1778 · English print"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "gm-119.jpg",
+"a": [
+1000,
+1000,
+1500
+],
+"b": [
+1000,
+800,
+950
+],
+"label": "Paris fashion plate · about 1778"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "hv-715.jpg",
+"a": [
+420,
+950,
+640
+],
+"b": [
+430,
+940,
+520
+],
+"label": "French cartoon on the fashion · 1775"
+},
+{
+"s": 4,
+"dt": 2.0,
+"src": "3a24857.jpg",
+"a": [
+242,
+300,
+560
+],
+"b": [
+242,
+260,
+360
+],
+"label": "Marie Antoinette, before she was queen"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "gm-167.jpg",
+"a": [
+700,
+1000,
+1350
+],
+"b": [
+750,
+870,
+900
+],
+"label": "Hairdresser at work, Paris · about 1778"
+},
+{
+"s": 5,
+"dt": 2.4,
+"src": "hv-713.jpg",
+"a": [
+950,
+700,
+1150
+],
+"b": [
+1050,
+480,
+700
+],
+"label": "French cartoon, undated · building the hairdo"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "gm-255.jpg",
+"a": [
+960,
+950,
+1400
+],
+"b": [
+950,
+760,
+850
+],
+"label": "Paris fashion plate · about 1778"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "3b00084.jpg",
+"a": [
+225,
+230,
+460
+],
+"b": [
+410,
+230,
+460
+],
+"label": "\"The Ladies Coop\", London cartoon · 1776"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "gm-135.jpg",
+"a": [
+1000,
+1050,
+1300
+],
+"b": [
+1080,
+900,
+900
+],
+"label": "At the dressing table, Paris · about 1778"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "3c15004.jpg",
+"a": [
+400,
+560,
+980
+],
+"b": [
+430,
+470,
+640
+],
+"label": "London cartoon · 1776"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "3b00083.jpg",
+"a": [
+340,
+190,
+380
+],
+"b": [
+360,
+190,
+340
+],
+"label": "London cartoon · 1777"
+},
+{
+"s": 10,
+"dt": 1.75,
+"src": "3a04052.jpg",
+"a": [
+180,
+330,
+620
+],
+"b": [
+200,
+290,
+480
+],
+"label": "\"America's Head Dress\", London cartoon · 1776"
+},
+{
+"s": 10,
+"dt": 3.6,
+"src": "13116.jpg",
+"a": [
+490,
+470,
+760
+],
+"b": [
+490,
+420,
+560
+],
+"label": "\"Miss Carolina Sulivan\", London cartoon · 1776"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "belle.jpg",
+"a": [
+422,
+760,
+1100
+],
+"b": [
+422,
+740,
+960
+],
+"label": "Hairstyle \"à la Belle Poule\", as drawn in 1891"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "gm-167.jpg",
+"a": [
+750,
+900,
+1000
+],
+"b": [
+720,
+1000,
+1400
+],
+"label": "Hairdresser at work, Paris · about 1778"
+}
+]

@@ -42,4 +42,4 @@
 - b007 Roman barbers: iron razors, spider webs on cuts (Pliny), Martial, the ball-game case - toon FB 2026-12-29 03:00
 - b002 Lincoln's beard (Grace Bedell) - real FB 2026-12-28 14:00 (made and pushed by the scheduled real run; do NOT post a second Lincoln video)
 - b003 The 1920s bob, b004 WWI gas masks and shaving - real, IN PROGRESS 2026-12-28 in the other session (slots 19:00 and 00:30), do not reuse
-- b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real, IN PROGRESS 2026-12-28 by the scheduled real run, do not reuse
+- b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real, READY in videos/b008r_ship_hair.mp4, NOT scheduled yet: use it for the first empty real slot (14:00/19:00/00:30), then write its date here
