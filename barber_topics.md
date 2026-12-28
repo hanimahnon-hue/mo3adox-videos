@@ -3,14 +3,12 @@
 ## Ideas
 - Peter the Great's beard tax and beard tokens (1698/1705)
 - The great pigtail order: Qing queue, "lose your hair or lose your head"
-- England's hair powder tax (1795) and the "guinea pigs"
 - Why judges still wear wigs
 - Louis XIII / Louis XIV and the wig craze
 - King C. Gillette and the disposable razor
 - WWI: gas masks and why soldiers had to shave
 - Ancient Egyptians shaved everything and wore wigs and fake beards (Hatshepsut)
 - Alexander the Great told his soldiers to shave (the story goes)
-- Roman barbers: iron razors, spider webs on cuts (Pliny)
 - Roman women's blond wigs; dyes made with odd things
 - Lincoln grew his beard after an 11-year-old girl's letter (Grace Bedell, 1860)
 - Ambrose Burnside and the word "sideburns"
@@ -36,11 +34,15 @@
 - Black barbers of the 1800s who became wealthy (Alonzo Herndon, John Merrick)
 - William Johnson, the barber of Natchez, and his diary
 - Longest beard at the Smithsonian (Hans Langseth)
-- The man who died tripping on his beard (Hans Steininger, legend)
 - Beards banned/taxed elsewhere; Joseph Palmer, jailed after defending his beard (1830)
 - Wig snatchers of London
 - Macassar oil and the "antimacassar"
 - Baldness cures through history (Egyptian fats, Julius Caesar's laurel wreath)
+
+## In progress (claimed 2026-12-28 by the toon run, do not reuse)
+- b005 The man who died tripping on his beard (Hans Steininger)
+- b006 England's hair powder tax (1795) and the "guinea pigs"
+- b007 Roman barbers: iron razors, spider webs on cuts (Pliny)
 
 ## Done
 - b001 The barber pole and bloodletting - real FB 2026-12-27 20:00, toon FB 2026-12-27 23:00
