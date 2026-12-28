@@ -28,3 +28,4 @@ Film ideas on archive.org (Prelinger, public domain): "A Date with Your Family" 
 - l03 Housework in 1940: Easy Does It (archive.org EasyDoes1940, Jam Handy for Chevrolet) - FB 2026-12-26 21:00
 - l04 Dialing in 1927: How to Use the Dial Phone (archive.org HowtoUse1927, Bell System / AT&T) - FB 2026-12-27 21:00
 - l05 Shopping in 1917: The Troubles of a Merchant and How to Stop Them (archive.org Troubles1925, Essanay for NCR) - FB 2026-12-28 21:00
+- l06 Dating in 1947: Are You Popular? (archive.org AreYouPo1947, Coronet Instructional Films) - FB 2026-12-29 21:00
