@@ -1,0 +1,338 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "09961.jpg",
+"a": [
+351,
+440,
+540
+],
+"b": [
+351,
+405,
+400
+],
+"label": "Bearded French serviceman, \"Dans les Flandres\" \u00b7 1914"
+},
+{
+"s": 0,
+"dt": 1.7,
+"src": "3b09264.jpg",
+"a": [
+250,
+190,
+340
+],
+"b": [
+430,
+175,
+310
+],
+"label": "U.S. Marines in gas masks, France \u00b7 1918"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "3b36844.jpg",
+"a": [
+330,
+200,
+380
+],
+"b": [
+230,
+180,
+330
+],
+"label": "\"The Gas Attack\" \u00b7 1918 or 1919"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "1s04032.jpg",
+"a": [
+330,
+270,
+400
+],
+"b": [
+250,
+290,
+340
+],
+"label": "Trenches near Ypres, Belgium \u00b7 First World War"
+},
+{
+"s": 2,
+"dt": 2.3,
+"src": "1s04241.jpg",
+"a": [
+270,
+260,
+400
+],
+"b": [
+235,
+275,
+320
+],
+"label": "Fixing telephone lines in a gas attack \u00b7 First World War"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "19116.jpg",
+"a": [
+440,
+430,
+820
+],
+"b": [
+488,
+290,
+460
+],
+"label": "Respirator for British soldiers \u00b7 about 1915"
+},
+{
+"s": 3,
+"dt": 1.9,
+"src": "19551.jpg",
+"a": [
+374,
+400,
+760
+],
+"b": [
+374,
+280,
+460
+],
+"label": "German protection against gas \u00b7 about 1915"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "1s04192.jpg",
+"a": [
+300,
+270,
+400
+],
+"b": [
+250,
+260,
+320
+],
+"label": "U.S. soldiers learning to use gas masks, France \u00b7 1918"
+},
+{
+"s": 4,
+"dt": 2.0,
+"src": "26284.jpg",
+"a": [
+430,
+450,
+820
+],
+"b": [
+449,
+380,
+540
+],
+"label": "German gas mask \u00b7 about 1915 to 1918"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "3a49156.jpg",
+"a": [
+330,
+250,
+440
+],
+"b": [
+340,
+225,
+360
+],
+"label": "\"The Gas Alarm\" \u00b7 1918"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "3g11015.jpg",
+"a": [
+320,
+430,
+520
+],
+"b": [
+315,
+430,
+400
+],
+"label": "Lord Kitchener, recruiting poster \u00b7 1915"
+},
+{
+"s": 6,
+"dt": 2.6,
+"src": "24352.jpg",
+"a": [
+330,
+420,
+800
+],
+"b": [
+300,
+390,
+520
+],
+"label": "General Sir Henry Horne \u00b7 about 1915 to 1920"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "1s50603.jpg",
+"a": [
+300,
+300,
+420
+],
+"b": [
+380,
+340,
+340
+],
+"label": "British soldiers in a trench \u00b7 1916"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "28756.jpg",
+"a": [
+370,
+400,
+760
+],
+"b": [
+372,
+220,
+430
+],
+"label": "Soldier shaving \u00b7 about 1915 to 1920"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "1t70856.jpg",
+"a": [
+344,
+500,
+980
+],
+"b": [
+344,
+480,
+890
+],
+"label": "Gillette trademark \u00b7 1908"
+},
+{
+"s": 9,
+"dt": 2.4,
+"src": "16462.jpg",
+"a": [
+290,
+360,
+640
+],
+"b": [
+260,
+290,
+460
+],
+"label": "American soldiers' open-air barbershop, France \u00b7 June 1918"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "3c03167.jpg",
+"a": [
+410,
+480,
+880
+],
+"b": [
+405,
+370,
+500
+],
+"label": "King C. Gillette \u00b7 about 1906"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "11434.jpg",
+"a": [
+620,
+380,
+660
+],
+"b": [
+440,
+400,
+460
+],
+"label": "U.S. troops sailing home from France \u00b7 July 1919"
+},
+{
+"s": 11,
+"dt": 2.4,
+"src": "06177.jpg",
+"a": [
+620,
+360,
+600
+],
+"b": [
+760,
+320,
+460
+],
+"label": "Barbershop in a soldiers' canteen, France \u00b7 March 1918"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "54693.jpg",
+"a": [
+345,
+480,
+860
+],
+"b": [
+480,
+300,
+540
+],
+"label": "U.S. soldiers, 77th Division \u00b7 1917 or 1918"
+},
+{
+"s": 13,
+"dt": 0,
+"src": "40805.jpg",
+"a": [
+330,
+560,
+760
+],
+"b": [
+322,
+510,
+470
+],
+"label": "Soldiers in gas masks \u00b7 1918 or 1919"
+}
+]

@@ -1,0 +1,338 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "32426.jpg",
+"a": [
+338,
+230,
+440
+],
+"b": [
+334,
+185,
+330
+],
+"label": "Clara Bow, movie star \u00b7 1920s"
+},
+{
+"s": 0,
+"dt": 1.6,
+"src": "30510.jpg",
+"a": [
+367,
+430,
+760
+],
+"b": [
+367,
+380,
+560
+],
+"label": "Colleen Moore, movie star \u00b7 1920"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "3a20556.jpg",
+"a": [
+229,
+330,
+600
+],
+"b": [
+229,
+275,
+340
+],
+"label": "\"Solco Shingle Bobs\" advertisement \u00b7 1924"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "33592.jpg",
+"a": [
+380,
+400,
+800
+],
+"b": [
+370,
+320,
+540
+],
+"label": "\"Gibson Girl\", drawing by Charles Dana Gibson \u00b7 about 1900"
+},
+{
+"s": 2,
+"dt": 1.9,
+"src": "1t40550.jpg",
+"a": [
+350,
+500,
+620
+],
+"b": [
+353,
+470,
+430
+],
+"label": "Hair tonic trademark \u00b7 1903"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "21768.jpg",
+"a": [
+370,
+460,
+860
+],
+"b": [
+360,
+340,
+520
+],
+"label": "Irene Castle \u00b7 about 1915 to 1920"
+},
+{
+"s": 3,
+"dt": 2.3,
+"src": "21168.jpg",
+"a": [
+680,
+340,
+640
+],
+"b": [
+712,
+235,
+400
+],
+"label": "Irene Castle \u00b7 about 1915 to 1920"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "3c03763.jpg",
+"a": [
+330,
+430,
+620
+],
+"b": [
+380,
+425,
+520
+],
+"label": "Dancers with Washington baseball players \u00b7 1924"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "1s51283.jpg",
+"a": [
+200,
+185,
+300
+],
+"b": [
+195,
+155,
+230
+],
+"label": "\"The Bobbed Haired Bandit\", staged photo series \u00b7 1924"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "8a17597.jpg",
+"a": [
+540,
+360,
+680
+],
+"b": [
+580,
+340,
+560
+],
+"label": "Barbershop window, Lancaster, Ohio \u00b7 1938"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "32453.jpg",
+"a": [
+392,
+340,
+680
+],
+"b": [
+392,
+190,
+360
+],
+"label": "Louise Brooks \u00b7 early 1920s"
+},
+{
+"s": 7,
+"dt": 2.3,
+"src": "1s51286.jpg",
+"a": [
+110,
+130,
+220
+],
+"b": [
+330,
+135,
+210
+],
+"label": "\"The Bobbed Haired Bandit\", staged photo series \u00b7 1924"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "95793.jpg",
+"a": [
+640,
+440,
+760
+],
+"b": [
+650,
+390,
+460
+],
+"label": "Clara Bow in the film \"Dancing Mothers\" \u00b7 1926"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "1s51284.jpg",
+"a": [
+95,
+160,
+250
+],
+"b": [
+85,
+140,
+200
+],
+"label": "\"The Bobbed Haired Bandit\", staged photo series \u00b7 1924"
+},
+{
+"s": 9,
+"dt": 2.6,
+"src": "3c32293.jpg",
+"a": [
+400,
+430,
+800
+],
+"b": [
+430,
+340,
+560
+],
+"label": "Detectives who caught the real bandit \u00b7 1924"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "51089.jpg",
+"a": [
+385,
+520,
+960
+],
+"b": [
+380,
+600,
+720
+],
+"label": "\"Miss America receives a permanent wave\" \u00b7 1926"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "8a17597.jpg",
+"a": [
+594,
+250,
+440
+],
+"b": [
+480,
+350,
+400
+],
+"label": "Barbershop window, Lancaster, Ohio \u00b7 1938"
+},
+{
+"s": 11,
+"dt": 2.7,
+"src": "8a17597.jpg",
+"a": [
+620,
+340,
+400
+],
+"b": [
+735,
+350,
+370
+],
+"label": "Barbershop window, Lancaster, Ohio \u00b7 1938"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "33592.jpg",
+"a": [
+370,
+320,
+560
+],
+"b": [
+370,
+320,
+500
+],
+"label": "\"Gibson Girl\", drawing by Charles Dana Gibson \u00b7 about 1900"
+},
+{
+"s": 12,
+"dt": 1.1,
+"src": "30510.jpg",
+"a": [
+367,
+350,
+540
+],
+"b": [
+367,
+330,
+480
+],
+"label": "Colleen Moore, movie star \u00b7 1920"
+},
+{
+"s": 13,
+"dt": 0,
+"src": "34521.jpg",
+"a": [
+395,
+420,
+820
+],
+"b": [
+400,
+260,
+500
+],
+"label": "Irene Castle \u00b7 1920s"
+}
+]
