@@ -6,13 +6,10 @@
 - Why judges still wear wigs
 - Louis XIII / Louis XIV and the wig craze
 - King C. Gillette and the disposable razor
-- WWI: gas masks and why soldiers had to shave
 - Ancient Egyptians shaved everything and wore wigs and fake beards (Hatshepsut)
 - Alexander the Great told his soldiers to shave (the story goes)
 - Roman women's blond wigs; dyes made with odd things
-- Lincoln grew his beard after an 11-year-old girl's letter (Grace Bedell, 1860)
 - Ambrose Burnside and the word "sideburns"
-- The 1920s bob: haircuts that caused scandals, women queuing at barbershops
 - The first electric clipper: Leo Wahl; Jacob Schick's electric razor
 - Marjorie Joyner and the permanent wave machine
 - Madam C. J. Walker
@@ -44,4 +41,4 @@
 - b005 The man who died tripping on his beard (Hans Steininger) - toon FB 2026-12-28 16:30
 - b006 England's hair powder tax (1795) and the "guinea pigs" - toon FB 2026-12-28 21:30
 - b007 Roman barbers: iron razors, spider webs on cuts (Pliny), Martial, the ball-game case - toon FB 2026-12-29 03:00
-- (b002-b004 left free for the real run of 2026-12-28)
+- b002 Lincoln beard (Grace Bedell), b003 The 1920s bob, b004 WWI gas masks and shaving - real, IN PROGRESS 2026-12-28, do not reuse
