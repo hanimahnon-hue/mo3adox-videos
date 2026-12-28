@@ -19,7 +19,6 @@
 - The military buzz cut: why "induction cuts"
 - Elvis's army haircut (1958)
 - The flattop and the "duck's tail" ban in schools
-- 1700s towering hairdos: ships in the hair (Marie Antoinette's era)
 - Hair jewelry of the Victorians
 - Shaving with sharks' teeth, flint and shells in prehistory
 - Samurai topknots and the 1871 haircut edict
@@ -41,4 +40,6 @@
 - b005 The man who died tripping on his beard (Hans Steininger) - toon FB 2026-12-28 16:30
 - b006 England's hair powder tax (1795) and the "guinea pigs" - toon FB 2026-12-28 21:30
 - b007 Roman barbers: iron razors, spider webs on cuts (Pliny), Martial, the ball-game case - toon FB 2026-12-29 03:00
-- b002 Lincoln beard (Grace Bedell), b003 The 1920s bob, b004 WWI gas masks and shaving - real, IN PROGRESS 2026-12-28, do not reuse
+- b002 Lincoln's beard (Grace Bedell) - real FB 2026-12-28 14:00 (made and pushed by the scheduled real run; do NOT post a second Lincoln video)
+- b003 The 1920s bob, b004 WWI gas masks and shaving - real, IN PROGRESS 2026-12-28 in the other session (slots 19:00 and 00:30), do not reuse
+- b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real, IN PROGRESS 2026-12-28 by the scheduled real run, do not reuse
