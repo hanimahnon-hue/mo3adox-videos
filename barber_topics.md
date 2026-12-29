@@ -19,7 +19,7 @@
 - The flattop and the "duck's tail" ban in schools
 - Hair jewelry of the Victorians
 - Shaving with sharks' teeth, flint and shells in prehistory
-- Sikh, Viking or Celtic hair care: Viking combs and Saturday baths
+- Sikh or Celtic hair care
 - Samson, and why hair meant power for Frankish "long-haired kings"
 - Sweeney Todd: fiction, not fact
 - "Shave and a haircut, two bits": where it comes from
@@ -27,8 +27,8 @@
 - Black barbers of the 1800s who became wealthy (Alonzo Herndon, John Merrick)
 - William Johnson, the barber of Natchez, and his diary
 - Longest beard at the Smithsonian (Hans Langseth)
-- Beards banned/taxed elsewhere; Joseph Palmer, jailed after defending his beard (1830)
-- Wig snatchers of London
+- Beards banned/taxed elsewhere
+- London 1765: jobless wigmakers marched to ask the king to make men wear wigs, and the crowd cut THEIR hair (Andrews, gutenberg 19925; Walpole's wooden legs joke)
 - Macassar oil and the "antimacassar"
 - Baldness cures through history (Egyptian fats, Julius Caesar's laurel wreath)
 
@@ -44,3 +44,6 @@
 - b009 Peter the Great's beard tax and tokens - real FB 2026-12-29 19:00
 - b010 Ancient Egypt: Hatshepsut's fake beard, shaving, wigs, cats - real FB 2026-12-30 00:30
 - b011 Samurai topknots and the 1871 haircut edict - real FB 2026-12-30 14:00 (so the 2026-12-30 real run starts at 19:00)
+- b012 Joseph Palmer, jailed over his beard (1830) - toon FB 2026-12-29 16:30
+- b013 The wig snatchers of London (boy in a basket, John Gay 1716, bigwigs) - toon FB 2026-12-29 21:30
+- b014 Viking combs and Saturday baths (English chronicle, Danish haircut) - toon FB 2026-12-30 03:00
