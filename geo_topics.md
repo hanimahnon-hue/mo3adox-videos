@@ -26,7 +26,9 @@ US towns named after foreign cities (Paris TX etc.) (FB Dec 29 17:00);
 Cape Agulhas real tip of Africa (FB Dec 30 13:00); Alaska bigger than TX+CA+MT (FB Dec 30 17:00); Hawaii most isolated chain (FB Dec 30 20:00);
 Mauna Kea taller than Everest (FB Dec 30 22:00); Mariana Trench / Challenger Deep (FB Dec 31 01:00); Danube 10 countries (FB Dec 31 13:00);
 Netherlands quarter below sea level (FB Dec 31 17:00); Iceland on two plates / Silfra (FB Dec 31 20:00); Angel Falls tallest waterfall (FB Dec 31 22:00);
-Ushuaia southernmost city (FB Jan 1 01:00)
+Ushuaia southernmost city (FB Jan 1 01:00);
+Russia 11 time zones (FB Jan 1 13:00); Congo River crosses Equator twice (FB Jan 1 17:00); Lake Chad shrank 90% (FB Jan 1 20:00);
+Andes longest range on land (FB Jan 1 22:00); Amazon 20% of river discharge (FB Jan 2 01:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
