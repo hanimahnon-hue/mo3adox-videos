@@ -1,0 +1,322 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "warrior.jpg",
+"a": [
+1455,
+1786,
+2660
+],
+"b": [
+1424,
+1444,
+1596
+],
+"label": "Man in samurai armor, studio photo · about 1877"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "two.jpg",
+"a": [
+1455,
+1824,
+2356
+],
+"b": [
+1609,
+1368,
+1064
+],
+"label": "Two men, possibly samurai · about 1877"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "armor.jpg",
+"a": [
+1368,
+995,
+1552
+],
+"b": [
+1368,
+836,
+1194
+],
+"label": "Old samurai armor, Japan · 1905"
+},
+{
+"s": 2,
+"dt": 2.0,
+"src": "helmet.jpg",
+"a": [
+1976,
+1425,
+2850
+],
+"b": [
+2090,
+1282,
+2422
+],
+"label": "Samurai helmet · 1600s to 1700s"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "broadway.jpg",
+"a": [
+1140,
+944,
+1606
+],
+"b": [
+1140,
+944,
+1322
+],
+"label": "Parade for the Japanese envoys, New York · 1860"
+},
+{
+"s": 3,
+"dt": 2.5,
+"src": "willard2.jpg",
+"a": [
+1520,
+1524,
+2590
+],
+"b": [
+1596,
+1280,
+1828
+],
+"label": "Japanese visitors watch a shave, Washington · 1860"
+},
+{
+"s": 3,
+"dt": 4.6,
+"src": "willard.jpg",
+"a": [
+606,
+707,
+1352
+],
+"b": [
+632,
+538,
+845
+],
+"label": "Harper's Weekly · May 26, 1860"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "western.jpg",
+"a": [
+1314,
+1704,
+2840
+],
+"b": [
+1261,
+1591,
+2083
+],
+"label": "\"Western Clothes,\" Japanese print · 1889"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "constit.jpg",
+"a": [
+1596,
+984,
+1969
+],
+"b": [
+1596,
+886,
+1477
+],
+"label": "Emperor announces the constitution, print · 1889"
+},
+{
+"s": 5,
+"dt": 2.7,
+"src": "beato.jpg",
+"a": [
+1523,
+1563,
+2792
+],
+"b": [
+1523,
+1228,
+1675
+],
+"label": "Samurai, Yokohama · 1864 to 1865"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "retainer.jpg",
+"a": [
+1381,
+1710,
+2280
+],
+"b": [
+1381,
+1596,
+1596
+],
+"label": "Samurai kneeling to an official · about 1877"
+},
+{
+"s": 6,
+"dt": 2.0,
+"src": "police.jpg",
+"a": [
+340,
+516,
+898
+],
+"b": [
+500,
+516,
+842
+],
+"label": "\"Police Superintendent's Party,\" print · 1877"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "family.jpg",
+"a": [
+1748,
+1361,
+2495
+],
+"b": [
+1729,
+822,
+1191
+],
+"label": "Emperor Meiji and his family, print · 1900"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "police.jpg",
+"a": [
+1560,
+505,
+842
+],
+"b": [
+1440,
+505,
+729
+],
+"label": "\"Police Superintendent's Party,\" print · 1877"
+},
+{
+"s": 8,
+"dt": 2.4,
+"src": "constit.jpg",
+"a": [
+1140,
+1181,
+1378
+],
+"b": [
+760,
+1221,
+1181
+],
+"label": "Emperor announces the constitution, print · 1889"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "hairdr.jpg",
+"a": [
+1674,
+1900,
+2850
+],
+"b": [
+1826,
+1672,
+2090
+],
+"label": "Hairdresser making a call, Japan · 1905"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "sumo1.jpg",
+"a": [
+634,
+691,
+1229
+],
+"b": [
+634,
+538,
+645
+],
+"label": "Sumo wrestler · about 1907"
+},
+{
+"s": 10,
+"dt": 2.8,
+"src": "sumo4.jpg",
+"a": [
+1824,
+1592,
+2205
+],
+"b": [
+1596,
+1409,
+1531
+],
+"label": "Sumo wrestlers · about 1877"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "kamiyui.jpg",
+"a": [
+1282,
+1824,
+3040
+],
+"b": [
+1076,
+2280,
+1900
+],
+"label": "\"Hairdresser,\" Japanese print · about 1798 to 1801"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "beato.jpg",
+"a": [
+1523,
+1787,
+3536
+],
+"b": [
+1523,
+1563,
+2792
+],
+"label": "Samurai, Yokohama · 1864 to 1865"
+}
+]

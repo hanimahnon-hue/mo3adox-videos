@@ -1,0 +1,338 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "lubok.jpg",
+"a": [
+905,
+1786,
+2356
+],
+"b": [
+950,
+1596,
+1520
+],
+"label": "Barber cuts a beard, old Russian print · early 1700s"
+},
+{
+"s": 0,
+"dt": 1.6,
+"src": "tolstoy.jpg",
+"a": [
+1232,
+1748,
+2850
+],
+"b": [
+1232,
+1596,
+1900
+],
+"label": "Russian writer Leo Tolstoy · 1880s"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "p_young.jpg",
+"a": [
+1515,
+1900,
+3230
+],
+"b": [
+1515,
+1596,
+1900
+],
+"label": "Tsar Peter the Great · print, about 1680 to 1710"
+},
+{
+"s": 1,
+"dt": 2.5,
+"src": "peterw.jpg",
+"a": [
+702,
+2128,
+1748
+],
+"b": [
+702,
+1976,
+1368
+],
+"label": "Peter in Western European dress · book, 1884"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "sleeves.jpg",
+"a": [
+1824,
+1132,
+2150
+],
+"b": [
+1938,
+1018,
+1810
+],
+"label": "Peter cuts the long sleeves of his nobles · book, 1884"
+},
+{
+"s": 2,
+"dt": 1.9,
+"src": "p_armor.jpg",
+"a": [
+606,
+691,
+1306
+],
+"b": [
+534,
+553,
+768
+],
+"label": "Peter the Great · print, 1879"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "shein.jpg",
+"a": [
+1652,
+1976,
+1596
+],
+"b": [
+1652,
+1938,
+1254
+],
+"label": "General Alexis Shein · book, 1884"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "nikon.jpg",
+"a": [
+1607,
+2090,
+1672
+],
+"b": [
+1607,
+1976,
+1292
+],
+"label": "Patriarch Nikon, an earlier church leader · book, 1884"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "kremlin.jpg",
+"a": [
+854,
+768,
+1459
+],
+"b": [
+968,
+952,
+922
+],
+"label": "Market by the Kremlin wall, Moscow · 1898"
+},
+{
+"s": 5,
+"dt": 2.3,
+"src": "hall2.jpg",
+"a": [
+1064,
+988,
+1680
+],
+"b": [
+1254,
+988,
+1581
+],
+"label": "Reception hall, Kremlin palace, Moscow · 1903"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "oldman.jpg",
+"a": [
+1420,
+1290,
+2150
+],
+"b": [
+1420,
+914,
+1129
+],
+"label": "Man from northern Russia · 1909"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "token.jpg",
+"a": [
+1607,
+1900,
+1976
+],
+"b": [
+1810,
+1824,
+1140
+],
+"label": "Beard tax token · book, 1884"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "streltsi.jpg",
+"a": [
+1629,
+2014,
+1520
+],
+"b": [
+1629,
+1938,
+1216
+],
+"label": "Officers of the Streltsy, the tsar's guards · book, 1884"
+},
+{
+"s": 8,
+"dt": 1.9,
+"src": "lubok.jpg",
+"a": [
+769,
+1672,
+1368
+],
+"b": [
+1041,
+1520,
+1140
+],
+"label": "Barber cuts a beard, old Russian print · early 1700s"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "priest2.jpg",
+"a": [
+814,
+562,
+1069
+],
+"b": [
+799,
+394,
+698
+],
+"label": "Russian priest, Crimea · 1920"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "mendiant.jpg",
+"a": [
+1500,
+1786,
+3040
+],
+"b": [
+1500,
+1216,
+1596
+],
+"label": "\"Mendiant Russe\" (Russian beggar) · about 1890 to 1906"
+},
+{
+"s": 10,
+"dt": 2.5,
+"src": "table.jpg",
+"a": [
+549,
+952,
+1075
+],
+"b": [
+756,
+952,
+845
+],
+"label": "Russian peasants at a table · about 1875"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "statue.jpg",
+"a": [
+760,
+824,
+1570
+],
+"b": [
+760,
+746,
+1217
+],
+"label": "Statue of Peter the Great, St. Petersburg · 1905"
+},
+{
+"s": 11,
+"dt": 2.0,
+"src": "unveil.jpg",
+"a": [
+2584,
+1388,
+2638
+],
+"b": [
+2774,
+1250,
+2222
+],
+"label": "Unveiling a monument to Peter, St. Petersburg · 1909"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "three.jpg",
+"a": [
+887,
+1200,
+1715
+],
+"b": [
+887,
+1029,
+1143
+],
+"label": "A. P. Kalganov, factory worker, Russia · 1910"
+},
+{
+"s": 13,
+"dt": 0,
+"src": "p_kneller.jpg",
+"a": [
+540,
+614,
+952
+],
+"b": [
+540,
+522,
+691
+],
+"label": "Peter the Great · print, 1800s"
+}
+]

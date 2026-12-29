@@ -1,0 +1,354 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "hook.jpg",
+"a": [
+672,
+840,
+1600
+],
+"b": [
+672,
+640,
+1000
+],
+"label": "Statue of Hatshepsut · about 1473 to 1458 B.C."
+},
+{
+"s": 1,
+"dt": 0,
+"src": "kneel.jpg",
+"a": [
+1756,
+1900,
+3800
+],
+"b": [
+1756,
+1786,
+2736
+],
+"label": "Statue of Hatshepsut · about 1473 to 1458 B.C."
+},
+{
+"s": 2,
+"dt": 0,
+"src": "menkaure.jpg",
+"a": [
+1020,
+800,
+1599
+],
+"b": [
+1020,
+752,
+1199
+],
+"label": "King Menkaure · about 2490 to 2472 B.C."
+},
+{
+"s": 2,
+"dt": 1.8,
+"src": "kn2.jpg",
+"a": [
+881,
+1225,
+1914
+],
+"b": [
+965,
+918,
+1225
+],
+"label": "Statue of Hatshepsut · about 1473 to 1458 B.C."
+},
+{
+"s": 3,
+"dt": 0,
+"src": "bronze.jpg",
+"a": [
+620,
+760,
+1400
+],
+"b": [
+620,
+540,
+840
+],
+"label": "Bronze figure, ruler or priest · about 700s B.C."
+},
+{
+"s": 3,
+"dt": 2.0,
+"src": "nakht.jpg",
+"a": [
+1216,
+1624,
+2598
+],
+"b": [
+1216,
+1364,
+1624
+],
+"label": "Nakht and his wife, copy of a tomb painting · about 1400 B.C."
+},
+{
+"s": 4,
+"dt": 0,
+"src": "razor.jpg",
+"a": [
+700,
+775,
+1490
+],
+"b": [
+600,
+745,
+1266
+],
+"label": "Razor from the tomb of Hatnefer · about 1492 to 1473 B.C."
+},
+{
+"s": 5,
+"dt": 0,
+"src": "priest.jpg",
+"a": [
+774,
+1040,
+2000
+],
+"b": [
+774,
+1000,
+1600
+],
+"label": "Head of a priest · 525 to 332 B.C."
+},
+{
+"s": 5,
+"dt": 2.2,
+"src": "relief.jpg",
+"a": [
+1040,
+736,
+1326
+],
+"b": [
+1140,
+663,
+1031
+],
+"label": "Relief with a priest · about 1353 to 1323 B.C."
+},
+{
+"s": 5,
+"dt": 4.2,
+"src": "priestb.jpg",
+"a": [
+612,
+900,
+1500
+],
+"b": [
+612,
+640,
+900
+],
+"label": "Priest, bronze figure · about 945 to 712 B.C."
+},
+{
+"s": 6,
+"dt": 0,
+"src": "combs.jpg",
+"a": [
+854,
+1976,
+2660
+],
+"b": [
+683,
+1900,
+1900
+],
+"label": "Egyptian combs · about 3900 to 3500 B.C."
+},
+{
+"s": 7,
+"dt": 0,
+"src": "mask.jpg",
+"a": [
+920,
+896,
+1791
+],
+"b": [
+920,
+806,
+1343
+],
+"label": "Funerary mask with a wig · about 1479 to 1425 B.C."
+},
+{
+"s": 7,
+"dt": 1.8,
+"src": "amenemopet.jpg",
+"a": [
+944,
+875,
+1750
+],
+"b": [
+944,
+739,
+1361
+],
+"label": "Coffin of Amenemopet · about 975 to 909 B.C."
+},
+{
+"s": 8,
+"dt": 0,
+"src": "yuny.jpg",
+"a": [
+795,
+800,
+1400
+],
+"b": [
+795,
+540,
+840
+],
+"label": "Yuny in his wig · about 1294 to 1279 B.C."
+},
+{
+"s": 8,
+"dt": 2.3,
+"src": "couple.jpg",
+"a": [
+1817,
+633,
+1005
+],
+"b": [
+1817,
+614,
+819
+],
+"label": "Renenutet in her wig · about 1294 to 1279 B.C."
+},
+{
+"s": 9,
+"dt": 0,
+"src": "cairo.jpg",
+"a": [
+1900,
+1689,
+2456
+],
+"b": [
+1824,
+1903,
+1842
+],
+"label": "Street barber, Egypt · about 1900 to 1920"
+},
+{
+"s": 9,
+"dt": 2.6,
+"src": "cairo2.jpg",
+"a": [
+1102,
+994,
+1690
+],
+"b": [
+1064,
+994,
+1392
+],
+"label": "Street barber, Cairo · 1904"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "cat1.jpg",
+"a": [
+1489,
+1861,
+3164
+],
+"b": [
+1668,
+1489,
+1861
+],
+"label": "Cat-shaped jar · about 1990 to 1900 B.C."
+},
+{
+"s": 10,
+"dt": 1.7,
+"src": "cat3.jpg",
+"a": [
+735,
+960,
+1700
+],
+"b": [
+868,
+700,
+1000
+],
+"label": "Bronze cat · 664 to 30 B.C."
+},
+{
+"s": 10,
+"dt": 3.5,
+"src": "cat2.jpg",
+"a": [
+750,
+960,
+1600
+],
+"b": [
+750,
+700,
+900
+],
+"label": "Cat statuette · 664 to 30 B.C."
+},
+{
+"s": 11,
+"dt": 0,
+"src": "cat4.jpg",
+"a": [
+683,
+406,
+812
+],
+"b": [
+683,
+406,
+690
+],
+"label": "Cat under a chair, copy of a tomb painting · about 1500 B.C."
+},
+{
+"s": 12,
+"dt": 0,
+"src": "giza.jpg",
+"a": [
+1216,
+1423,
+2846
+],
+"b": [
+1216,
+1423,
+2277
+],
+"label": "The Great Sphinx, Giza · 1860s to 1870s"
+}
+]
