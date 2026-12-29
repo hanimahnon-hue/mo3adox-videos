@@ -5,7 +5,11 @@ Engine: tools/geo/geomap.py (cairo vector map, fast: ~3 min per short). Example:
 
 1. `bash setup.sh` and `pip install --break-system-packages -q cairocffi`.
 2. Pick 5 NEW topics (geo_topics.md; never a "Done" one). Fact-check every number/name with web search.
-3. Per short: write 7–11 short sentences in work/geoNN/sents.json (hook first; end with a question or "Follow for more maps").
+3. Per short: write 7–11 short sentences in work/geoNN/sents.json (end with a question or "Follow for more maps").
+   HOOK RULE (owner, 2026-12-29): sentence 1 is ALWAYS an intriguing QUESTION that makes the viewer stay to the end for the answer,
+   and the answer comes only later in the video (not in sentence 1). Examples: "Which river crosses the Equator twice?",
+   "Why is it already 6 p.m. in one part of Russia when it's 8 a.m. in another?", "Where did 90% of this lake go?".
+   Show the question as a TITLE on screen in shot 1 (plus the caption) so it reads without sound. The FB caption's title line is the same question.
    Voice: `python3 tools/tts.py am_michael 1.1 work/geoNN/vo.wav work/geoNN/sents.json` (writes vo.json timings).
 4. Write work/geoNN/scene.json: one shot per sentence (start/end from vo.json). Every country/state named in the narration
    gets a region highlight on that beat (see geomap.py docstring: region, pin, dot, path, line, number, title, caption, card;
