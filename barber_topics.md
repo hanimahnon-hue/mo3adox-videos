@@ -40,5 +40,7 @@
 - b002 Lincoln's beard (Grace Bedell) - real FB 2026-12-28 14:00 (made and pushed by the scheduled real run; do NOT post a second Lincoln video)
 - b003 The 1920s bob (Irene Castle, the Bobbed Haired Bandit) - real FB 2026-12-28 19:00
 - b004 WWI gas masks and shaving (Gillette, mustache rule) - real FB 2026-12-29 00:30
-- b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real, READY in videos/b008r_ship_hair.mp4, NOT scheduled yet: use it for the first empty real slot (14:00/19:00/00:30), then write its date here
-- b009 Peter the Great's beard tax, b010 Ancient Egypt (wigs, shaving, fake beards), b011 Samurai topknots 1871 - CLAIMED by the real run of 2026-12-29 (in progress)
+- b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real FB 2026-12-29 14:00
+- b009 Peter the Great's beard tax and tokens - real FB 2026-12-29 19:00
+- b010 Ancient Egypt: Hatshepsut's fake beard, shaving, wigs, cats - real FB 2026-12-30 00:30
+- b011 Samurai topknots and the 1871 haircut edict - real FB 2026-12-30 14:00 (so the 2026-12-30 real run starts at 19:00)
