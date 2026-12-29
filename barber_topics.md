@@ -1,12 +1,10 @@
 # Barber Stories - topics (every one still needs a fact-check)
 
 ## Ideas
-- Peter the Great's beard tax and beard tokens (1698/1705)
 - The great pigtail order: Qing queue, "lose your hair or lose your head"
 - Why judges still wear wigs
 - Louis XIII / Louis XIV and the wig craze
 - King C. Gillette and the disposable razor
-- Ancient Egyptians shaved everything and wore wigs and fake beards (Hatshepsut)
 - Alexander the Great told his soldiers to shave (the story goes)
 - Roman women's blond wigs; dyes made with odd things
 - Ambrose Burnside and the word "sideburns"
@@ -21,7 +19,6 @@
 - The flattop and the "duck's tail" ban in schools
 - Hair jewelry of the Victorians
 - Shaving with sharks' teeth, flint and shells in prehistory
-- Samurai topknots and the 1871 haircut edict
 - Sikh, Viking or Celtic hair care: Viking combs and Saturday baths
 - Samson, and why hair meant power for Frankish "long-haired kings"
 - Sweeney Todd: fiction, not fact
@@ -44,3 +41,4 @@
 - b003 The 1920s bob (Irene Castle, the Bobbed Haired Bandit) - real FB 2026-12-28 19:00
 - b004 WWI gas masks and shaving (Gillette, mustache rule) - real FB 2026-12-29 00:30
 - b008 1770s ship hairdos (Belle Poule, Marie Antoinette's era) - real, READY in videos/b008r_ship_hair.mp4, NOT scheduled yet: use it for the first empty real slot (14:00/19:00/00:30), then write its date here
+- b009 Peter the Great's beard tax, b010 Ancient Egypt (wigs, shaving, fake beards), b011 Samurai topknots 1871 - CLAIMED by the real run of 2026-12-29 (in progress)
