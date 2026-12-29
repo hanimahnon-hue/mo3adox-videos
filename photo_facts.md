@@ -24,8 +24,8 @@
 - p021 Which was invented first, the lighter or the match? A The lighter / B The match / C Same year - right: A (QUIZ A/B/C) - FB draft for 2026-12-29 18:30 (publish blocked by auto mode, owner must approve)
 - p022 GUESS Greece (hint: about 6,000 islands and islets) - FB 2026-12-30 02:00
 - p023 Which of these fruits is actually a berry? A Strawberry / B Banana / C Raspberry - right: B (QUIZ A/B/C) - FB 2026-12-29 19:30 (15:30 was too_close)
-- p024 What colour is a polar bear's skin? A White / B Pink / C Black - right: C (QUIZ A/B/C) - FB 2026-12-30 15:30
-- p025 GUESS New Zealand (hint: women voted here first, in 1893; spec uses bbox [165,-48,179,-34] to drop far islands) - FB 2026-12-31 02:00
+- p024 What colour is a polar bear's skin? A White / B Pink / C Black - right: C (QUIZ A/B/C) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
+- p025 GUESS New Zealand (hint: women voted here first, in 1893; spec uses bbox [165,-48,179,-34] to drop far islands) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
 
 ## Ideas
 - GUESS ideas: Italy, Japan, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
