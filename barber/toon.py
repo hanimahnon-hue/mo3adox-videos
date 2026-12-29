@@ -121,6 +121,44 @@ def fist(c,x,y,col=SK):
     rr(c,x,y-105,190,210,60);fs(c,col,12)
     for i in range(4):rr(c,x+95,y-100+i*50,110,50,24);fs(c,col,9)
     rr(c,x+20,y-128,140,56,27);fs(c,col,9)
+# --- shared props added 2026-12-29 ---
+def beard(c,x,y,s,L,sway=0,col=(.80,.47,.20),w=1.0,mouth='ok',split=False):
+    # x,y,s = the face; L = length below the chin in px (unscaled)
+    c.save();c.translate(x,y);c.scale(s,s);L=L/s;e=120+L
+    def lock(x0,x1,dx):
+        c.new_path();c.move_to(x0,20);c.curve_to(x0+4*w,120,x0*.9,120+L*.55,x0*.45+dx*.6,120+L*.8);c.curve_to(x0*.2+dx,e,dx,e+8,dx+x1*.1,e+18)
+        c.curve_to(x1*.35+dx,e,x1*.5+dx*.6,120+L*.8,x1*.9,120+L*.55);c.curve_to(x1,120,x1,60,x1,20);c.curve_to(x1*.55,58,x0*.55,58,x0,20);c.close_path();fs(c,col,9)
+    lock(-97*w,97*w,sway)
+    c.set_source_rgb(*dk(col,.72));c.set_line_width(7);c.set_line_cap(C.LINE_CAP_ROUND)
+    for q in(-52,-26,0,26,52):
+        c.new_path();c.move_to(q*w,112);c.curve_to(q*w,120+L*.3,q*.8*w+sway*.3,120+L*.55,q*.4*w+sway*.75,120+L*.82);c.stroke()
+    if split:c.new_path();c.move_to(0,130);c.line_to(sway*.8,e);c.set_line_width(16);c.stroke()
+    if mouth=='shock':el(c,0,80,24,20);fs(c,(.45,.08,.1),7)
+    else:c.new_path();c.move_to(-20,78);c.curve_to(-8,90,8,90,20,78);c.set_source_rgb(*K);c.set_line_width(8);c.stroke()
+    c.new_path();c.move_to(0,46);c.curve_to(-30,32,-60,56,-82,44);c.curve_to(-64,84,-20,72,0,60);c.curve_to(20,72,64,84,82,44);c.curve_to(60,56,30,32,0,46);c.close_path();fs(c,dk(col,.88),6)
+    c.restore()
+def heart(c,x,y,s,col=(.93,.25,.38)):
+    c.new_path();c.move_to(x,y+s);c.curve_to(x-s*1.7,y-s*.1,x-s*.9,y-s*1.2,x,y-s*.35);c.curve_to(x+s*.9,y-s*1.2,x+s*1.7,y-s*.1,x,y+s);c.close_path();fs(c,col,max(5,s*.16))
+def cloud(c,x,y,s=1):
+    for a,b_,r in((0,0,46),(52,-18,56),(108,0,44)):el(c,x+a*s,y+b_*s,r*s,r*.7*s);c.set_source_rgb(1,1,1);c.fill()
+def burst(c,x,y,k,s,txt=70,col=GOLD):
+    if k<=0:return
+    c.save();c.translate(x,y);c.scale(k,k);poly(c,[((190 if i%2 else 120)*cos(i*pi/8),(150 if i%2 else 95)*sin(i*pi/8)) for i in range(16)]);fs(c,col,11);text(c,s,0,txt*.36,txt,RED,K);c.restore()
+def sraz(c,x,y,a,s=1,flip=1):
+    """steel straight razor, handle at (x,y)"""
+    c.save();c.translate(x,y);c.rotate(a);c.scale(s*flip,s);rr(c,-15,-10,30,150,14);fs(c,(.35,.16,.12),8);c.new_path();c.move_to(-14,0);c.line_to(-14,-170);c.line_to(34,-182);c.line_to(38,-30);c.line_to(12,0);c.close_path();fs(c,(.80,.83,.88),8);c.move_to(-14,-40);c.line_to(-14,-165);c.set_source_rgb(.55,.58,.64);c.set_line_width(12);c.stroke();el(c,0,0,9,9);fs(c,GOLD,5);c.restore()
+def wigback(c,x,y,s,col=(.93,.90,.84),L=5):
+    c.save();c.translate(x,y);c.scale(s,s);rr(c,-150,-150,300,150+L*56,90);fs(c,dk(col,.86),9)
+    for q in(-1,1):
+        for i in range(L):
+            yy=-60+i*62;el(c,q*(128+6*(i%2)+i*4),yy,50,42);fs(c,col,8);c.new_path();c.arc(q*(128+6*(i%2)+i*4),yy,20,.3,4.6);c.set_source_rgb(*dk(col,.68));c.set_line_width(7);c.stroke()
+    c.restore()
+def wigfront(c,x,y,s,col=(.93,.90,.84)):
+    c.save();c.translate(x,y);c.scale(s,s)
+    for q in(-1,1):
+        for a,b_,r in((104,-66,44),(92,-122,50),(46,-158,58)):
+            el(c,q*a,b_,r,r*.86);fs(c,col,8);c.new_path();c.arc(q*a,b_,r*.42,.2,4.4);c.set_source_rgb(*dk(col,.68));c.set_line_width(7);c.stroke()
+    c.restore()
 TT=0;NS=None
 def load():
     global NS
