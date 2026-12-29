@@ -337,3 +337,24 @@ def candle_dark(img):
     d.polygon([(192, 100), (184, 116), (192, 122), (200, 116)], fill=(255, 190, 60)); d.polygon([(192, 108), (188, 116), (192, 120), (196, 116)], fill=(255, 240, 160))
     R(d, 172, 168, 212, 172, (200, 190, 170))
     d = ImageDraw.Draw(img); tag(d, 192, 76, "WHICH CAME FIRST - ???", "lock", 1)
+
+def polar_bear(d, x, y, col=(246, 246, 240)):
+    """Polar bear facing right, feet at y (fur only, skin colour not shown)."""
+    sh = dk(col, .88)
+    d.ellipse([x - 52, y - 58, x + 34, y - 14], fill=col)
+    d.ellipse([x + 18, y - 60, x + 52, y - 30], fill=col); d.ellipse([x + 40, y - 52, x + 66, y - 34], fill=col)
+    d.ellipse([x + 20, y - 64, x + 30, y - 54], fill=col)
+    for lx in (x - 40, x - 22, x + 4, x + 22):
+        lc = sh if lx in (x - 22, x + 22) else col
+        d.rounded_rectangle([lx - 8, y - 30, lx + 8, y], 5, fill=lc); d.ellipse([lx - 9, y - 6, lx + 10, y + 2], fill=lc)
+    d.rectangle([x + 62, y - 47, x + 66, y - 43], fill=K); d.rectangle([x + 42, y - 52, x + 45, y - 49], fill=K)
+
+def polar_skin(img):
+    d = ImageDraw.Draw(img)
+    for yy in range(216): d.line([(0, yy), (384, yy)], fill=(120 + yy // 4, 170 + yy // 6, 220))
+    d.polygon([(0, 140), (50, 118), (90, 136), (150, 112), (210, 134), (270, 110), (330, 132), (384, 120), (384, 216), (0, 216)], fill=(225, 235, 245))
+    R(d, 0, 176, 384, 216, (70, 120, 170)); R(d, 0, 176, 384, 180, (100, 150, 200))
+    d.polygon([(70, 176), (300, 176), (284, 190), (88, 190)], fill=(236, 242, 250))
+    for sx, sy in ((30, 80), (100, 96), (170, 74), (250, 100), (320, 84), (350, 140)): R(d, sx, sy, sx + 2, sy + 2, (255, 255, 255))
+    polar_bear(d, 170, 178)
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "UNDER THE FUR - ???", "lock", 1)

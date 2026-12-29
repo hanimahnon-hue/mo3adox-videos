@@ -5,6 +5,7 @@ Spec kinds:
  {"kind":"fact", "cam":{"lon":..,"lat":..,"span":..}, "elements":[geomap region/pin/dot/path/line elements],
   "kicker":"DID YOU KNOW?", "headline":"Short big claim", "body":"One or two short lines of detail."}
  {"kind":"guess", "set":"countries", "name":"Chile", "kicker":"GUESS THE COUNTRY", "hint":"Hint: ...", "color":"orange"}
+ optional "bbox": [lon0, lat0, lon1, lat1] keeps only polygons centred inside it (e.g. New Zealand without Chatham/antimeridian bits)
  {"kind":"onthisday", "date":"DECEMBER 24", "year":"1968", "headline":"...", "body":"...", "pin":{"lon":..,"lat":..,"label":".."},
   "cam":{"lon":..,"lat":..,"span":..}}
 """
@@ -50,6 +51,9 @@ def fact(spec):
 def guess(spec):
     img, d = card(spec.get("kicker", "GUESS THE COUNTRY"), (110, 220, 140))
     polys = G.find(spec.get("set", "countries"), spec["name"])
+    if spec.get("bbox"):  # optional [lon0, lat0, lon1, lat1]: keep only polygons whose centre is inside (drops far-off islands)
+        b = spec["bbox"]; mid = lambda r: (sum(q[0] for q in r) / len(r), sum(q[1] for q in r) / len(r))
+        polys = [pl for pl in polys if b[0] <= mid(pl[0])[0] <= b[2] and b[1] <= mid(pl[0])[1] <= b[3]]
     lons = [p[0] for poly in polys for p in poly[0]]; lats = [p[1] for poly in polys for p in poly[0]]
     clat = (max(lats) + min(lats)) / 2; clon = (max(lons) + min(lons)) / 2
     k = math.cos(math.radians(clat)); wdeg = (max(lons) - min(lons)) * k; hdeg = max(lats) - min(lats)
