@@ -1,4 +1,4 @@
-"""Specs for 2026-12-29 geo shorts (5). usage: python3 geo_specs.py sents|scene SLUG"""
+"""Specs for 2026-12-29 geo shorts (5, question hooks). usage: python3 geo_specs.py sents|scene SLUG"""
 import json, sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -29,6 +29,7 @@ KAL, MOS, PKC = (20.5, 54.7), (37.6, 55.75), (158.65, 53.0)
 RU = lambda t0=0, s="tint", lab=None: R(["Russia"], "red", lab, t0, style=s, labelAt=[95, 63])
 TZ = lambda t0=0: [LON(lo, "", t0 + 0.1 * k, "white") for k, lo in enumerate(range(30, 181, 15))]
 SPECS["russia_11_time_zones"] = [
+ ("Why is it 6 p.m. in one part of Russia, when it's only 8 a.m. in another?", C(60, 58, 200), C(100, 60, 190), [RU(0.1, "solid"), P(*KAL, "8 AM", 0.6), P(*PKC, "6 PM", 1.2), TIT("WHY IS IT 6 PM HERE AND 8 AM THERE?", 0.1), CAP("*6 p.m.* here, *8 a.m.* there?")]),
  ("Russia has eleven time zones.", C(100, 60, 120), C(100, 60, 190), [RU(0.1, "solid", "RUSSIA"), NUM("11 TIME ZONES", 0.6, y=1300), CAP("Russia has *eleven* time zones")]),
  ("Only France has more, and that's thanks to its islands around the world.", C(20, 30, 200), C(20, 30, 190), [RU(0), R(["France"], "blue", "FRANCE", 0.2, labelAt=[2.5, 46.5]), CAP("only *France* has more")]),
  ("In the far west is Kaliningrad, squeezed between Poland and Lithuania.", C(21, 54.8, 8), C(21, 54.8, 6), [RU(0, "solid"), R(["Poland"], "white", "POLAND", 0.3, style="tint", labelAt=[19.5, 52.5]), R(["Lithuania"], "green", "LITHUANIA", 0.6, style="tint", labelAt=[24, 55.6]), P(*KAL, "KALININGRAD", 0.2), CAP("*Kaliningrad*: *Poland* & *Lithuania*")]),
@@ -47,7 +48,7 @@ CR = lambda t0=0, dur=0.1: PATH(CONGO, t0, dur, "blue", False)
 EQ = lambda t0=0: LAT(0, "EQUATOR", t0, "yellow")
 DRC = lambda t0=0, s="tint", lab=None: R(["Dem. Rep. Congo"], "orange", lab, t0, style=s, labelAt=[23.5, -3.5])
 SPECS["congo_equator_twice"] = [
- ("One river crosses the Equator twice.", C(20, 0, 70), C(20, -2, 32), [EQ(0.2), CR(0.4, 2.2), CAP("one river crosses the *Equator twice*")]),
+ ("Which river crosses the Equator twice?", C(20, 0, 70), C(20, -2, 32), [EQ(0.2), CR(0.4, 2.2), TIT("WHICH RIVER CROSSES THE EQUATOR TWICE?", 0.1), CAP("which river crosses it *twice*?")]),
  ("It's the Congo River, in central Africa.", C(21, -3, 32), C(21, -3, 30), [DRC(0), EQ(0), CR(), TIT("THE CONGO RIVER", 0.2), CAP("the *Congo River*")]),
  ("It starts south of the Equator, near Zambia.", C(27, -9, 16), C(27.5, -9.5, 13), [R(["Zambia"], "green", "ZAMBIA", 0.1, labelAt=[28, -13.5]), DRC(0), CR(), D(28.6, -11.0, "START", 0.4), CAP("starts near *Zambia*")]),
  ("Then it flows north through the Democratic Republic of the Congo.", C(25, -4, 22), C(25, -3, 20), [DRC(0.1, "solid", "DR CONGO"), EQ(0), PATH(CONGO[:7], 0.2, 1.8, "blue", False), CAP("north through *DR Congo*")]),
@@ -66,7 +67,7 @@ OLD = [[13.3,13.9],[13.7,14.35],[14.3,14.2],[14.7,13.8],[15.2,13.4],[15.1,12.9],
 NEW = [[14.2, 13.9], [14.5, 13.7], [14.6, 13.3], [14.5, 13.0], [14.25, 13.0], [14.1, 13.3], [14.0, 13.6], [14.2, 13.9]]
 L4 = ["Chad", "Niger", "Nigeria", "Cameroon"]
 SPECS["lake_chad_shrinking"] = [
- ("This lake has shrunk by about ninety percent.", C(15, 10, 70), C(14.2, 13.2, 7), [R([], "blue", None, 0.3, poly=OLD), NUM("−90%", 1.0, y=1300, size=150), CAP("this lake shrank about *90%*")]),
+ ("Where did ninety percent of this lake go?", C(15, 10, 70), C(14.2, 13.2, 7), [R([], "blue", None, 0.3, poly=OLD), TIT("WHERE DID 90% OF THIS LAKE GO?", 0.1), NUM("−90%", 1.0, y=1300, size=150), CAP("where did *90%* of it go?")]),
  ("It's Lake Chad, in Africa.", C(14.2, 13.2, 7), C(14.2, 13.2, 6.5), [R([], "blue", None, 0, poly=OLD), TIT("LAKE CHAD", 0.2), CAP("*Lake Chad*, Africa")]),
  ("Four countries share it: Chad, Niger, Nigeria and Cameroon.", C(14.2, 13.2, 7), C(14.2, 13.2, 6.5), [R(["Chad"], "orange", "CHAD", 0.2, labelAt=[16.2, 13.8]), R(["Niger"], "green", "NIGER", 0.7, labelAt=[12.4, 14.9]), R(["Nigeria"], "purple", "NIGERIA", 1.2, labelAt=[12.2, 11.8]), R(["Cameroon"], "red", "CAMEROON", 1.6, labelAt=[14.8, 11.0]), R([], "blue", None, 0, poly=OLD), CAP("*Chad*, *Niger*, *Nigeria*, *Cameroon*")]),
  ("In 1963, it covered about ten thousand square miles.", C(14.2, 13.2, 5), C(14.2, 13.2, 4.5), [R(L4, "orange", None, 0, style="tint"), R([], "blue", None, 0, poly=OLD), NUM("1963", 0.2, y=1200), NUM("≈10,000 SQ MI", 0.6, y=1360, size=110), CAP("*1963*: about *10,000 sq mi*")]),
@@ -83,7 +84,7 @@ AND = lambda t0=0, dur=0.1: PATH(ANDES, t0, dur, "white", False)
 A7 = ["Venezuela", "Colombia", "Ecuador", "Peru", "Bolivia", "Chile", "Argentina"]
 ACO = (-70.01, -32.65)
 SPECS["andes_longest"] = [
- ("The longest mountain range on land is in South America.", C(-60, -15, 70), C(-66, -20, 62), [R(["@south_america"], "orange", None, 0.1, style="tint"), AND(0.4, 2.0), CAP("the *longest* mountain range on land")]),
+ ("Where is the longest mountain range on land?", C(-30, 10, 160), C(-66, -20, 62), [R(["@south_america"], "orange", None, 0.8, style="tint"), AND(1.0, 1.6), TIT("WHERE IS THE LONGEST MOUNTAIN RANGE ON LAND?", 0.1), CAP("the *longest* range on land?")]),
  ("It's the Andes.", C(-66, -20, 62), C(-66, -20, 60), [R(["@south_america"], "orange", None, 0, style="tint"), AND(), TIT("THE ANDES", 0.2), CAP("the *Andes*")]),
  ("It runs more than four thousand miles, from Venezuela to the tip of Chile.", C(-66, -20, 62), C(-66, -20, 58), [R(["Venezuela"], "green", "VENEZUELA", 0.2, labelAt=[-66, 7.5]), R(["Chile"], "red", "CHILE", 0.6, labelAt=[-63, -45]), AND(), NUM("4,000+ MILES", 0.9, y=1300, size=110), CAP("over *4,000 miles* long")]),
  ("It passes through seven countries.", C(-66, -20, 62), C(-66, -20, 60), [R(A7, "orange", None, 0.1, style="tint"), AND(), NUM("7 COUNTRIES", 0.4, y=1300), CAP("through *seven* countries")]),
@@ -99,7 +100,7 @@ SPECS["andes_longest"] = [
 AMZ = [(-73.7, -10.5), (-74.4, -8.4), (-74.6, -6.5), (-73.8, -4.6), (-73.25, -3.75), (-71.5, -4.0), (-69.95, -4.2), (-67.5, -3.4), (-65.0, -3.3), (-62.5, -3.6), (-60.0, -3.2), (-57.5, -2.8), (-54.7, -2.4), (-52.5, -1.6), (-50.5, -0.5), (-49.5, 0.2)]
 AR = lambda t0=0, dur=0.1: PATH(AMZ, t0, dur, "blue", False)
 SPECS["amazon_discharge"] = [
- ("One river carries a fifth of all the river water flowing into the oceans.", C(-60, -5, 70), C(-62, -4, 40), [AR(0.3, 2.0), NUM("20%", 0.9, y=1300, size=160), CAP("*one fifth* of all river water")]),
+ ("Which river carries a fifth of all the river water flowing into the oceans?", C(-60, -5, 70), C(-62, -4, 40), [AR(0.3, 2.0), TIT("WHICH RIVER CARRIES 20% OF ALL RIVER WATER?", 0.1), NUM("20%", 0.9, y=1300, size=160), CAP("which river carries *one fifth*?")]),
  ("It's the Amazon.", C(-62, -4, 40), C(-62, -4, 38), [R(["Brazil"], "green", None, 0, style="tint"), AR(), TIT("THE AMAZON", 0.2), CAP("the *Amazon*")]),
  ("It starts high in the Andes of Peru.", C(-74, -8, 16), C(-74, -8, 13), [R(["Peru"], "red", "PERU", 0.1, labelAt=[-76.5, -11]), AR(), D(-73.7, -10.5, "ANDES", 0.4), CAP("starts in the *Andes* of *Peru*")]),
  ("Then it brushes past Colombia and crosses Brazil.", C(-62, -4, 38), C(-62, -4, 35), [R(["Peru"], "red", None, 0, style="tint"), R(["Colombia"], "yellow", "COLOMBIA", 0.1, labelAt=[-73, 3]), R(["Brazil"], "green", "BRAZIL", 0.6, labelAt=[-55, -10]), AR(), CAP("past *Colombia*, across *Brazil*")]),
