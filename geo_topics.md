@@ -29,7 +29,7 @@ Netherlands quarter below sea level (FB Dec 31 17:00); Iceland on two plates / S
 Ushuaia southernmost city (FB Jan 1 01:00);
 Russia 11 time zones (FB Jan 1 13:00); Congo River crosses Equator twice (FB Jan 1 17:00); Lake Chad shrank 90% (FB Jan 1 20:00);
 Andes longest range on land (FB Jan 1 22:00); Amazon 20% of river discharge (FB Jan 2 01:00);
-Why Cuba matters to the US / 90 miles from Key West (FB Dec 30 19:15)
+Why Cuba matters to the US / 90 miles from Key West (FB Dec 30 21:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
