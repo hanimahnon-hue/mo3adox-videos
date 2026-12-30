@@ -26,9 +26,12 @@
 - p023 Which of these fruits is actually a berry? A Strawberry / B Banana / C Raspberry - right: B (QUIZ A/B/C) - FB 2026-12-29 19:30 (15:30 was too_close)
 - p024 What colour is a polar bear's skin? A White / B Pink / C Black - right: C (QUIZ A/B/C) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
 - p025 GUESS New Zealand (hint: women voted here first, in 1893; spec uses bbox [165,-48,179,-34] to drop far islands) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
+- p026 Which planet has the most moons of all? A Jupiter / B Neptune / C Saturn - right: C (QUIZ A/B/C) - FB 2026-12-30 15:30
+- p027 Who has more bones in their body? A A newborn baby / B An adult / C Same number - right: A (QUIZ A/B/C) - FB 2026-12-30 18:30
+- p028 GUESS Japan (hint: home of the bullet train) - FB 2026-12-31 02:00
 
 ## Ideas
-- GUESS ideas: Italy, Japan, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
+- GUESS ideas: Italy, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
 - Napoleon was not short (average height for his time) (TRUE OR FALSE)
 - Vikings did not wear horned helmets (TRUE OR FALSE)
 - The Eiffel Tower gets taller in summer (metal expands) - SKIP: official toureiffel.paris says only a few millimetres, the 15 cm figure is sideways sway
