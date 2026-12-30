@@ -1,4 +1,11 @@
-# Daily run: 2 US trending-news map shorts for the Facebook page Mo3adox
+# Daily run: 5 trending-news map shorts (world + USA) for the Facebook page Mo3adox
+
+OWNER UPDATE 2026-12-30 (replaces the 2-a-day plan below): from 2026-12-31 on, make 5 trending-news map shorts a day,
+a MIX of world and US stories (about 2–3 US + 2–3 world; English, US audience), and NO more geography shorts (geo task converted, geo posts cancelled).
+Post them the SAME day in the slots 13:00, 17:00, 20:00, 22:00 and 01:00 (next date) Africa/Casablanca, one per slot, max 5 a day
+(a slot already past: use the next free slot of the day, at least 30 min from now). Everything else below still applies (rules, safety list,
+fact-checking with 2 reputable sources, question hook, map engine only). Where it says 2 stories / 15:00 and 21:00, read 5 stories / the 5 slots above.
+For world stories also search world news (AP, Reuters, BBC, Al Jazeera English, NPR world) for the last 24–36 h. If fewer than 5 safe, checkable stories exist, make fewer and say so.
 
 Owner request (2026-12-30): every day, find the latest US news that is creating buzz, make a short on it and post it the SAME day.
 2 shorts a day, US audience, English, posted at 15:00 and 21:00 Africa/Casablanca (same time convention as GEO_RUNBOOK / the other Mo3adox posts).

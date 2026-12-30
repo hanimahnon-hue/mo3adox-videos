@@ -1,3 +1,5 @@
+> STOPPED by the owner on 2026-12-30: no more geography shorts. The daily task now makes 5 trending-news map shorts: see NEWS_RUNBOOK.md.
+
 # Daily run: 5 geography shorts for the Facebook page Mo3adox
 
 Format: vertical 1080x1920, 25–40 s, English narration (US audience), map explainer with highlights, captions with *yellow* keywords.

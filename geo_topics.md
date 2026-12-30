@@ -1,5 +1,7 @@
 # Geography shorts — topics
 
+> Stopped 2026-12-30 (owner). All geo posts not yet out on Dec 30 ~17:50 were cancelled in vidIQ (kept as drafts); the FB times below after that point did NOT go out.
+
 ## Done (do not repeat)
 Kaliningrad exclave; Lesotho surrounded by South Africa; Caprivi Strip; The Gambia; France–Brazil border (French Guiana); Hans Island (Canada–Denmark);
 Chimborazo farthest from Earth's centre; Brazil's 10 neighbours; Russia bigger than Pluto; Australia wider than the Moon; Greenland vs Africa (Mercator);
