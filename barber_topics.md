@@ -7,9 +7,7 @@
 - King C. Gillette and the disposable razor
 - Alexander the Great told his soldiers to shave (the story goes)
 - Roman women's blond wigs; dyes made with odd things
-- Ambrose Burnside and the word "sideburns"
 - The first electric clipper: Leo Wahl; Jacob Schick's electric razor
-- Marjorie Joyner and the permanent wave machine
 - Madam C. J. Walker
 - A. B. Moler's first barber college, Chicago 1893
 - Edmond Roffler / men's hair in the 1960s; the Beatles' cut and barbers' protests
@@ -17,7 +15,6 @@
 - The military buzz cut: why "induction cuts"
 - Elvis's army haircut (1958)
 - The flattop and the "duck's tail" ban in schools
-- Hair jewelry of the Victorians
 - Shaving with sharks' teeth, flint and shells in prehistory
 - Sikh or Celtic hair care
 - Samson, and why hair meant power for Frankish "long-haired kings"
@@ -47,3 +44,6 @@
 - b012 Joseph Palmer, jailed over his beard (1830) - toon FB 2026-12-29 16:30
 - b013 The wig snatchers of London (boy in a basket, John Gay 1716, bigwigs) - toon FB 2026-12-29 21:30
 - b014 Viking combs and Saturday baths (English chronicle, Danish haircut) - toon FB 2026-12-30 03:00
+- b017 The first perm (Nessler burned his wife's hair, Miss America 1926, Marjorie Joyner 1928) - real FB 2026-12-30 19:00
+- b015 Ambrose Burnside and the word "sideburns" - real FB 2026-12-31 00:30
+- b016 Victorian hair jewelry (Queen Victoria, Civil War locks of hair, 1867 book) - real FB 2026-12-31 14:00 (so the 2026-12-31 real run starts at 19:00)
