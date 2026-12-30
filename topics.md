@@ -18,6 +18,7 @@
 - ep15 The Pastry War, France vs Mexico + Santa Anna's leg (1838) — FB scheduled 2026-12-31 23:30
 - ep16 The Toledo War, Ohio vs Michigan (1835) — FB scheduled 2027-01-01 23:30
 - ep17 Sweden's February 30th, the botched calendar switch (1700–1712, final switch 1753) — FB scheduled 2027-01-02 23:30
+- ep18 Mike the Headless Chicken, Fruita, Colorado (1945) — FB scheduled 2027-01-03 23:30
 
 ## Ideas (light, funny, true; avoid stories where the joke is about people dying)
 - The War of the Bucket (Modena vs Bologna, 1325) — check casualty framing
