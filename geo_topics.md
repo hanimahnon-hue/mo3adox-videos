@@ -31,7 +31,8 @@ Russia 11 time zones (FB Jan 1 13:00); Congo River crosses Equator twice (FB Jan
 Andes longest range on land (FB Jan 1 22:00); Amazon 20% of river discharge (FB Jan 2 01:00);
 Why Cuba matters to the US / 90 miles from Key West (FB Dec 30 21:00);
 La Paz highest capital (Quito highest official) (FB Jan 2 13:00); Missouri & Tennessee touch 8 states (FB Jan 2 17:00); Sweden most islands 267,570 (FB Jan 2 20:00);
-Death Valley hottest 134°F (FB Jan 2 22:00); Mawsynram rainiest place (FB Jan 3 01:00)
+Death Valley hottest 134°F (FB Jan 2 22:00); Mawsynram rainiest place (FB Jan 3 01:00);
+US minimum wage 2027 map, 16 states raise + 20 at $7.25 (Kaz map style, owner request) (FB Dec 30 22:00)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
