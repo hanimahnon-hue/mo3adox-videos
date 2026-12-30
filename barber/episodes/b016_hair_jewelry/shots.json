@@ -1,0 +1,306 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "cross.jpg",
+"a": [
+724,
+902,
+1803
+],
+"b": [
+724,
+757,
+1082
+],
+"label": "Brooch with nurse Rebecca Pomroy's hair · 1884"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "met16806.jpg",
+"a": [
+1519,
+1861,
+3722
+],
+"b": [
+1519,
+1824,
+3201
+],
+"label": "Brooch (center) of gold, pearls and hair · about 1850"
+},
+{
+"s": 1,
+"dt": 2.1,
+"src": "song.jpg",
+"a": [
+526,
+724,
+1375
+],
+"b": [
+526,
+651,
+868
+],
+"label": "\"One Little Curl of Auburn Hair,\" song sheet · 1868"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "camp233-233.jpg",
+"a": [
+628,
+1075,
+2150
+],
+"b": [
+628,
+860,
+1720
+],
+"label": "Hair bracelets, \"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 2,
+"dt": 1.5,
+"src": "wreath.jpg",
+"a": [
+1200,
+1149,
+2035
+],
+"b": [
+1260,
+1149,
+1484
+],
+"label": "Human hair wreath, made about 1885 · photo 1942"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "albert2.jpg",
+"a": [
+1196,
+1440,
+2550
+],
+"b": [
+1196,
+1260,
+1650
+],
+"label": "Prince Albert, print · 1860s"
+},
+{
+"s": 3,
+"dt": 1.7,
+"src": "qvic62.jpg",
+"a": [
+1022,
+1500,
+2850
+],
+"b": [
+982,
+1260,
+1650
+],
+"label": "Queen Victoria in mourning dress · 1862 or later"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "artil.jpg",
+"a": [
+690,
+904,
+1719
+],
+"b": [
+810,
+904,
+1538
+],
+"label": "Confederate officer, with a lock of hair · 1861 to 1865"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "mccull.jpg",
+"a": [
+750,
+916,
+1741
+],
+"b": [
+750,
+862,
+1375
+],
+"label": "Private James W. McCulloch, 7th Georgia Infantry · 1862"
+},
+{
+"s": 5,
+"dt": 2.6,
+"src": "mccull.jpg",
+"a": [
+2160,
+916,
+1741
+],
+"b": [
+2220,
+916,
+1320
+],
+"label": "Lock of hair in McCulloch's case · 1862"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "camp12-012.jpg",
+"a": [
+628,
+1032,
+1828
+],
+"b": [
+691,
+860,
+1333
+],
+"label": "\"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 6,
+"dt": 2.6,
+"src": "camp12-012.jpg",
+"a": [
+855,
+860,
+1075
+],
+"b": [
+880,
+817,
+774
+],
+"label": "\"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "camp209-209.jpg",
+"a": [
+628,
+1075,
+2042
+],
+"b": [
+628,
+968,
+1612
+],
+"label": "Hair necklaces, \"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "moore.jpg",
+"a": [
+750,
+867,
+1647
+],
+"b": [
+720,
+867,
+1387
+],
+"label": "Lock of hair in a soldier's photo case · 1862 to 1865"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "camp7-007.jpg",
+"a": [
+628,
+1075,
+2150
+],
+"b": [
+628,
+968,
+2064
+],
+"label": "\"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 9,
+"dt": 2.4,
+"src": "camp197-197.jpg",
+"a": [
+628,
+1075,
+2042
+],
+"b": [
+628,
+903,
+1505
+],
+"label": "Hair crosses, \"The Art of Hair Work,\" book · 1867"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "qvic93.jpg",
+"a": [
+1031,
+1410,
+2700
+],
+"b": [
+986,
+1260,
+1950
+],
+"label": "Queen Victoria, print · about 1893"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "woman1.jpg",
+"a": [
+1350,
+1500,
+2400
+],
+"b": [
+1350,
+1440,
+1500
+],
+"label": "Woman holding a soldier's portrait · 1861 to 1865"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "brooch.jpg",
+"a": [
+1116,
+1500,
+3000
+],
+"b": [
+1116,
+1350,
+2250
+],
+"label": "Union soldier in a brooch with a lock of hair · 1861 to 1865"
+}
+]

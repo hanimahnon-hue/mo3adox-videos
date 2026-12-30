@@ -1,0 +1,338 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "head1.jpg",
+"a": [
+988,
+1500,
+2700
+],
+"b": [
+988,
+1260,
+1500
+],
+"label": "General Ambrose Burnside · 1860 to 1865"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "staff2.jpg",
+"a": [
+1560,
+1472,
+2885
+],
+"b": [
+1560,
+1649,
+1619
+],
+"label": "Burnside with two officers, Virginia · November 1862"
+},
+{
+"s": 1,
+"dt": 2.3,
+"src": "stand.jpg",
+"a": [
+852,
+1350,
+2700
+],
+"b": [
+852,
+990,
+1650
+],
+"label": "General Ambrose Burnside · studio portrait, 1860s"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "port63.jpg",
+"a": [
+951,
+1080,
+1500
+],
+"b": [
+969,
+1020,
+1080
+],
+"label": "General Ambrose Burnside · 1863"
+},
+{
+"s": 2,
+"dt": 2.2,
+"src": "hs1.jpg",
+"a": [
+917,
+1350,
+1650
+],
+"b": [
+917,
+1245,
+1200
+],
+"label": "General Ambrose Burnside · 1861 to 1865"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "lincoln.jpg",
+"a": [
+1560,
+1324,
+1805
+],
+"b": [
+1560,
+1396,
+1204
+],
+"label": "Lincoln visits his army at Antietam · October 3, 1862"
+},
+{
+"s": 3,
+"dt": 2.7,
+"src": "arms.jpg",
+"a": [
+784,
+1290,
+2100
+],
+"b": [
+784,
+1110,
+1260
+],
+"label": "General Ambrose Burnside · 1862"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "print62.jpg",
+"a": [
+1212,
+1260,
+2160
+],
+"b": [
+1048,
+990,
+1260
+],
+"label": "Burnside as commander, print · 1862"
+},
+{
+"s": 4,
+"dt": 2.0,
+"src": "staff1.jpg",
+"a": [
+1260,
+1430,
+1787
+],
+"b": [
+1800,
+1430,
+1668
+],
+"label": "Burnside and his staff, Virginia · November 1862"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "fred88.jpg",
+"a": [
+1050,
+1234,
+1780
+],
+"b": [
+1860,
+1234,
+1780
+],
+"label": "\"Battle of Fredericksburg,\" print · 1888"
+},
+{
+"s": 5,
+"dt": 2.6,
+"src": "charge.jpg",
+"a": [
+900,
+1060,
+1834
+],
+"b": [
+1950,
+1060,
+1834
+],
+"label": "Union charge at Fredericksburg, print · about 1862"
+},
+{
+"s": 5,
+"dt": 4.7,
+"src": "hs2.jpg",
+"a": [
+1024,
+1350,
+1800
+],
+"b": [
+1024,
+1260,
+1200
+],
+"label": "General Ambrose Burnside · 1861 to 1865"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "brady.jpg",
+"a": [
+1529,
+1710,
+1950
+],
+"b": [
+1557,
+1680,
+1500
+],
+"label": "Burnside, with newspaper, and Mathew Brady · June 1864"
+},
+{
+"s": 6,
+"dt": 1.7,
+"src": "senator.jpg",
+"a": [
+1014,
+1650,
+2400
+],
+"b": [
+1014,
+1410,
+1500
+],
+"label": "Burnside later, as a U.S. senator · 1870s"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "p72.jpg",
+"a": [
+932,
+1260,
+2250
+],
+"b": [
+895,
+900,
+1140
+],
+"label": "General Ambrose Burnside · 1861 to 1865"
+},
+{
+"s": 7,
+"dt": 2.9,
+"src": "tr76.jpg",
+"a": [
+1087,
+1350,
+2550
+],
+"b": [
+1065,
+1200,
+1800
+],
+"label": "Theodore Roosevelt, college student · 1876"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "port61.jpg",
+"a": [
+997,
+1260,
+2250
+],
+"b": [
+997,
+960,
+1200
+],
+"label": "General Ambrose Burnside · about 1861"
+},
+{
+"s": 8,
+"dt": 2.2,
+"src": "head1.jpg",
+"a": [
+1008,
+1380,
+1500
+],
+"b": [
+1028,
+1320,
+1140
+],
+"label": "General Ambrose Burnside · 1860 to 1865"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "brig.jpg",
+"a": [
+1246,
+1200,
+2160
+],
+"b": [
+1287,
+1020,
+1200
+],
+"label": "\"Brigadier General Burnside,\" print · 1861"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "senator.jpg",
+"a": [
+1014,
+1410,
+1260
+],
+"b": [
+1014,
+1320,
+900
+],
+"label": "Burnside later, as a U.S. senator · 1870s"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "port63.jpg",
+"a": [
+951,
+1350,
+2250
+],
+"b": [
+951,
+1140,
+1500
+],
+"label": "General Ambrose Burnside · 1863"
+}
+]

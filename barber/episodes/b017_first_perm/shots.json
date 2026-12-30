@@ -1,0 +1,322 @@
+[
+{
+"s": 0,
+"dt": 0,
+"src": "drygirl.jpg",
+"a": [
+499,
+691,
+1306
+],
+"b": [
+499,
+492,
+922
+],
+"label": "Beauty parlor · 1928"
+},
+{
+"s": 0,
+"dt": 2.0,
+"src": "radium.jpg",
+"a": [
+502,
+691,
+1382
+],
+"b": [
+502,
+538,
+922
+],
+"label": "\"$5.00 Permanent Wave Beauty,\" ad photo · 1925"
+},
+{
+"s": 1,
+"dt": 0,
+"src": "roby.jpg",
+"a": [
+1136,
+1500,
+2850
+],
+"b": [
+1136,
+1260,
+1950
+],
+"label": "Dr. Roby's Hair Curling Liquid, ad · 1847"
+},
+{
+"s": 2,
+"dt": 0,
+"src": "dress1900.jpg",
+"a": [
+963,
+1140,
+1860
+],
+"b": [
+1445,
+1140,
+1860
+],
+"label": "Hairdressing room, New York hotel · 1900"
+},
+{
+"s": 2,
+"dt": 1.9,
+"src": "wave6.jpg",
+"a": [
+307,
+420,
+799
+],
+"b": [
+307,
+380,
+619
+],
+"label": "Waved bob, ad photo · 1924"
+},
+{
+"s": 3,
+"dt": 0,
+"src": "f2.jpg",
+"a": [
+968,
+1650,
+2550
+],
+"b": [
+968,
+1740,
+1500
+],
+"label": "Undoing a permanent wave, New York · 1942"
+},
+{
+"s": 4,
+"dt": 0,
+"src": "f4.jpg",
+"a": [
+1391,
+1350,
+2400
+],
+"b": [
+1391,
+1350,
+1500
+],
+"label": "New York hair salon · 1942"
+},
+{
+"s": 5,
+"dt": 0,
+"src": "radium.jpg",
+"a": [
+502,
+538,
+922
+],
+"b": [
+502,
+461,
+737
+],
+"label": "\"$5.00 Permanent Wave Beauty,\" ad photo · 1925"
+},
+{
+"s": 6,
+"dt": 0,
+"src": "oxford.jpg",
+"a": [
+1950,
+746,
+1166
+],
+"b": [
+2160,
+746,
+1166
+],
+"label": "Oxford Street, London · about 1909"
+},
+{
+"s": 7,
+"dt": 0,
+"src": "f5.jpg",
+"a": [
+970,
+1500,
+2400
+],
+"b": [
+970,
+1200,
+1800
+],
+"label": "New York hair salon · 1942"
+},
+{
+"s": 7,
+"dt": 2.6,
+"src": "f3.jpg",
+"a": [
+1516,
+1800,
+2100
+],
+"b": [
+1470,
+1650,
+1260
+],
+"label": "Undoing a permanent wave, New York · 1942"
+},
+{
+"s": 8,
+"dt": 0,
+"src": "miss26.jpg",
+"a": [
+924,
+660,
+1320
+],
+"b": [
+924,
+900,
+1500
+],
+"label": "Permanent wave machine · 1926"
+},
+{
+"s": 9,
+"dt": 0,
+"src": "miss26.jpg",
+"a": [
+970,
+1650,
+2100
+],
+"b": [
+739,
+1650,
+1500
+],
+"label": "Miss America, Norma Smallwood · 1926"
+},
+{
+"s": 10,
+"dt": 0,
+"src": "walker20.jpg",
+"a": [
+1076,
+1215,
+2376
+],
+"b": [
+1076,
+1485,
+2025
+],
+"label": "Madam C. J. Walker ad · 1920"
+},
+{
+"s": 10,
+"dt": 2.6,
+"src": "walker49.jpg",
+"a": [
+1073,
+1260,
+2250
+],
+"b": [
+1073,
+1080,
+1650
+],
+"label": "Madam C. J. Walker beauty school, Washington · 1949"
+},
+{
+"s": 10,
+"dt": 6.35,
+"src": "roast.jpg",
+"a": [
+192,
+210,
+420
+],
+"b": [
+192,
+176,
+357
+],
+"label": "Carving roast beef at a school · 1933"
+},
+{
+"s": 11,
+"dt": 0,
+"src": "shingle.jpg",
+"a": [
+549,
+507,
+952
+],
+"b": [
+549,
+538,
+768
+],
+"label": "Hair pieces ad · 1924"
+},
+{
+"s": 11,
+"dt": 1.7,
+"src": "wall29.jpg",
+"a": [
+1050,
+1208,
+2174
+],
+"b": [
+1800,
+1256,
+2054
+],
+"label": "Wall and Broad Streets, New York · about 1929"
+},
+{
+"s": 12,
+"dt": 0,
+"src": "miss26.jpg",
+"a": [
+762,
+1500,
+1800
+],
+"b": [
+762,
+1590,
+1380
+],
+"label": "Miss America, Norma Smallwood · 1926"
+},
+{
+"s": 13,
+"dt": 0,
+"src": "f8.jpg",
+"a": [
+1200,
+1142,
+1941
+],
+"b": [
+1200,
+959,
+1484
+],
+"label": "New York hair salon · 1942"
+}
+]
