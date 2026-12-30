@@ -358,3 +358,38 @@ def polar_skin(img):
     for sx, sy in ((30, 80), (100, 96), (170, 74), (250, 100), (320, 84), (350, 140)): R(d, sx, sy, sx + 2, sy + 2, (255, 255, 255))
     polar_bear(d, 170, 178)
     d = ImageDraw.Draw(img); tag(d, 192, 76, "UNDER THE FUR - ???", "lock", 1)
+
+def ringed(d, x, y, r, col, ring=(230, 210, 160)):
+    d.ellipse([x - r * 2 - 2, y - r // 3 - 2, x + r * 2 + 2, y + r // 3 + 2], outline=K, width=4)
+    d.ellipse([x - r * 2, y - r // 3, x + r * 2, y + r // 3], outline=ring, width=3)
+    planet(d, x, y, r, col)
+    d.arc([x - r * 2, y - r // 3, x + r * 2, y + r // 3], 0, 180, fill=ring, width=3)
+
+def saturn_moons(img):
+    d = ImageDraw.Draw(img); d.rectangle([0, 0, 384, 216], fill=(12, 12, 32))
+    rr = random.Random(11)
+    for _ in range(110): d.point((rr.randrange(384), rr.randrange(216)), fill=(255, 255, 220))
+    planet(d, 70, 132, 32, (214, 176, 130), bands=(176, 120, 84))
+    ringed(d, 192, 134, 22, (226, 200, 140))
+    planet(d, 316, 132, 26, (80, 120, 220))
+    for px, r in ((70, 32), (192, 44), (316, 26)):
+        for k in range(4):
+            mx = px - r - 8 + k * ((2 * r + 16) // 3); R(d, mx - 2, 98 - (k % 2) * 4, mx + 2, 102 - (k % 2) * 4, (200, 200, 200))
+        d.text((px - 3, 180), "?", fill=(255, 214, 70))
+    d = ImageDraw.Draw(img); tag(d, 192, 76, "MOST MOONS - ???", "lock", 1)
+
+def crib(d, x, y, col=(200, 150, 100)):
+    R(d, x - 34, y - 30, x + 34, y - 24, col); R(d, x - 34, y - 6, x + 34, y, col)
+    for px in range(x - 34, x + 35, 10): R(d, px - 2, y - 30, px + 2, y, col)
+    R(d, x - 38, y - 44, x - 32, y + 6, dk(col, .8)); R(d, x + 32, y - 44, x + 38, y + 6, dk(col, .8))
+    d.ellipse([x - 14, y - 40, x + 4, y - 22], fill=(244, 200, 170)); R(d, x + 2, y - 34, x + 26, y - 22, (150, 200, 240))
+    d.rectangle([x - 9, y - 33, x - 7, y - 31], fill=K); d.rectangle([x - 3, y - 33, x - 1, y - 31], fill=K)
+
+def baby_bones(img):
+    d = room(img, (90, 120, 150), (120, 84, 54))
+    crib(d, 110, 176)
+    put(img, P(dict(coat=(200, 70, 60), pants=(50, 60, 90), hair=(60, 40, 30))), "idle", 0, 290, 176, s=1)
+    d = ImageDraw.Draw(img)
+    for bx, by in ((150, 110), (162, 98), (236, 100), (250, 112)):
+        R(d, bx - 6, by - 1, bx + 6, by + 1, (240, 240, 230)); d.ellipse([bx - 8, by - 3, bx - 3, by + 3], fill=(240, 240, 230)); d.ellipse([bx + 3, by - 3, bx + 8, by + 3], fill=(240, 240, 230))
+    tag(d, 192, 76, "WHO HAS MORE BONES - ???", "lock", 1)
