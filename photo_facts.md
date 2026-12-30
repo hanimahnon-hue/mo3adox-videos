@@ -27,8 +27,8 @@
 - p024 What colour is a polar bear's skin? A White / B Pink / C Black - right: C (QUIZ A/B/C) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
 - p025 GUESS New Zealand (hint: women voted here first, in 1893; spec uses bbox [165,-48,179,-34] to drop far islands) - CANCELLED by owner 2026-12-29 (left as unscheduled draft in vidIQ)
 - p026 Which planet has the most moons of all? A Jupiter / B Neptune / C Saturn - right: C (QUIZ A/B/C) - FB 2026-12-30 15:30
-- p027 Who has more bones in their body? A A newborn baby / B An adult / C Same number - right: A (QUIZ A/B/C) - FB 2026-12-30 18:30
-- p028 GUESS Japan (hint: home of the bullet train) - FB 2026-12-31 02:00
+- p027 Who has more bones in their body? A A newborn baby / B An adult / C Same number - right: A (QUIZ A/B/C) - CANCELLED by owner 2026-12-30 (left as unscheduled draft in vidIQ)
+- p028 GUESS Japan (hint: home of the bullet train) - CANCELLED by owner 2026-12-30 (left as unscheduled draft in vidIQ)
 
 ## Ideas
 - GUESS ideas: Italy, Ireland, Philippines, Mexico, Turkey (turn each into an A/B/C quiz; fact-check before using; reword if a source says it's shaky)
