@@ -1,0 +1,1764 @@
+{
+ "title": "Raise map",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "projection": "mercator",
+ "basemap": {
+  "style": "satellite"
+ },
+ "borders": {
+  "countries": true,
+  "states": true
+ },
+ "sfxVolume": 0.4,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 2.292,
+   "cam": {
+    "from": {
+     "lon": -96,
+     "lat": 34,
+     "span": 120
+    },
+    "to": {
+     "lon": -96,
+     "lat": 36,
+     "span": 64
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.5,
+     "sfx": false
+    },
+    {
+     "type": "title",
+     "text": "Is YOUR state\ngetting a raise?",
+     "x": 540,
+     "y": 400,
+     "size": 104,
+     "t0": 0.05
+    },
+    {
+     "type": "icon",
+     "icon": "question",
+     "points": [
+      [
+       -120,
+       44
+      ],
+      [
+       -100,
+       32
+      ],
+      [
+       -84,
+       34
+      ],
+      [
+       -104,
+       43
+      ],
+      [
+       -90,
+       44
+      ]
+     ],
+     "color": "yellow",
+     "size": 90,
+     "t0": 0.5,
+     "stagger": 0.18
+    },
+    {
+     "type": "caption",
+     "text": "Is your state about to",
+     "t0": 0,
+     "t1": 1.05,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "give you a *raise?*",
+     "t0": 1.05,
+     "t1": 3.29,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 2.292,
+   "end": 6.568,
+   "cam": {
+    "from": {
+     "lon": -96,
+     "lat": 36,
+     "span": 64
+    },
+    "to": {
+     "lon": -96,
+     "lat": 37,
+     "span": 60
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 1.29,
+     "dur": 0.35
+    },
+    {
+     "type": "title",
+     "text": "JANUARY 1, 2027",
+     "x": 540,
+     "y": 360,
+     "size": 88,
+     "t0": 0.1
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 530,
+     "text": "16 states",
+     "size": 130,
+     "t0": 3.09
+    },
+    {
+     "type": "caption",
+     "text": "On *January 1st*",
+     "t0": 0,
+     "t1": 1.29,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "the minimum wage goes up",
+     "t0": 1.29,
+     "t1": 2.9,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "in *16 states*",
+     "t0": 2.9,
+     "t1": 5.28,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 6.568,
+   "end": 11.697,
+   "cam": {
+    "from": {
+     "lon": -104,
+     "lat": 39,
+     "span": 48
+    },
+    "to": {
+     "lon": -113,
+     "lat": 39,
+     "span": 29
+    },
+    "dur": 1.0
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 0.98,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "California"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 1.81,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Arizona"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 2.63,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Colorado"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 3.3,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Montana"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 4.23,
+     "dur": 0.35
+    },
+    {
+     "type": "label",
+     "lon": -120.4,
+     "lat": 47.3,
+     "text": "Washington\n$17.73",
+     "size": 50,
+     "t0": 1.08,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -120.0,
+     "lat": 37.2,
+     "text": "California\n$17.40",
+     "size": 50,
+     "t0": 1.91,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -111.7,
+     "lat": 34.4,
+     "text": "Arizona\n$15.65",
+     "size": 50,
+     "t0": 2.73,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -105.6,
+     "lat": 39.0,
+     "text": "Colorado\n$15.71",
+     "size": 50,
+     "t0": 3.4,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -109.5,
+     "lat": 47.0,
+     "text": "Montana\n$11.20",
+     "size": 50,
+     "t0": 4.33,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "Out west",
+     "t0": 0,
+     "t1": 0.98,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Washington*, *California*",
+     "t0": 0.98,
+     "t1": 2.63,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Arizona*, *Colorado*",
+     "t0": 2.63,
+     "t1": 4.02,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "and *Montana*",
+     "t0": 4.02,
+     "t1": 6.13,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 11.697,
+   "end": 16.123,
+   "cam": {
+    "from": {
+     "lon": -105,
+     "lat": 41,
+     "span": 32
+    },
+    "to": {
+     "lon": -92,
+     "lat": 42,
+     "span": 29
+    },
+    "dur": 1.0
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Nebraska"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 0.85,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "South Dakota"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 1.47,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Minnesota"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 2.27,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Michigan"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 2.94,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Ohio"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 3.74,
+     "dur": 0.35
+    },
+    {
+     "type": "label",
+     "lon": -99.7,
+     "lat": 41.5,
+     "text": "Nebraska\n$15.26",
+     "size": 46,
+     "t0": 0.95,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -100.3,
+     "lat": 44.4,
+     "text": "South Dakota\n$12.30",
+     "size": 46,
+     "t0": 1.57,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -94.6,
+     "lat": 46.3,
+     "text": "Minnesota\n$11.87",
+     "size": 46,
+     "t0": 2.37,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -84.7,
+     "lat": 43.5,
+     "text": "Michigan\n$15.00",
+     "size": 46,
+     "t0": 3.04,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -82.8,
+     "lat": 40.3,
+     "text": "Ohio\n$11.40",
+     "size": 46,
+     "t0": 3.84,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "In the middle",
+     "t0": 0,
+     "t1": 0.85,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Nebraska*, *South Dakota*",
+     "t0": 0.85,
+     "t1": 2.27,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Minnesota*, *Michigan*",
+     "t0": 2.27,
+     "t1": 3.57,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "and *Ohio*",
+     "t0": 3.57,
+     "t1": 5.43,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 16.123,
+   "end": 21.252,
+   "cam": {
+    "from": {
+     "lon": -84,
+     "lat": 41,
+     "span": 27
+    },
+    "to": {
+     "lon": -73.8,
+     "lat": 41.1,
+     "span": 18
+    },
+    "dur": 1.0
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Virginia"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 0.83,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "New Jersey"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 1.44,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Connecticut"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 2.14,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Rhode Island"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 2.88,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Vermont"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 3.67,
+     "dur": 0.35
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "reveal": "pop",
+     "t0": 4.41,
+     "dur": 0.35
+    },
+    {
+     "type": "label",
+     "lon": -78.4,
+     "lat": 37.5,
+     "text": "Virginia\n$13.75",
+     "size": 40,
+     "t0": 0.93,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -71.2,
+     "lat": 39.3,
+     "text": "New Jersey\n$16.48",
+     "size": 40,
+     "t0": 1.54,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -68.7,
+     "lat": 40.7,
+     "text": "Connecticut\n$17.48",
+     "size": 40,
+     "t0": 2.24,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -68.2,
+     "lat": 42.1,
+     "text": "Rhode Island\n$17.00",
+     "size": 40,
+     "t0": 2.98,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -72.9,
+     "lat": 44.9,
+     "text": "Vermont\n$14.91",
+     "size": 40,
+     "t0": 3.77,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "lon": -69.2,
+     "lat": 45.4,
+     "text": "Maine\n$15.70",
+     "size": 40,
+     "t0": 4.51,
+     "sfx": false
+    },
+    {
+     "type": "path",
+     "points": [
+      [
+       -74.2,
+       40.0
+      ],
+      [
+       -72.9,
+       39.5
+      ]
+     ],
+     "color": "white",
+     "width": 4,
+     "glow": false,
+     "drawDur": 0.25,
+     "sfx": false,
+     "t0": 1.54
+    },
+    {
+     "type": "path",
+     "points": [
+      [
+       -72.4,
+       41.45
+      ],
+      [
+       -70.7,
+       40.8
+      ]
+     ],
+     "color": "white",
+     "width": 4,
+     "glow": false,
+     "drawDur": 0.25,
+     "sfx": false,
+     "t0": 2.24
+    },
+    {
+     "type": "path",
+     "points": [
+      [
+       -71.45,
+       41.65
+      ],
+      [
+       -70.2,
+       42.0
+      ]
+     ],
+     "color": "white",
+     "width": 4,
+     "glow": false,
+     "drawDur": 0.25,
+     "sfx": false,
+     "t0": 2.98
+    },
+    {
+     "type": "caption",
+     "text": "And back east",
+     "t0": 0,
+     "t1": 0.83,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Virginia*, *New Jersey*",
+     "t0": 0.83,
+     "t1": 2.14,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Connecticut*, *Rhode Island*",
+     "t0": 2.14,
+     "t1": 3.67,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Vermont* and *Maine*",
+     "t0": 3.67,
+     "t1": 6.13,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 21.252,
+   "end": 25.528,
+   "cam": {
+    "from": {
+     "lon": -90,
+     "lat": 43,
+     "span": 34
+    },
+    "to": {
+     "lon": -85.2,
+     "lat": 43.6,
+     "span": 17
+    },
+    "dur": 1.4
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Michigan"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "reveal": "pop",
+     "t0": 0.15,
+     "dur": 0.35,
+     "spotlight": 0.45
+    },
+    {
+     "type": "label",
+     "lon": -84.7,
+     "lat": 47.9,
+     "text": "Michigan",
+     "size": 70,
+     "t0": 1.06
+    },
+    {
+     "type": "number",
+     "lon": -84.9,
+     "lat": 43.4,
+     "text": "+$1.27",
+     "size": 130,
+     "t0": 1.73
+    },
+    {
+     "type": "label",
+     "x": 540,
+     "y": 1290,
+     "text": "$13.73 \u2192 $15.00 an hour",
+     "size": 56,
+     "t0": 2.79
+    },
+    {
+     "type": "caption",
+     "text": "The *biggest jump?*",
+     "t0": 0,
+     "t1": 1.06,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Michigan*",
+     "t0": 1.06,
+     "t1": 1.73,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*$1.27* more, every hour",
+     "t0": 1.73,
+     "t1": 5.28,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ],
+   "flash": true
+  },
+  {
+   "start": 25.528,
+   "end": 30.977,
+   "cam": {
+    "from": {
+     "lon": -112,
+     "lat": 45,
+     "span": 34
+    },
+    "to": {
+     "lon": -120.4,
+     "lat": 46.7,
+     "span": 15
+    },
+    "dur": 1.6
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington"
+     ],
+     "style": "solid",
+     "fill": "orange",
+     "reveal": "pop",
+     "t0": 2.21,
+     "dur": 0.35,
+     "spotlight": 0.45
+    },
+    {
+     "type": "label",
+     "lon": -120.4,
+     "lat": 49.7,
+     "text": "Washington",
+     "size": 74,
+     "t0": 2.21
+    },
+    {
+     "type": "number",
+     "lon": -120.4,
+     "lat": 47.2,
+     "text": "$17.73",
+     "size": 150,
+     "t0": 3.21
+    },
+    {
+     "type": "caption",
+     "text": "The *highest rate* of any state?",
+     "t0": 0,
+     "t1": 2.21,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*Washington*",
+     "t0": 2.21,
+     "t1": 3.21,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "*$17.73* an hour",
+     "t0": 3.21,
+     "t1": 6.45,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 30.977,
+   "end": 32.821,
+   "cam": {
+    "from": {
+     "lon": -100,
+     "lat": 38,
+     "span": 50
+    },
+    "to": {
+     "lon": -96,
+     "lat": 37,
+     "span": 60
+    },
+    "dur": 1.2
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Alabama",
+      "Georgia",
+      "Idaho",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Mississippi",
+      "New Hampshire",
+      "North Carolina",
+      "North Dakota",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Carolina",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Wisconsin",
+      "Wyoming"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "reveal": "pop",
+     "t0": 0.59,
+     "dur": 0.35
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 500,
+     "text": "20 states",
+     "size": 130,
+     "color": "#ff6b5e",
+     "t0": 0.88
+    },
+    {
+     "type": "caption",
+     "text": "But look at",
+     "t0": 0,
+     "t1": 0.59,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "these !20 states!",
+     "t0": 0.59,
+     "t1": 2.84,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ],
+   "flash": true
+  },
+  {
+   "start": 32.821,
+   "end": 35.903,
+   "cam": {
+    "from": {
+     "lon": -96,
+     "lat": 37,
+     "span": 60
+    },
+    "to": {
+     "lon": -93,
+     "lat": 36.5,
+     "span": 46
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Alabama",
+      "Georgia",
+      "Idaho",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Mississippi",
+      "New Hampshire",
+      "North Carolina",
+      "North Dakota",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Carolina",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Wisconsin",
+      "Wyoming"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 400,
+     "text": "$7.25",
+     "size": 190,
+     "color": "#ff6b5e",
+     "t0": 0.89
+    },
+    {
+     "type": "caption",
+     "text": "They're still at",
+     "t0": 0,
+     "t1": 1.08,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "!$7.25! an hour",
+     "t0": 1.08,
+     "t1": 4.08,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 35.903,
+   "end": 39.816,
+   "cam": {
+    "from": {
+     "lon": -93,
+     "lat": 36.5,
+     "span": 46
+    },
+    "to": {
+     "lon": -93,
+     "lat": 36.5,
+     "span": 40
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Alabama",
+      "Georgia",
+      "Idaho",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Mississippi",
+      "New Hampshire",
+      "North Carolina",
+      "North Dakota",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Carolina",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Wisconsin",
+      "Wyoming"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 350,
+     "text": "$7.25",
+     "size": 150,
+     "color": "#ff6b5e",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "label",
+     "x": 540,
+     "y": 470,
+     "text": "same since 2009",
+     "size": 64,
+     "t0": 2.11
+    },
+    {
+     "type": "caption",
+     "text": "That's the *federal minimum*",
+     "t0": 0,
+     "t1": 1.74,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "it hasn't moved since *2009*",
+     "t0": 1.74,
+     "t1": 4.91,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 39.816,
+   "end": 45.372,
+   "cam": {
+    "from": {
+     "lon": -88,
+     "lat": 40.2,
+     "span": 26
+    },
+    "to": {
+     "lon": -84.5,
+     "lat": 40.1,
+     "span": 10.5
+    },
+    "dur": 1.6
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Alabama",
+      "Georgia",
+      "Idaho",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Mississippi",
+      "New Hampshire",
+      "North Carolina",
+      "North Dakota",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Carolina",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Wisconsin",
+      "Wyoming"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "number",
+     "lon": -82.7,
+     "lat": 40.6,
+     "text": "$11.40",
+     "size": 100,
+     "t0": 1.2
+    },
+    {
+     "type": "label",
+     "lon": -82.7,
+     "lat": 39.9,
+     "text": "Ohio",
+     "size": 64,
+     "t0": 1.2
+    },
+    {
+     "type": "number",
+     "lon": -86.4,
+     "lat": 40.6,
+     "text": "$7.25",
+     "size": 100,
+     "t0": 1.78
+    },
+    {
+     "type": "label",
+     "lon": -86.4,
+     "lat": 39.9,
+     "text": "Indiana",
+     "size": 64,
+     "t0": 1.78
+    },
+    {
+     "type": "arrow",
+     "from": {
+      "lon": -83.3,
+      "lat": 42.0
+     },
+     "to": {
+      "lon": -86.2,
+      "lat": 42.0
+     },
+     "bend": 0.3,
+     "color": "yellow",
+     "width": 14,
+     "t0": 1.49
+    },
+    {
+     "type": "number",
+     "x": 540,
+     "y": 340,
+     "text": "\u2212$4.15 an hour",
+     "size": 104,
+     "t0": 3.73
+    },
+    {
+     "type": "caption",
+     "text": "Cross from *Ohio*",
+     "t0": 0,
+     "t1": 1.49,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "into !Indiana!",
+     "t0": 1.49,
+     "t1": 2.52,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "and the minimum drops",
+     "t0": 2.52,
+     "t1": 3.56,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    },
+    {
+     "type": "caption",
+     "text": "by *more than $4*",
+     "t0": 3.56,
+     "t1": 6.56,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ]
+  },
+  {
+   "start": 45.372,
+   "end": 48.465,
+   "cam": {
+    "from": {
+     "lon": -96,
+     "lat": 37,
+     "span": 56
+    },
+    "to": {
+     "lon": -96,
+     "lat": 37,
+     "span": 60
+    }
+   },
+   "elements": [
+    {
+     "type": "region",
+     "set": "countries",
+     "names": [
+      "United States of America"
+     ],
+     "style": "tint",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Washington",
+      "California",
+      "Arizona",
+      "Colorado",
+      "Montana",
+      "Nebraska",
+      "South Dakota",
+      "Minnesota",
+      "Michigan",
+      "Ohio",
+      "Virginia",
+      "New Jersey",
+      "Connecticut",
+      "Rhode Island",
+      "Vermont",
+      "Maine"
+     ],
+     "style": "solid",
+     "fill": "zoneGreen",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "region",
+     "set": "states",
+     "names": [
+      "Alabama",
+      "Georgia",
+      "Idaho",
+      "Indiana",
+      "Iowa",
+      "Kansas",
+      "Kentucky",
+      "Louisiana",
+      "Mississippi",
+      "New Hampshire",
+      "North Carolina",
+      "North Dakota",
+      "Oklahoma",
+      "Pennsylvania",
+      "South Carolina",
+      "Tennessee",
+      "Texas",
+      "Utah",
+      "Wisconsin",
+      "Wyoming"
+     ],
+     "style": "solid",
+     "fill": "zoneRed",
+     "dur": 0.01,
+     "sfx": false
+    },
+    {
+     "type": "title",
+     "text": "Is your state\non the list?",
+     "x": 540,
+     "y": 400,
+     "size": 104,
+     "t0": 0.05
+    },
+    {
+     "type": "box",
+     "x": 300,
+     "y": 1210,
+     "w": 420,
+     "h": 92,
+     "text": "Raise on Jan 1",
+     "fill": "#3fa63d",
+     "size": 44,
+     "t0": 0.3
+    },
+    {
+     "type": "box",
+     "x": 780,
+     "y": 1210,
+     "w": 420,
+     "h": 92,
+     "text": "Still $7.25",
+     "fill": "#d94848",
+     "size": 44,
+     "t0": 0.5
+    },
+    {
+     "type": "caption",
+     "text": "Is *your state* on the list?",
+     "t0": 0,
+     "t1": 4.09,
+     "outDur": 0.05,
+     "dur": 0.15,
+     "y": 1480,
+     "size": 60,
+     "sfx": false
+    }
+   ],
+   "fadeOut": 0.4
+  }
+ ]
+}
