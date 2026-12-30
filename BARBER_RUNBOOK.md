@@ -1,3 +1,5 @@
+> STOPPED by the owner on 2026-12-30: no more Barber Stories. The page now gets 5 trending map shorts a day, see COIF_RUNBOOK.md.
+
 # Daily runs: "Barber Stories" shorts (Facebook page "Coiffeur sgogo agadir", via Metricool)
 
 True, surprising stories about hair, barbers, beards and shaving. English, US audience, 35-50 s, 1080x1920. The page is for monetization, so every video must be original work.

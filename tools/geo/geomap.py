@@ -78,6 +78,11 @@ def draw_shape(ctx, cam, polys):
 # ---------------- map layer ----------------
 OCEAN_T, OCEAN_B = (0.10, 0.30, 0.50), (0.06, 0.20, 0.36)
 LAND, LAND_EDGE = (0.86, 0.80, 0.64), (0.55, 0.49, 0.37)
+THEME, BRAND = os.environ.get("GEO_THEME", ""), os.environ.get("GEO_BRAND", "@Mo3adox")
+if THEME == "night":   # dark earth look (page Coiffeur): deep ocean, green/brown land by latitude, thin US state lines
+    OCEAN_T, OCEAN_B = (0.05, 0.19, 0.31), (0.03, 0.12, 0.22)
+    LAND, LAND_EDGE = (0.25, 0.34, 0.20), (0.62, 0.72, 0.74)
+NIGHT = [(75, (.62, .68, .70)), (62, (.30, .37, .27)), (48, (.24, .33, .18)), (38, (.33, .37, .21)), (28, (.46, .40, .25)), (18, (.40, .39, .24)), (4, (.16, .31, .14)), (-15, (.20, .32, .16)), (-28, (.42, .37, .24)), (-45, (.29, .34, .24))]
 def draw_base(ctx, cam):
     g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *OCEAN_T); g.add_color_stop_rgb(1, *OCEAN_B); ctx.set_source(g); ctx.paint()
     ctx.set_source_rgba(1, 1, 1, .05); ctx.set_line_width(2)
@@ -92,7 +97,16 @@ def draw_base(ctx, cam):
     for name, polys in C.items():
         if not bbox_visible(cam, polys): continue
         draw_shape(ctx, cam, polys)
-    ctx.set_source_rgb(*LAND); ctx.fill_preserve(); ctx.set_source_rgba(*LAND_EDGE, .9); ctx.set_line_width(2.2); ctx.stroke()
+    if THEME == "night":
+        y1, y0 = cam.xy(cam.lon, 75)[1], cam.xy(cam.lon, -45)[1]; g = cairo.LinearGradient(0, y1, 0, y0)
+        for la, c in NIGHT: g.add_color_stop_rgb((75 - la) / 120, *c)
+        ctx.set_source(g)
+    else: ctx.set_source_rgb(*LAND)
+    ctx.fill_preserve(); ctx.set_source_rgba(*LAND_EDGE, .9); ctx.set_line_width(2.2); ctx.stroke()
+    if THEME == "night" and cam.span < 90:
+        for name, polys in geo("states").items():
+            if bbox_visible(cam, polys): draw_shape(ctx, cam, polys)
+        ctx.set_source_rgba(1, 1, 1, .22); ctx.set_line_width(1.6); ctx.stroke()
 
 def find(set_, name):
     G = geo(set_)
@@ -295,7 +309,7 @@ def frame(scene, T):
                 aa = ease((t - lt) / .25); c = (255, 214, 60) if line.startswith("*") else (255, 255, 255)
                 text_c(d, W / 2, e.get("y", 700) + k * e.get("gap", 170), line.strip("*"), e.get("size", 110), c + (int(255 * aa),), 9)
     # brand
-    d.text((W - 40, 80), "@Mo3adox", font=F(34), fill=(255, 255, 255, 120), anchor="rm")
+    d.text((W - 40, 80), BRAND, font=F(34), fill=(255, 255, 255, 120), anchor="rm")
     img.alpha_composite(ov)
     if sh.get("flash") and t < .18: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(220 * (1 - t / .18)))))
     if T < .3: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, T / .3)

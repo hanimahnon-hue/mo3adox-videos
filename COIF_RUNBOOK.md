@@ -1,0 +1,27 @@
+# Daily run: 5 trending map shorts for the Facebook page "Coiffeur sgogo agadir" (via Metricool)
+
+Owner request (2026-12-30): stop the Barber Stories; instead research Google Trends every day and make 5 shorts a day in the MAP style, US audience, English,
+posted automatically without previewing. The page is for monetization: original work only.
+
+1. `bash setup.sh`, `pip install --break-system-packages -q cairocffi`. `git pull --rebase` first.
+2. Trends: WebFetch `https://trends.google.gg/trending?geo=US` (live list; trends.google.com gives an old copy and the shell cannot reach it), and WebSearch (extended)
+   "Google Trends trending searches today United States <date>". Then find the MAP ANGLE behind a trend: the best shorts explain the "why / where" behind what people search
+   (power grid emergency -> "Why does Texas have its own power grid?"; California rain -> "Can a river flow through the sky?").
+   Mix: about 3 straight from the trends list, up to 2 from the week's buzz (weather, space, records, new state rankings, holidays, travel, sports geography).
+   Do NOT repeat a topic in coif_topics.md, nor a story in news_topics.md / geo_topics.md Done (other pages of the same owner).
+   NEVER: deaths, crime, disasters with victims, wars/attacks, elections or partisan fights, health advice, private people, rumors.
+3. Fact-check every sentence with 2 reputable sources (WebFetch the pages). Neutral, no speculation, dates on numbers that change.
+4. Script: 8-10 short sentences, 28-42 s. Sentence 1 = intriguing QUESTION, also the TITLE in shot 1; the answer comes later. Last = question to the viewer + "Follow for more maps."
+   Reference specs: tools/geo/examples/specs_2026-12-30_coif.py (copy its header helpers; new file specs_<date>_coif.py; `python3 <specs> sents|scene <slug>` writes work/coif_<slug>/).
+   Voice: `python3 tools/tts.py am_michael 1.1 work/coif_<slug>/vo.wav work/coif_<slug>/sents.json </dev/null`. Every place named is highlighted on its beat.
+5. Look = dark earth theme, no watermark. ALWAYS: `export GEO_THEME=night GEO_BRAND=""` before geomap.py.
+   Stills: `python3 tools/geo/geomap.py stills work/coif_<slug>/scene.json sheet.png <times>` -> LOOK, fix cut labels and overlaps.
+   Render 2 at a time in the background: `python3 tools/geo/geomap.py work/coif_<slug>/scene.json videos/coif_<slug>.mp4`. Check duration, sound and a few frames.
+   Map engine only: no photos, logos, footage or other creators' videos. Do not copy the private "Kaz" skill engine into this public repo.
+6. Commit and push the mp4s and specs, then schedule with Metricool createScheduledPost: blogId 9324578, network facebook, facebookData {"type":"REEL","title":...}, autoPublish true,
+   media = https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/videos/coif_<slug>.mp4, timezone Africa/Casablanca.
+   Slots (Casablanca; US afternoon and evening): 19:00, 21:30, 00:00, 02:00, 04:00 (the last three = next date). getScheduledPosts first, one post per slot, max 5 a day.
+   Posts marked draft are old barber videos the owner stopped: leave them as drafts, they do not occupy a slot.
+   Caption: question + 1-2 emoji, 2-3 short fact lines, "Sources: ...", a question with 👇, 4-6 hashtags incl. #maps #usa #didyouknow.
+7. Add the topics to coif_topics.md Done (date, slug, slot, sources), delete videos/coif_* and videos/b* older than 7 days, `git pull --rebase`, commit, push.
+Quality over count: skip a video that is not good or not checkable and say so. No vidIQ credits, buy nothing.
