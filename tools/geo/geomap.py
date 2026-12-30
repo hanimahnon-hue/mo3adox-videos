@@ -11,6 +11,7 @@ Elements:
   {"type":"region","set":"countries|states|provinces","names":[...] (or "poly":[[lon,lat],...] + "labelAt"),"color":"orange","label":"TEXT","labelAt":[lon,lat],"t0":0,"style":"solid|tint|glow"}
   {"type":"pin","lon":..,"lat":..,"label":"Juneau","color":"yellow","t0":..}
   {"type":"dot","lon":..,"lat":..,"label":"..","t0":..}          (pinging dot)
+  {"type":"ship","points":[[lon,lat],...],"phase":0,"speed":0.04,"size":1,"t0":..}   (cargo ship with wake sailing a route)
   {"type":"path","points":[[lon,lat],...],"color":"yellow","dur":1.5,"dashed":true,"t0":..}
   {"type":"line","lat":42,"color":"white","label":"42°N","t0":..} (latitude line) ; {"type":"line","lon":-120,...} (meridian)
   {"type":"number","text":"$7.2M","y":1250,"size":130,"color":"yellow","t0":..}
@@ -226,6 +227,27 @@ def frame(scene, T):
                 ctx.set_source_rgba(*col(e.get("color", "yellow")), 1); ctx.set_line_width(e.get("width", 9))
                 if e.get("dashed"): ctx.set_dash([22, 14])
                 ctx.stroke(); ctx.set_dash([])
+            elif e["type"] == "ship":
+                # cargo ship sailing along "points": position = phase + speed*(t-t0) (fraction of route, wraps)
+                pts = [cam.xy(*p) for p in e["points"]]
+                L = [math.hypot(pts[i+1][0]-pts[i][0], pts[i+1][1]-pts[i][1]) for i in range(len(pts)-1)]; tot = sum(L) or 1
+                f = (e.get("phase", 0) + e.get("speed", .04) * (t - e.get("t0", 0))) % 1.0; d_ = f * tot
+                for i, l in enumerate(L):
+                    if d_ <= l or i == len(L) - 1: break
+                    d_ -= l
+                k = min(1, d_ / (l or 1)); x = lerp(pts[i][0], pts[i+1][0], k); y = lerp(pts[i][1], pts[i+1][1], k)
+                ang = math.atan2(pts[i+1][1]-pts[i][1], pts[i+1][0]-pts[i][0]); sz = e.get("size", 1.0)
+                ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(sz, sz)
+                g = cairo.LinearGradient(-30, 0, -190, 0); g.add_color_stop_rgba(0, 1, 1, 1, .35 * a); g.add_color_stop_rgba(1, 1, 1, 1, 0)
+                ctx.move_to(-30, -10); ctx.line_to(-190, -48); ctx.line_to(-190, 48); ctx.line_to(-30, 10); ctx.close_path(); ctx.set_source(g); ctx.fill()
+                ctx.set_source_rgba(1, 1, 1, .55 * a); ctx.set_line_width(2.5)
+                ctx.move_to(40, -11); ctx.line_to(-150, -56); ctx.move_to(40, 11); ctx.line_to(-150, 56); ctx.stroke()
+                ctx.move_to(-40, -12); ctx.line_to(30, -12); ctx.line_to(48, 0); ctx.line_to(30, 12); ctx.line_to(-40, 12); ctx.close_path()
+                ctx.set_source_rgba(.12, .14, .2, a); ctx.fill_preserve(); ctx.set_source_rgba(1, 1, 1, .9 * a); ctx.set_line_width(2.5); ctx.stroke()
+                for j, cc in enumerate([(.85, .3, .25), (.25, .5, .85), (.95, .7, .2), (.3, .7, .4), (.85, .3, .25), (.25, .5, .85)]):
+                    ctx.rectangle(-30 + j * 9.5, -8, 8, 16); ctx.set_source_rgba(*cc, a); ctx.fill()
+                ctx.rectangle(-40, -9, 9, 18); ctx.set_source_rgba(1, 1, 1, a); ctx.fill()
+                ctx.restore()
             elif e["type"] == "line":
                 ctx.set_source_rgba(*col(e.get("color", "white")), .9 * a); ctx.set_line_width(5); ctx.set_dash([18, 12])
                 if "lat" in e: _, y = cam.xy(cam.lon, e["lat"]); ctx.move_to(0, y); ctx.line_to(W, y)

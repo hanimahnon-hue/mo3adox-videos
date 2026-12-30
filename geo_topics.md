@@ -28,7 +28,8 @@ Mauna Kea taller than Everest (FB Dec 30 22:00); Mariana Trench / Challenger Dee
 Netherlands quarter below sea level (FB Dec 31 17:00); Iceland on two plates / Silfra (FB Dec 31 20:00); Angel Falls tallest waterfall (FB Dec 31 22:00);
 Ushuaia southernmost city (FB Jan 1 01:00);
 Russia 11 time zones (FB Jan 1 13:00); Congo River crosses Equator twice (FB Jan 1 17:00); Lake Chad shrank 90% (FB Jan 1 20:00);
-Andes longest range on land (FB Jan 1 22:00); Amazon 20% of river discharge (FB Jan 2 01:00)
+Andes longest range on land (FB Jan 1 22:00); Amazon 20% of river discharge (FB Jan 2 01:00);
+Why Cuba matters to the US / 90 miles from Key West (FB Dec 30 19:15)
 
 ## Ideas (verify every number with a web search first)
 - Mount Everest moves
