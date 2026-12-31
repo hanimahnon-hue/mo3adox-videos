@@ -95,6 +95,24 @@ SPECS["snap_settlement"] = [
  ("Should apps limit teens' screen time? Follow for more maps.", C(-97, 39, 60), C(-97, 38, 54), [USA(0, "solid", "blue"), FOLLOW, CAP("should apps *limit* teens?")]),
 ]
 
+# ---------- 6. Who celebrates New Year first? (owner request 2026-12-31) ----------
+KIR, CHA, AKL2, TON, APIA, SUVA, SYD2 = (-157.4, 1.9), (-176.5, -44.0), (174.76, -36.85), (-175.2, -21.14), (-171.76, -13.83), (178.44, -18.14), (151.21, -33.87)
+PAGO, NIUE, BAKER, NYC2 = (-170.7, -14.28), (-169.87, -19.05), (-176.5, 0.5), (-74.0, 40.71)
+IDL = [(180, 60), (180, 5), (-150, 5), (-150, -10), (-171.2, -10), (-171.2, -16), (-172.5, -17), (-172.5, -50), (180, -52), (180, -70)]
+LINE = lambda t0=0, d=0.1: PATH(IDL, t0, d, "white", True)
+PAC = C(-175, -15, 60)
+SPECS["newyear_first_last"] = [
+ ("Who celebrates New Year first, and who is the very last?", C(-160, 5, 110), C(-170, -10, 80), [LINE(0.4, 1.5), TIT("WHO CELEBRATES NEW YEAR FIRST... AND LAST?", 0.1), CAP("who's *first*, who's *last*?")]),
+ ("The first to see 2027 were on Kiritimati, in Kiribati.", C(-170, -10, 80), C(-157.4, 1.9, 30), [LINE(0), R(["Kiribati"], "yellow", None, 0.2, style="solid"), P(*KIR, "KIRITIMATI", 0.5), NUM("UTC+14", 1.4, y=1350, size=150), CAP("first: *Kiritimati*, Kiribati")]),
+ ("An hour after Kiribati came Auckland, Tonga and Samoa.", C(-176, -30, 40), C(-178, -25, 40), [LINE(0), R(["New Zealand"], "green", None, 0.1, style="solid"), R(["Tonga"], "green", None, 0.6, style="solid"), R(["Samoa"], "green", None, 1.0, style="solid"), P(*AKL2, "AUCKLAND", 0.2, "green"), P(*TON, "TONGA", 0.6, "green"), P(*APIA, "SAMOA", 1.0, "green"), NUM("+1 HOUR", 1.4, y=1120, size=140), CAP("*Auckland*, *Tonga*, *Samoa*")]),
+ ("Then Fiji, and then Sydney, Australia.", C(-178, -25, 40), C(-192, -25, 48), [LINE(0), R(["Fiji"], "blue", None, 0.1, style="solid"), R(["Australia"], "blue", None, 0.8, style="solid"), P(*SUVA, "FIJI", 0.2, "blue"), P(*SYD2, "SYDNEY", 0.9, "blue"), CAP("then *Fiji*, then *Sydney*")]),
+ ("New York has to wait nineteen hours longer than Kiribati.", C(-150, 15, 150), C(-115, 22, 130), [LINE(0), R(["United States of America"], "blue", None, 0.3, style="tint"), P(*KIR, "KIRITIMATI", 0), P(*NYC2, "NEW YORK", 0.5, "blue"), PATH([KIR, (-120, 25), NYC2], 0.4, 1.4), NUM("+19 HOURS", 1.2, y=1400, size=150), CAP("*New York*: *19 hours* later")]),
+ ("But next door, American Samoa and Niue are the last places with people, a full day later.", C(-172, -14, 16), C(-171, -16, 12), [LINE(0), R(["Samoa"], "green", None, 0, style="solid"), R(["American Samoa"], "red", None, 0.4, style="solid"), R(["Niue"], "red", None, 0.8, style="solid"), P(*PAGO, "AMERICAN SAMOA", 0.6, "red"), P(*NIUE, "NIUE", 1.0, "red"), NUM("24 HOURS LATER", 1.5, y=640, size=120), CAP("*American Samoa*: a *full day* later")]),
+ ("After that, only two empty U.S. islands remain: Baker and Howland.", C(-171, -16, 12), C(-176.5, 0.5, 14), [LINE(0), D(*BAKER, "BAKER & HOWLAND", 0.4), NUM("UTC-12", 1.0, y=1350, size=150), NUM("NOBODY LIVES HERE", 1.6, y=1500, size=90, color="white"), CAP("*Baker* and *Howland*: empty")]),
+ ("From first to last, New Year takes twenty-six hours.", C(-160, 5, 160), C(-160, 5, 200), [LINE(0), P(*KIR, "FIRST", 0.1), D(*BAKER, "LAST", 0.4), NUM("26 HOURS", 0.6, y=1350, size=180), CAP("*26 hours* from first to last")]),
+ ("Where will you be at midnight? Follow for more maps.", C(-160, 5, 200), C(-170, -10, 90), [LINE(0), P(*KIR, "FIRST", 0), D(*BAKER, "LAST", 0), FOLLOW, CAP("where will *you* be at midnight?")]),
+]
+
 if __name__ == "__main__":
     mode, slug = sys.argv[1], sys.argv[2]; spec = SPECS[slug]; d = os.path.abspath(os.path.join(WORK, "news_" + slug)); os.makedirs(d, exist_ok=True)
     if mode == "sents": json.dump([s[0] for s in spec], open(os.path.join(d, "sents.json"), "w"), indent=1)
