@@ -6,3 +6,8 @@
 - 2026-12-30 | sky_river | Can a river flow through the sky? (atmospheric river, California) | FB 2026-12-31 01:00 | NOAA, FOX Weather
 - 2026-12-30 | fastest_state | Which state is growing the fastest? (Idaho +1.4%, Census 2026) | FB 2026-12-31 02:30 | Idaho Dept. of Labor, IBTimes, Bring Me The News
 - 2026-12-30 | first_meteors | Where can you see the first shooting stars of 2027? (Quadrantids Jan 3-4) | FB 2026-12-31 04:00 | EarthSky, Farmers' Almanac, IBTimes
+- 2026-12-31 | nye_drops | What does your state drop at midnight? (MoonPie, walleye, pinecone, chile, potato, sardine, pickle, possum; trend: new year's eve 1M+) | FB 2026-12-31 19:00 | Travelinglifestyle (Dec 29, 2026), PinkNews (Dec 27, 2026), AP list via WPDE, Bangor Daily News
+- 2026-12-31 | rose_parade | Why did the Rose Parade just get moved? (first weather postponement; plan Sat Jan 2; Never on Sunday 1893; 1942 Rose Bowl in Durham) | FB 2026-12-31 21:30 | Axios, FOX 11 LA, CNN via Yahoo, LAist, NC DNCR
+- 2026-12-31 | newyear_food | What does America eat for New Year's luck? (black-eyed peas, pork & sauerkraut, posole, herring, king cake) | FB 2027-01-01 00:00 | HISTORY, FOX 4, PBS Food, Garden & Gun
+- 2026-12-31 | newest_park | Where is America's newest national park? (Ocmulgee Mounds, Macon GA, signed Dec 30, 2026; trend: ocmulgee mounds) | FB 2027-01-01 02:00 | NPS, GPB, Wikipedia
+- 2026-12-31 | eclipse_2027 | Where will the sun vanish for six minutes? (Aug 2, 2027 total eclipse, Luxor 6m23s) | FB 2027-01-01 04:00 | Space.com, Wikipedia, The Watchers
