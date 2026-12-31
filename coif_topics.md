@@ -13,3 +13,4 @@
 - 2026-12-31 | eclipse_2027 | Where will the sun vanish for six minutes? (Aug 2, 2027 total eclipse, Luxor 6m23s) | FB 2027-01-01 04:00 | Space.com, Wikipedia, The Watchers
 
 > 2026-12-31 20:30: owner changed the format to 1 USA news video + 4 photo maps a day. nye_drops did NOT publish (Metricool limit). rose_parade moved to 2027-01-01 00:00. newyear_food, newest_park and eclipse_2027 are Metricool drafts, not published.
+> nye_drops: published instead on the Mo3adox page via vidIQ, 2026-12-31 21:00 (owner request).

@@ -9,3 +9,4 @@
 - 2026-12-31 | news_times_square_ball | Times Square ball: 12.5 ft, 12,350 lb, 5,280 Waterford crystals, 60-s drop, first ball 1907 ~700 lb, 1B+ viewers | FB 2026-12-31 22:00 | Fox News, Times Square Alliance
 - 2026-12-31 | news_snap_settlement | Snap settles with 39 attorneys general: $350M up to $500M, default daily time limits for 13-17, night limits, court approval needed | FB 2027-01-01 01:00 | CBS News, ABC News, Fox Business
 - 2026-12-31 | news_newyear_first_last | Who celebrates New Year first and last? Kiritimati UTC+14 first; Auckland/Tonga/Samoa +1 h; Fiji; Sydney; NYC 19 h after Kiribati; American Samoa & Niue last inhabited (UTC-11); Baker & Howland UTC-12; 26 h | FB 2026-12-31 (owner request, extra 6th short) | Khaleej Times, Open Magazine
+- 2026-12-31 | coif_nye_drops | What does your state drop at midnight? (NYE drops; made for the Coiffeur page) | FB 2026-12-31 21:00 (owner request) | Travelinglifestyle, PinkNews, AP, Bangor Daily News
