@@ -10,3 +10,6 @@
 - 2026-12-31 | news_snap_settlement | Snap settles with 39 attorneys general: $350M up to $500M, default daily time limits for 13-17, night limits, court approval needed | FB 2027-01-01 01:00 | CBS News, ABC News, Fox Business
 - 2026-12-31 | news_newyear_first_last | Who celebrates New Year first and last? Kiritimati UTC+14 first; Auckland/Tonga/Samoa +1 h; Fiji; Sydney; NYC 19 h after Kiribati; American Samoa & Niue last inhabited (UTC-11); Baker & Howland UTC-12; 26 h | FB 2026-12-31 (owner request, extra 6th short) | Khaleej Times, Open Magazine
 - 2026-12-31 | coif_nye_drops | What does your state drop at midnight? (NYE drops; made for the Coiffeur page) | FB 2026-12-31 21:00 (owner request) | Travelinglifestyle, PinkNews, AP, Bangor Daily News
+- 2027-01-01 | coif_newyear_food | What does America eat for New Year's luck? (made for the Coiffeur page) | FB 2027-01-01 15:00 (owner request, extra) | HISTORY, FOX 4, PBS Food
+- 2027-01-01 | coif_newest_park | Where is America's newest national park? (Ocmulgee Mounds; made for the Coiffeur page) | FB 2027-01-01 18:30 (owner request, extra) | NPS, GPB
+- 2027-01-01 | coif_eclipse_2027 | Where will the sun vanish for six minutes? (Aug 2, 2027 eclipse; made for the Coiffeur page) | FB 2027-01-01 21:00 (owner request, extra) | Space.com, The Watchers

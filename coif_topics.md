@@ -14,3 +14,4 @@
 
 > 2026-12-31 20:30: owner changed the format to 1 USA news video + 4 photo maps a day. nye_drops did NOT publish (Metricool limit). rose_parade moved to 2027-01-01 00:00. newyear_food, newest_park and eclipse_2027 are Metricool drafts, not published.
 > nye_drops: published instead on the Mo3adox page via vidIQ, 2026-12-31 21:00 (owner request).
+> newyear_food, newest_park and eclipse_2027 also go out on the Mo3adox page via vidIQ, 2027-01-01 15:00, 18:30, 21:00 (owner request). Their Metricool drafts stay drafts.
