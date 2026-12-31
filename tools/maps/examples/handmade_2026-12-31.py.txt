@@ -1,0 +1,137 @@
+import json,numpy as np,matplotlib;matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.font_manager import FontProperties as FP
+from matplotlib.path import Path
+from matplotlib.patches import PathPatch,Rectangle
+from shapely.geometry import shape,box
+from shapely.ops import polylabel
+import sys
+F=lambda n,s:FP(fname=f'fonts/{n}.ttf',size=s*.72)
+D=json.load(open('data.json'));nb,d,tw=D['nb'],D['d'],D['tw']
+G={f['properties']['name']:shape(f['geometry']).buffer(0) for f in json.load(open('alb.json'))['features']}
+AB=dict(zip(sorted(nb),'AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split()))
+SRC='MO3ADOX'
+def canvas(bg,H=1350,grad=None):
+    f=plt.figure(figsize=(10.8,H/100),dpi=100);a=f.add_axes([0,0,1,1]);a.set_xlim(0,1080);a.set_ylim(H,0);a.axis('off');f.patch.set_facecolor(bg)
+    if grad:
+        from matplotlib.colors import LinearSegmentedColormap as L
+        a.imshow(np.linspace(0,1,256)[:,None],extent=[0,1080,H,0],aspect='auto',cmap=L.from_list('g',grad),zorder=0)
+    return f,a
+def poly(a,g,tf,**k):
+    ps=[g] if g.geom_type=='Polygon' else list(getattr(g,'geoms',[]))
+    v,c=[],[]
+    for p in ps:
+        if p.geom_type!='Polygon':continue
+        for r in [p.exterior,*p.interiors]:
+            q=tf(np.array(r.coords)[:,:2]);v+=list(q);c+=[1]+[2]*(len(q)-2)+[79]
+    if v:a.add_patch(PathPatch(Path(v,c),**k))
+def T(a,x,y,s,f,z,c,**k):
+    k.setdefault('ha','center');k.setdefault('va','center');return a.text(x,y,s,fontproperties=F(f,z),color=c,zorder=9,**k)
+def big(g):return max(g.geoms,key=lambda p:p.area) if g.geom_type!='Polygon' else g
+def us(ox,oy,s):return lambda p:p*s+[ox,oy]
+SMALL=['Vermont','New Hampshire','Massachusetts','Rhode Island','Connecticut','New Jersey','Delaware','Maryland']
+def pt(n,tf):
+    fix={'Michigan':(680,176),'Florida':(790,517),'Louisiana':(560,462),'Idaho':(215,175),'Hawaii':(303,565),'Alaska':(118,530),'California':(75,300),'Kentucky':(690,320),'West Virginia':(757,290),'Virginia':(808,300),'Oklahoma':(488,372),'Maryland':(823,262)}
+    if n in fix:return tf(np.array(fix[n],float))
+    p=polylabel(big(G[n]),1);return tf(np.array([p.x,p.y]))
+def m_ocean():
+    f,a=canvas('#061826',grad=['#0b2c43','#04101a'])
+    C=['#7fe3ea','#36a9c4','#f3cf5b','#f08a3c','#d8332f'];TC=['#06222e','#fff','#2a1f00','#2a1200','#fff']
+    T(a,540,105,'HOW FAR IS THE OCEAN?','anton-400',112,'#fff')
+    T(a,540,205,'State lines you must cross to reach the coast','barlow-condensed-500',44,'#a9cfdd')
+    tf=us(18,300,1.07)
+    for n in nb:poly(a,G[n],tf,fc=C[d[n]],ec='#061826',lw=1.4,zorder=3)
+    for n in nb:
+        if n in SMALL:continue
+        x,y=pt(n,tf);T(a,x,y,str(d[n]),'anton-400',34 if n!='West Virginia' else 26,TC[d[n]])
+    for i in range(5):
+        x=132+i*204;a.add_patch(Rectangle((x-94,1010),188,92,fc=C[i],zorder=3))
+        T(a,x,1056,str(i),'anton-400',62,TC[i]);T(a,x,1128,['on the coast','line','lines','lines','lines'][i],'barlow-condensed-600',32,'#d9ebf2')
+    T(a,540,1212,'Minnesota is the only state that is 4 lines away','barlow-condensed-700',46,'#fff')
+    T(a,540,1262,'Shortest route within the U.S., counting the Gulf as ocean','barlow-condensed-500',30,'#8fb4c4')
+    T(a,540,1315,SRC,'barlow-condensed-700',30,'#7fe3ea');f.savefig('out/1_ocean.png');plt.close(f)
+def m_nb():
+    f,a=canvas('#f3ead8')
+    C={0:'#cfc6b4',1:'#f6d9a0',2:'#f2bd6d',3:'#e99a4b',4:'#d97238',5:'#b94a35',6:'#8c2f3b',7:'#5f2145',8:'#2b1440'}
+    T(a,540,95,'Which State Has the','dm-serif-display-400',76,'#2b1440');T(a,540,185,'Most Neighbors?','dm-serif-display-400',104,'#b94a35')
+    tf=us(8,285,1.02)
+    for n in nb:poly(a,G[n],tf,fc=C[len(nb[n])],ec='#f3ead8',lw=1.6,zorder=3)
+    ys=dict(zip(SMALL,range(8)))
+    for n in nb:
+        k=len(nb[n]);x,y=pt(n,tf)
+        if n in SMALL:
+            Y=575+ys[n]*46;a.add_patch(Rectangle((978,Y-19),84,38,fc=C[k],zorder=4));T(a,1020,Y,f'{AB[n]}  {k}','barlow-condensed-700',30,'#2b1440' if k<4 else '#fff')
+        else:T(a,x,y,str(k),'dm-serif-display-400',36 if n!='West Virginia' else 28,'#2b1440' if k<4 else '#fff')
+    for k in range(9):
+        x=108+k*108;a.add_patch(Rectangle((x-54,990),108,60,fc=C[k],zorder=3));T(a,x,1020,str(k),'dm-serif-display-400',38,'#2b1440' if k<4 else '#fff')
+    T(a,540,1085,'number of states sharing a land or river border','barlow-condensed-500',34,'#5b4a5e')
+    T(a,540,1160,'Tennessee and Missouri tie with 8','dm-serif-display-400',54,'#2b1440')
+    T(a,540,1220,'Maine touches just one: New Hampshire','barlow-condensed-600',40,'#5b4a5e')
+    T(a,540,1305,SRC,'barlow-condensed-700',30,'#b94a35');f.savefig('out/2_neighbors.png');plt.close(f)
+TW=dict(Alabama='Greece',Alaska='Mongolia',Arizona='Italy',Arkansas='Tajikistan',California='Paraguay',Colorado='New Zealand',Connecticut='Vanuatu',Delaware='Trinidad and Tobago',Florida='Nepal',Georgia='Bangladesh',Hawaii='Eswatini',Idaho='Guyana',Illinois='Nepal',Indiana='Portugal',Iowa='Nepal',Kansas='Belarus',Kentucky='South Korea',Louisiana='North Korea',Maine='Austria',Maryland='Haiti',Massachusetts='El Salvador',Michigan='Bangladesh',Minnesota='Guyana',Mississippi='Malawi',Missouri='Cambodia',Montana='Japan',Nebraska='Senegal',Nevada='Ecuador',**{'New Hampshire':'Belize','New Jersey':'Slovenia','New Mexico':'Poland','New York':'Greece','North Carolina':'Nicaragua','North Dakota':'Syria','Rhode Island':'Samoa','South Carolina':'Czechia','South Dakota':'Kyrgyzstan','West Virginia':'Sri Lanka'},Ohio='Bulgaria',Oklahoma='Uruguay',Oregon='United Kingdom',Pennsylvania='Eritrea',Tennessee='Cuba',Texas='Myanmar',Utah='Guyana',Vermont='North Macedonia',Virginia='Iceland',Washington='Uruguay',Wisconsin='Bangladesh',Wyoming='United Kingdom')
+def m_tw():
+    ar={x['name']['common']:x['area'] for x in json.load(open('npm/node_modules/world-countries/countries.json'))}
+    e={s:abs(ar[TW[s]]/tw[s][1]-1) for s in TW};print(len(TW),sorted(e.items(),key=lambda x:-x[1])[:5])
+    f,a=canvas('#10131f');P=['#ff6b5e','#ffc145','#2ec4a6','#4d8dff','#b57bff']
+    T(a,540,90,'IF STATES WERE COUNTRIES','anton-400',100,'#fff');T(a,540,185,'Each state, renamed after a country of about the same size','barlow-condensed-500',42,'#aab2cc')
+    tf=us(8,275,1.09);col={}
+    while len(col)<50:
+        n=max((m for m in nb if m not in col),key=lambda m:(len({col.get(q) for q in nb[m]}-{None}),len(nb[m]),m))
+        u={col.get(m) for m in nb[n]};col[n]=min((list(col.values()).count(i),i) for i in range(5) if i not in u)[1]
+    for n in nb:poly(a,G[n],tf,fc=P[col[n]],ec='#10131f',lw=1.6,zorder=3)
+    r=f.canvas.get_renderer();inv=a.transData.inverted()
+    rot={'Idaho':0};off={'Idaho':(8,28),'Tennessee':(-6,0),'Kentucky':(8,2),'Virginia':(4,2),'North Carolina':(0,0),'Florida':(8,-6),'Alaska':(-6,-6),'Louisiana':(-14,-8),'Mississippi':(0,0)}
+    for n in nb:
+        if n in SMALL or n in('West Virginia','Hawaii'):continue
+        w=TW[n];g=big(G[n]).buffer(-2);X0,Y0,X1,Y1=g.bounds;c=pt(n,us(0,0,1));best=None
+        for s_ in {w,w.replace(' ','\n')}:
+            for z in range(40,13,-1):
+                if best and z<=best[0]:break
+                t=T(a,500,500,s_,'barlow-condensed-700',z,'#000',linespacing=.85);b=t.get_window_extent(r).transformed(inv);t.remove()
+                hw=abs(b.x1-b.x0)/2.18;hh=abs(b.y1-b.y0)/2.18*.8
+                ok=[(np.hypot(px-c[0],py-c[1]),px,py) for px in np.arange(X0+hw,X1-hw,2) for py in np.arange(Y0+hh,Y1-hh,2) if g.contains(box(px-hw,py-hh,px+hw,py+hh))]
+                if ok:
+                    m=min(ok);best=(z,s_,m[1],m[2]);break
+        if not best:print('NOFIT',n);continue
+        z,s_,x,y=best;print(n,z,end='; ');x,y=tf(np.array([x,y]));T(a,x,y,s_,'barlow-condensed-700',z,'#10131f',linespacing=.85)
+    T(a,540,975,'TOO SMALL TO LABEL','barlow-condensed-700',30,'#aab2cc')
+    L=SMALL+['West Virginia','Hawaii']
+    for i,n in enumerate(L):
+        x=60+(i%2)*525;y=1020+(i//2)*44;a.add_patch(Rectangle((x,y-13),26,26,fc=P[col[n]],zorder=4))
+        T(a,x+42,y,n,'barlow-condensed-500',34,'#aab2cc',ha='left');T(a,x+240,y,TW[n],'barlow-condensed-700',34,'#fff',ha='left')
+    T(a,540,1255,'State area = land + inland water, without Great Lakes and coastal waters. Matches within about 6%.','barlow-condensed-500',26,'#7f88a6')
+    T(a,540,1312,SRC,'barlow-condensed-700',30,'#ffc145');f.savefig('out/3_size_twins.png');plt.close(f)
+def unwrap(g):
+    from shapely.geometry import Polygon
+    from shapely.ops import unary_union
+    def u(r):
+        q=np.array(r.coords)
+        if np.ptp(q[:,0])>180:q[q[:,0]<0,0]+=360
+        return q
+    return unary_union([Polygon(u(p.exterior),[u(i) for i in p.interiors]).buffer(0) for p in getattr(g,'geoms',[g])])
+def m_drive():
+    left='Anguilla|Antigua and Barb.|Australia|Bahamas|Bangladesh|Barbados|Bermuda|Bhutan|Botswana|British Virgin Is.|Brunei|Cayman Is.|Cook Is.|Cyprus|N. Cyprus|Dominica|Timor-Leste|eSwatini|Falkland Is.|Fiji|Grenada|Guernsey|Guyana|Hong Kong|India|Indonesia|Ireland|Isle of Man|Jamaica|Japan|Jersey|Kenya|Kiribati|Lesotho|Macao|Malawi|Malaysia|Maldives|Malta|Mauritius|Montserrat|Mozambique|Namibia|Nauru|Nepal|New Zealand|Niue|Norfolk Island|Pakistan|Papua New Guinea|Pitcairn Is.|Saint Helena|St. Kitts and Nevis|Saint Lucia|St. Vin. and Gren.|Samoa|Seychelles|Singapore|Solomon Is.|South Africa|Sri Lanka|Suriname|Tanzania|Thailand|Tonga|Trinidad and Tobago|Turks and Caicos Is.|Uganda|United Kingdom|U.S. Virgin Is.|Zambia|Zimbabwe'.split('|')
+    from pyproj import Transformer
+    tr=Transformer.from_crs(4326,'+proj=robin +lon_0=11',always_xy=True)
+    W=json.load(open('world.json'))['features'];names={x['properties']['name'] for x in W};print('\nmissing',[l for l in left if l not in names])
+    f,a=canvas('#0c2f2a',1080,['#0f4038','#071f1c'])
+    T(a,540,95,'Who Drives on the Left?','dm-serif-display-400',96,'#fff6e0')
+    k=1120/33.6e6
+    def tf(p):
+        x,y=tr.transform(p[:,0],p[:,1]);return np.c_[545+x*k,570-y*k]
+    clip=box(-168.9,-58,190.9,84);clip2=box(-180,-58,-169.1,84)
+    from shapely.affinity import translate
+    wg=[(x['properties']['name'],unwrap(shape(x['geometry']))) for x in W]
+    ws=[g for n,g in wg if n=='W. Sahara'][0]
+    for n,g in wg:
+        if n in('Antarctica','W. Sahara'):continue
+        if n=='Morocco':g=g.union(ws).buffer(.03).buffer(-.03)
+        c='#ff9d3d' if n in left else '#3f7f73'
+        for h in (g.intersection(clip),translate(g.intersection(clip2),360).intersection(box(180,-58,191,84))):
+            if h.is_empty:continue
+            poly(a,h,tf,fc=c,ec='#0a2925',lw=.6,zorder=3)
+    for x,c,s in((250,'#ff9d3d','Left side'),(640,'#3f7f73','Right side')):
+        a.add_patch(Rectangle((x,868),40,40,fc=c,zorder=4));T(a,x+56,888,s,'barlow-condensed-700',46,'#fff6e0',ha='left')
+    T(a,540,180,'Most are former British colonies. Japan and Thailand never were.','barlow-condensed-500',38,'#b9d8cf')
+    T(a,540,965,'Source: worldstandards.eu','barlow-condensed-500',28,'#8fb5ab');T(a,540,1025,SRC,'barlow-condensed-700',30,'#ff9d3d');f.savefig('out/4_drive_left.png');plt.close(f)
+m_ocean();m_nb();m_tw();m_drive()

@@ -1,0 +1,56 @@
+# Map photo topics
+## Done
+- m001 State lines to cross to reach the ocean (2026-12-31)
+- m002 Number of neighbouring states (2026-12-31)
+- m003 States renamed after countries of the same size (2026-12-31)
+- m004 Who drives on the left (2026-12-31)
+- m005 Record high temperature by state (2026-12-31)
+## Ideas - USA
+- Record low temperature by state
+- Most common language after English and Spanish
+- Largest employer by state
+- Highest point of each state
+- Year each state joined the Union
+- Median home price
+- Cost of living index
+- Minimum wage
+- State sales tax
+- Gas price today
+- Average commute time
+- Most visited national park site
+- Number of national parks
+- Tallest building
+- Largest city is / is not the capital
+- Population compared with a country
+- State GDP compared with a country
+- Average annual snowfall
+- Average annual rainfall
+- Sunniest states
+- Tornadoes per year
+- State bird (cardinal, mockingbird...)
+- Top crop by value
+- Share of land owned by the federal government
+- Share covered by forest
+- Fastest growing states
+- Median age
+- Most common surname
+- Percent born in the state they live in
+- Speed limit maximum
+- Number of time zones / states with two time zones
+- Oldest city
+- Coffee shops per person
+- Wind power share of electricity
+## Ideas - world / Europe
+- Landlocked countries
+- Countries with no rivers
+- Countries larger than Texas
+- Plug types
+- Tea or coffee
+- Countries that use the dollar
+- Average height
+- Paid vacation days
+- Countries with more sheep than people
+- Island nations
+- Monarchies today
+- First day of the week (Sunday, Monday, Saturday)
+- Date format (MDY, DMY, YMD)
