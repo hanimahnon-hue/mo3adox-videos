@@ -6,6 +6,8 @@ OWNER UPDATE 2026-12-31 (replaces the 5-videos-a-day plan below): from 2027-01-0
   4 maps, not 5; they ARE scheduled on this page (its "do not publish" rule is for the Mo3adox page only); the footer must not say MO3ADOX: put "brand": "" in the spec;
   captions in maps/captions_coif_YYYY-MM-DD.txt; add the topics to Done in maps_topics.md with "(Coiffeur page)". That list is shared: never reuse a Done topic.
   Schedule: createScheduledPost, facebookData {"type":"POST"}, media = https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/maps/<file>.jpg, slots 21:30, 00:00, 02:00, 04:00.
+  STYLE the owner approved on 2026-12-31 ("khdam b7al hado"): maps/m001 to m005: big title, one bold map, value on every state, side chips or a table for small states, colour legend, one surprising fact.
+  Examples for this page: tools/maps/examples/coif_2026-12-31.py (m006-m009; option small={state:text} = table for states too small to label).
 - METRICOOL LIMIT: on 2026-12-31 the 19:00 post failed with "You have reached your Metricool account limit" after 20 posts published in December. createScheduledPost still ACCEPTS posts over the limit; they only fail at publishing time.
   So at the start of each run call getScheduledPosts for the last 2 days and look for status ERROR. If the limit is reached, still make everything, send the video, the 4 JPEGs and the captions
   in the chat (SendUserFile + SendUserMessage) so the owner can post them by hand, and tell him plainly. Never buy or upgrade.

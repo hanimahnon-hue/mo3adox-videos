@@ -38,8 +38,8 @@ def world_geoms():
     W['Morocco']=unary_union([W['Morocco'],W.pop('W. Sahara')]).buffer(.03).buffer(-.03)  # owner's rule
     W.pop('Antarctica');return W
 def make(s):
-    th=THEMES[s['theme']];f=plt.figure(figsize=(10.8,13.5),dpi=100);a=f.add_axes([0,0,1,1]);a.set_xlim(0,1080);a.set_ylim(1350,0);a.axis('off')
-    a.imshow(np.linspace(0,1,256)[:,None],extent=[0,1080,1350,0],aspect='auto',cmap=LinearSegmentedColormap.from_list('g',th[:2]),zorder=0)
+    th=THEMES[s['theme']];yo=-150 if s['region']=='world' else 0;HT=1350+yo;f=plt.figure(figsize=(10.8,HT/100),dpi=100);a=f.add_axes([0,0,1,1]);a.set_xlim(0,1080);a.set_ylim(HT,0);a.axis('off')
+    a.imshow(np.linspace(0,1,256)[:,None],extent=[0,1080,HT,0],aspect='auto',cmap=LinearSegmentedColormap.from_list('g',th[:2]),zorder=0)
     R=f.canvas.get_renderer();inv=a.transData.inverted()
     def ext(st,fn,z):
         t=a.text(500,500,st,fontproperties=F(fn,z),linespacing=.85,ha='center',va='center');b=t.get_window_extent(R).transformed(inv);t.remove();return abs(b.x1-b.x0),abs(b.y1-b.y0)
@@ -53,7 +53,7 @@ def make(s):
     val,col,lab=s['value'],s['colors'],s.get('labels') or {}
     if s['region']=='us':
         G={f_['properties']['name']:shape(f_['geometry']).buffer(0) for f_ in L('us_albers')['features']};G={k:v for k,v in G.items() if k in AB}
-        chips=bool(lab);k_=1.0 if chips else 1.09;o=(4 if chips else 8,315 if chips else 300);tf=lambda p:p*k_+o
+        chips=bool(lab) and not s.get('small');k_=1.0 if chips else 1.09;o=(4 if chips else 8,315 if chips else 300);tf=lambda p:p*k_+o
         miss=[n for n in AB if n not in val]
     else:
         from pyproj import Transformer
@@ -91,10 +91,15 @@ def make(s):
         c=col[val[n]];y=590+i*42;a.add_patch(Rectangle((958,y-18),112,36,fc=c,zorder=4));T(1014,y,f'{AB[n]}  {lab[n]}','barlow-condensed-700',28,ink(c),104)
     lg=s['legend'];n=len(lg);rows=1 if n<=6 else 2;per=-(-n//rows);w=1000/per
     for i,(c,t) in enumerate(lg):
-        x=40+(i%per)*w;y=1000+(i//per)*66
+        x=40+(i%per)*w;y=1000+yo+(i//per)*66
         a.add_patch(Rectangle((x+3,y),w-6,54,fc=c,zorder=6));T(x+w/2,y+28,t,'barlow-condensed-700',36,ink(c),w-18)
-    T(540,1163,s['fact'],'barlow-condensed-700',48,th[3],980)
-    if s.get('fact2'):T(540,1216,s['fact2'],'barlow-condensed-500',38,th[5],980)
-    T(540,1268,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,1315,s.get('brand','MO3ADOX'),'barlow-condensed-700',30,th[4])
+    sm=list((s.get('small') or {}).items())   # optional table for states too small to label: small={state:text}
+    for i,(n_,t_) in enumerate(sm):
+        x=40+(i%4)*256;y=1092+(i//4)*42;a.add_patch(Rectangle((x,y-12),24,24,fc=col[val[n_]],zorder=6))
+        a.text(x+32,y+10,AB[n_],fontproperties=F('barlow-condensed-500',30),color=th[5],zorder=9);a.text(x+76,y+10,t_,fontproperties=F('barlow-condensed-700',30),color=th[3],zorder=9)
+    if sm:s=dict(s,fact2=None)
+    T(540,1163+yo if not sm else 1236,s['fact'],'barlow-condensed-700',48,th[3],980)
+    if s.get('fact2'):T(540,1216+yo,s['fact2'],'barlow-condensed-500',38,th[5],980)
+    T(540,(1268 if not sm else 1296)+yo,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,1315+yo,s.get('brand','MO3ADOX'),'barlow-condensed-700',30,th[4])
     from PIL import Image
     f.canvas.draw();Image.fromarray(np.asarray(f.canvas.buffer_rgba())[...,:3]).save(s['out'],quality=93);plt.close(f)

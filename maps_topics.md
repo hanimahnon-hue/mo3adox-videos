@@ -5,12 +5,14 @@
 - m003 States renamed after countries of the same size (2026-12-31)
 - m004 Who drives on the left (2026-12-31)
 - m005 Record high temperature by state (2026-12-31)
+- m006 Highest point of each state (2026-12-31, Coiffeur page)
+- m007 Year each state joined the Union (2026-12-31, Coiffeur page)
+- m008 Biggest city in each state, is it the capital (2026-12-31, Coiffeur page)
+- m009 Landlocked countries (2026-12-31, Coiffeur page)
 ## Ideas - USA
-- Record low temperature by state
+- Record low temperature by state (Hawaii: sources disagree, 12 or 15°F; check NOAA first)
 - Most common language after English and Spanish
 - Largest employer by state
-- Highest point of each state
-- Year each state joined the Union
 - Median home price
 - Cost of living index
 - Minimum wage
@@ -20,7 +22,6 @@
 - Most visited national park site
 - Number of national parks
 - Tallest building
-- Largest city is / is not the capital
 - Population compared with a country
 - State GDP compared with a country
 - Average annual snowfall
@@ -41,7 +42,6 @@
 - Coffee shops per person
 - Wind power share of electricity
 ## Ideas - world / Europe
-- Landlocked countries
 - Countries with no rivers
 - Countries larger than Texas
 - Plug types
