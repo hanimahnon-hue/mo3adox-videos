@@ -1,4 +1,16 @@
-# Daily run: 5 trending map shorts for the Facebook page "Coiffeur sgogo agadir" (via Metricool)
+# Daily run: 1 USA news video + 4 photo maps for the Facebook page "Coiffeur sgogo agadir" (via Metricool)
+
+OWNER UPDATE 2026-12-31 (replaces the 5-videos-a-day plan below): from 2027-01-01, every day = ONE map video about USA news + FOUR photo maps, posted automatically.
+- VIDEO (1): the best USA news story of the day, made with steps 1-6 below. Slot 19:00. Read "5 videos" below as "1 video".
+- PHOTO MAPS (4): follow MAPS_RUNBOOK.md steps 1-7 (topics, verified data, mapkit, LOOK, caption + 5 hashtags) with these differences:
+  4 maps, not 5; they ARE scheduled on this page (its "do not publish" rule is for the Mo3adox page only); the footer must not say MO3ADOX: put "brand": "" in the spec;
+  captions in maps/captions_coif_YYYY-MM-DD.txt; add the topics to Done in maps_topics.md with "(Coiffeur page)". That list is shared: never reuse a Done topic.
+  Schedule: createScheduledPost, facebookData {"type":"POST"}, media = https://raw.githubusercontent.com/hanimahnon-hue/mo3adox-videos/main/maps/<file>.jpg, slots 21:30, 00:00, 02:00, 04:00.
+- METRICOOL LIMIT: on 2026-12-31 the 19:00 post failed with "You have reached your Metricool account limit" after 20 posts published in December. createScheduledPost still ACCEPTS posts over the limit; they only fail at publishing time.
+  So at the start of each run call getScheduledPosts for the last 2 days and look for status ERROR. If the limit is reached, still make everything, send the video, the 4 JPEGs and the captions
+  in the chat (SendUserFile + SendUserMessage) so the owner can post them by hand, and tell him plainly. Never buy or upgrade.
+
+## Original plan (2026-12-30), video steps still valid
 
 Owner request (2026-12-30): stop the Barber Stories; instead research Google Trends every day and make 5 shorts a day in the MAP style, US audience, English,
 posted automatically without previewing. The page is for monetization: original work only.

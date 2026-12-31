@@ -95,6 +95,6 @@ def make(s):
         a.add_patch(Rectangle((x+3,y),w-6,54,fc=c,zorder=6));T(x+w/2,y+28,t,'barlow-condensed-700',36,ink(c),w-18)
     T(540,1163,s['fact'],'barlow-condensed-700',48,th[3],980)
     if s.get('fact2'):T(540,1216,s['fact2'],'barlow-condensed-500',38,th[5],980)
-    T(540,1268,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,1315,'MO3ADOX','barlow-condensed-700',30,th[4])
+    T(540,1268,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,1315,s.get('brand','MO3ADOX'),'barlow-condensed-700',30,th[4])
     from PIL import Image
     f.canvas.draw();Image.fromarray(np.asarray(f.canvas.buffer_rgba())[...,:3]).save(s['out'],quality=93);plt.close(f)
