@@ -9,6 +9,11 @@
 - m007 Year each state joined the Union (2026-12-31, Coiffeur page)
 - m008 Biggest city in each state, is it the capital (2026-12-31, Coiffeur page)
 - m009 Landlocked countries (2026-12-31, Coiffeur page)
+- m010 Share of land owned by the federal government (2027-01-01)
+- m011 Share of land covered by forest (2027-01-01)
+- m012 State birds (2027-01-01)
+- m013 Highest speed limit by state (2027-01-01)
+- m014 Countries with a monarch (2027-01-01)
 ## Ideas - USA
 - Record low temperature by state (Hawaii: sources disagree, 12 or 15°F; check NOAA first)
 - Most common language after English and Spanish
@@ -28,15 +33,11 @@
 - Average annual rainfall
 - Sunniest states
 - Tornadoes per year
-- State bird (cardinal, mockingbird...)
 - Top crop by value
-- Share of land owned by the federal government
-- Share covered by forest
 - Fastest growing states
 - Median age
 - Most common surname
 - Percent born in the state they live in
-- Speed limit maximum
 - Number of time zones / states with two time zones
 - Oldest city
 - Coffee shops per person
@@ -51,6 +52,5 @@
 - Paid vacation days
 - Countries with more sheep than people
 - Island nations
-- Monarchies today
 - First day of the week (Sunday, Monday, Saturday)
 - Date format (MDY, DMY, YMD)

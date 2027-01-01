@@ -9,7 +9,7 @@ Style: the "one map, one question, bold colours" format of big geography pages, 
    Never fill gaps from memory or invent numbers. If the full table can't be found, choose another topic.
 4. Draw with tools/maps/mapkit.py, `make(spec)`; example: tools/maps/examples/hottest_2026-12-31.py.
    spec: out, region us|world|europe, theme ocean|paper|night|forest|ember|mint, title (string or [line1,line2]), sub, value {name: category},
-   colors {category: hex}, labels {name: text} (optional; short text), legend [(hex,text)], fact, fact2, source, nodata.
+   colors {category: hex}, labels {name: text} (optional; short text), legend [(hex,text)], fact, fact2, source, nodata, edge (border colour), dots (small countries: names or (lon,lat,category)).
    US names are full state names; world names are Natural Earth's (the tool prints unknown ones). Morocco is always drawn with the Sahara (built in).
    A different layout is welcome: extend mapkit.py.
 5. LOOK at every image (Read): no cut or overlapping text, readable on a phone, colours match the legend, the fact line agrees with the map.

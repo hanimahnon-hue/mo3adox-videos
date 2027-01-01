@@ -66,9 +66,14 @@ def make(s):
         G={n:g.intersection(clip) for n,g in G.items()};miss=[]
     bad=[n for n in list(val)+list(lab) if n not in G]
     if bad or miss:print('CHECK NAMES unknown:',bad,'no value:',miss)
-    for n,g in G.items():_poly(a,g,tf,fc=col.get(val.get(n),s.get('nodata','#8b8794')),ec=th[1],lw=1.4 if s['region']=='us' else .7,zorder=3)
+    for n,g in G.items():_poly(a,g,tf,fc=col.get(val.get(n),s.get('nodata','#8b8794')),ec=s.get('edge',th[1]),lw=1.4 if s['region']=='us' else .7,zorder=3)
     if s['region']=='europe':
         for x,y,w,h in((0,0,1080,285),(0,985,1080,365)):a.imshow(np.linspace(y/1350,(y+h)/1350,64)[:,None],extent=[x,x+w,y+h,y],aspect='auto',cmap=LinearSegmentedColormap.from_list('g',th[:2]),vmin=0,vmax=1,zorder=5)
+    for n in s.get('dots',[]):   # small countries: name on the map, or (lon,lat,category)
+        if isinstance(n,str):
+            g_=G[n];g_=max(getattr(g_,'geoms',[g_]),key=lambda p:p.area).centroid;x,y,c=g_.x,g_.y,val[n]
+        else:x,y,c=n
+        x,y=tf(np.array([[x,y]]))[0];a.plot([x],[y],'o',ms=7,mfc=col[c],mec=th[1],mew=.8,zorder=4)
     fn=s.get('labelfont','barlow-condensed-700');small=[]
     for n,st in lab.items():
         c=ink(col[val[n]])
@@ -98,8 +103,8 @@ def make(s):
         x=40+(i%4)*256;y=1092+(i//4)*42;a.add_patch(Rectangle((x,y-12),24,24,fc=col[val[n_]],zorder=6))
         a.text(x+32,y+10,AB[n_],fontproperties=F('barlow-condensed-500',30),color=th[5],zorder=9);a.text(x+76,y+10,t_,fontproperties=F('barlow-condensed-700',30),color=th[3],zorder=9)
     if sm:s=dict(s,fact2=None)
-    T(540,1163+yo if not sm else 1236,s['fact'],'barlow-condensed-700',48,th[3],980)
+    T(540,1163+yo if not sm else 1236 if not s.get('brand','x') else 1228,s['fact'],'barlow-condensed-700',48,th[3],980)
     if s.get('fact2'):T(540,1216+yo,s['fact2'],'barlow-condensed-500',38,th[5],980)
-    T(540,(1268 if not sm else 1296)+yo,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,1315+yo,s.get('brand','MO3ADOX'),'barlow-condensed-700',30,th[4])
+    T(540,(1268 if not sm else 1296 if not s.get('brand','x') else 1280)+yo,s.get('source',''),'barlow-condensed-500',27,th[5],980);T(540,(1315 if not sm else 1323)+yo,s.get('brand','MO3ADOX'),'barlow-condensed-700',30,th[4])
     from PIL import Image
     f.canvas.draw();Image.fromarray(np.asarray(f.canvas.buffer_rgba())[...,:3]).save(s['out'],quality=93);plt.close(f)
