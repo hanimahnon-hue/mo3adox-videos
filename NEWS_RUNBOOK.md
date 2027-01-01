@@ -33,3 +33,5 @@ Format: same as the geo shorts (tools/geo/geomap.py, 1080x1920, 25–40 s, voice
    Caption (English): the question as title line with 1–2 emoji, 2–3 short fact lines, "Source: <outlet names>", a question with 👇,
    hashtags #news #usa #maps #didyouknow + 1–2 topic tags. The page owner has given standing permission to publish without previewing.
 8. Add both stories to news_topics.md Done (date, slug, FB time, sources), delete videos/news_* older than 7 days, git pull --rebase, commit, push.
+
+THUMBNAIL (owner, 2027-01-01): Facebook uses the FIRST frame as the thumbnail. The engines no longer fade in from black; after rendering, check frame 0 is not black (`ffmpeg -ss 0 -i X.mp4 -frames:v 1 f.png` and look). For an old mp4: `python3 tools/fix_thumb.py in.mp4 out.mp4 2.0`.

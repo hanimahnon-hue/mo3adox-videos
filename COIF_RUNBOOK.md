@@ -39,3 +39,5 @@ posted automatically without previewing. The page is for monetization: original 
    Caption: question + 1-2 emoji, 2-3 short fact lines, "Sources: ...", a question with 👇, 4-6 hashtags incl. #maps #usa #didyouknow.
 7. Add the topics to coif_topics.md Done (date, slug, slot, sources), delete videos/coif_* and videos/b* older than 7 days, `git pull --rebase`, commit, push.
 Quality over count: skip a video that is not good or not checkable and say so. No vidIQ credits, buy nothing.
+
+THUMBNAIL (owner, 2027-01-01): Facebook uses the FIRST frame as the thumbnail. The engines no longer fade in from black; after rendering, check frame 0 is not black (`ffmpeg -ss 0 -i X.mp4 -frames:v 1 f.png` and look). For an old mp4: `python3 tools/fix_thumb.py in.mp4 out.mp4 2.0`.

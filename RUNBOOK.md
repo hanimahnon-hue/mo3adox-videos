@@ -14,3 +14,5 @@ Series: "History's Dumbest Moments" — funny, TRUE history stories, pixel-art, 
 9. Draft + publish to FACEBOOK_PAGES account 104006921766043 (page "Mo3adox") with publishAt = 23:30 Africa/Casablanca (UTC+00:00) on the FIRST date from today on that has no long episode already scheduled at 23:30 on that page (check with vidiq_social_post_list, statuses scheduled), and an English caption: one hook line, 1–2 lines, a question + 👇, 4–5 hashtags incl. #history #funnyhistory #didyouknow.
    The page owner has given standing permission to publish these episodes without previewing them.
 10. Move the topic to "Done" in topics.md, delete videos older than 7 days from videos/, commit, push.
+
+THUMBNAIL (owner, 2027-01-01): Facebook uses the FIRST frame as the thumbnail. The engines no longer fade in from black; after rendering, check frame 0 is not black (`ffmpeg -ss 0 -i X.mp4 -frames:v 1 f.png` and look). For an old mp4: `python3 tools/fix_thumb.py in.mp4 out.mp4 2.0`.

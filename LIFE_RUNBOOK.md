@@ -25,3 +25,5 @@ Reference: work/l01_duckcover/ (cuts.json, sents.json) and tools/build_archive.p
     (vidiq_social_post_list). If the draft returns pacing "too_close", use its suggestedPublishAt. Standing permission: publish without previewing. Do not buy the vidIQ captions/pause edits.
     Caption: hook line + 1 surprising fact + the viewer question + 👇 + "Real footage: <film> (<year>), public domain." + #history #vintage #oldfootage #didyouknow #whatlifewaslike
 12. Add the film to Done in life_topics.md (lNN, archive.org id, FB date). Delete videos/l*.mp4 older than 7 days. Commit, push.
+
+THUMBNAIL (owner, 2027-01-01): Facebook uses the FIRST frame as the thumbnail. The engines no longer fade in from black; after rendering, check frame 0 is not black (`ffmpeg -ss 0 -i X.mp4 -frames:v 1 f.png` and look). For an old mp4: `python3 tools/fix_thumb.py in.mp4 out.mp4 2.0`.
