@@ -1,6 +1,7 @@
 """Photo-map kit (Mo3adox). make(spec) -> 1080x1350 JPEG. See MAPS_RUNBOOK.md and examples/."""
 import json,os,numpy as np,matplotlib;matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+plt.rcParams['text.parse_math']=False  # '$' is a plain dollar sign
 from matplotlib.font_manager import FontProperties as FP
 from matplotlib.path import Path
 from matplotlib.patches import PathPatch,Rectangle

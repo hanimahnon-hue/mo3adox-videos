@@ -14,14 +14,15 @@
 - m012 State birds (2027-01-01)
 - m013 Highest speed limit by state (2027-01-01)
 - m014 Countries with a monarch (2027-01-01)
+- m015 Minimum wage by state, January 1, 2027 (2027-01-01, Coiffeur page)
+- m016 State + local sales tax (2027-01-01, Coiffeur page)
+- m017 Percent born in the state they live in (2027-01-01, Coiffeur page)
+- m018 Record low temperature by state (2027-01-01, Coiffeur page)
 ## Ideas - USA
-- Record low temperature by state (Hawaii: sources disagree, 12 or 15°F; check NOAA first)
 - Most common language after English and Spanish
 - Largest employer by state
 - Median home price
 - Cost of living index
-- Minimum wage
-- State sales tax
 - Gas price today
 - Average commute time
 - Most visited national park site
@@ -35,9 +36,8 @@
 - Tornadoes per year
 - Top crop by value
 - Fastest growing states
-- Median age
+- Median age (2024 lists online disagree; use Census ACS S0101 only)
 - Most common surname
-- Percent born in the state they live in
 - Number of time zones / states with two time zones
 - Oldest city
 - Coffee shops per person
