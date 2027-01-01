@@ -312,7 +312,7 @@ def frame(scene, T):
     d.text((W - 40, 80), BRAND, font=F(34), fill=(255, 255, 255, 120), anchor="rm")
     img.alpha_composite(ov)
     if sh.get("flash") and t < .18: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(220 * (1 - t / .18)))))
-    if T < .3: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, T / .3)
+    # no fade-in from black: Facebook uses the first frame as the thumbnail (owner, 2027-01-01)
     end = scene["shots"][-1]["end"]
     if end - T < .6: img = Image.blend(Image.new("RGBA", (W, H), (0, 0, 0, 255)), img, max(0, (end - T) / .6))
     return img.convert("RGB")
@@ -345,7 +345,9 @@ def render(scene_path, out, stills=None):
     tmp = out + ".video.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-    for n in range(int(dur * FPS)): ff.stdin.write(frame(scene, n / FPS).tobytes())
+    # poster: the first 3 frames (0.1 s) show the hook shot fully drawn (title + map), so the Facebook thumbnail is never black
+    sh0 = scene["shots"][0]; pt = scene.get("poster", min(sh0["end"] - 0.2, 2.0)); poster = frame(scene, pt).tobytes()
+    for n in range(int(dur * FPS)): ff.stdin.write(poster if n < 3 else frame(scene, n / FPS).tobytes())
     ff.stdin.close(); ff.wait()
     sfx = [s["start"] + e.get("t0", 0) for s in scene["shots"] for e in s["elements"] if e["type"] in ("region", "pin", "number", "card")]
     music_bed(dur, out + ".music.wav", sfx)

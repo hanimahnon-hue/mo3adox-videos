@@ -161,7 +161,7 @@ def run_video(SCENES, DUR, argv=None, out_dir="frames"):
         out = img.convert("RGB"); a = 0
         if T - s0 < .15 and idx > 0: a = 1 - (T - s0) / .15
         if s1 - T < .12 and idx + 1 < len(SCENES): a = max(a, 1 - (s1 - T) / .12)
-        if T < .4: a = max(a, 1 - T / .4)
+        # no fade-in from black at the start: Facebook uses the first frame as the thumbnail (owner, 2027-01-01)
         if DUR - T < 1.2: a = max(a, 1 - (DUR - T) / 1.2)
         if a > 0: out = Image.blend(out, Image.new("RGB", (W, H)), min(1, a))
         return out.resize((W * SCALE, H * SCALE), Image.NEAREST)

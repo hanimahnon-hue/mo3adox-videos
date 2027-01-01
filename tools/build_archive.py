@@ -61,7 +61,7 @@ def main():
     for i, s in enumerate(sents):
         k = sub_base + i; nxt = f"o{i + 1}"
         fc.append(f"[{last}][{k}:v]overlay=0:{FY + FILM_H + 40}:enable='between(t,{max(0, s['start'] - .05):.2f},{s['end'] + .25:.2f})'[{nxt}]"); last = nxt
-    fc.append(f"[{last}]fade=t=in:st=0:d=0.3,fade=t=out:st={DUR - 1:.2f}:d=1,format=yuv420p[vout]")
+    fc.append(f"[{last}]fade=t=out:st={DUR - 1:.2f}:d=1,format=yuv420p[vout]")
     fv = cuts.get("film_volume", .12)
     fc.append(f"[filma]volume={fv}[fa];[1:a]aresample=48000,volume=1.4[vo];[vo][fa]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5[aout]")
     cmd = ["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{DUR:.2f}",
