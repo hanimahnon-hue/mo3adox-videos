@@ -18,13 +18,16 @@
 - m016 State + local sales tax (2027-01-01, Coiffeur page)
 - m017 Percent born in the state they live in (2027-01-01, Coiffeur page)
 - m018 Record low temperature by state (2027-01-01, Coiffeur page)
+- m019 Average commute time (2027-01-02)
+- m020 What $100 is worth (cost of living, BEA price parities) (2027-01-02)
+- m021 Population change 2025-2026 (fastest growing states) (2027-01-02)
+- m022 Wind power share of electricity (2027-01-02)
+- m023 First day of the week (2027-01-02)
 ## Ideas - USA
 - Most common language after English and Spanish
 - Largest employer by state
 - Median home price
-- Cost of living index
 - Gas price today
-- Average commute time
 - Most visited national park site
 - Number of national parks
 - Tallest building
@@ -35,13 +38,11 @@
 - Sunniest states
 - Tornadoes per year
 - Top crop by value
-- Fastest growing states
 - Median age (2024 lists online disagree; use Census ACS S0101 only)
 - Most common surname
 - Number of time zones / states with two time zones
 - Oldest city
 - Coffee shops per person
-- Wind power share of electricity
 ## Ideas - world / Europe
 - Countries with no rivers
 - Countries larger than Texas
@@ -52,5 +53,4 @@
 - Paid vacation days
 - Countries with more sheep than people
 - Island nations
-- First day of the week (Sunday, Monday, Saturday)
 - Date format (MDY, DMY, YMD)
